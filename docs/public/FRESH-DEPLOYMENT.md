@@ -35,7 +35,7 @@ The [metadata-only receipt](../../data/releases/telltale-fresh-deployment-v1/ver
 records core software versions, model/source versions and acceptance checks.
 The full package installation report is retained privately with its digest in the receipt.
 Private host names, paths, endpoints, operational logs and credential state are
-excluded. The repositories remain private; no public visibility change occurred.
+excluded. This trial ran before public release; it made no visibility changes.
 
 Use [QUICKSTART.md](../QUICKSTART.md) or the [agent runbook](../AGENT-DEPLOYMENT.md)
 to deploy the trained model. Research reproduction is a separate workflow.

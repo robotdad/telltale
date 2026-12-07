@@ -3,7 +3,8 @@
 The source repository is [robotdad/telltale](https://github.com/robotdad/telltale).
 The weights and standalone inference runtime are distributed separately at
 [robotdad/telltale-ettin-400m-v1](https://huggingface.co/robotdad/telltale-ettin-400m-v1).
-Both repositories are private during owner review. Public release is a separate decision.
+The [project website](https://robotdad.github.io/telltale/) introduces the detector
+and links to model downloads, app setup and research-use limits.
 
 ## Included
 

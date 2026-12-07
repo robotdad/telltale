@@ -30,9 +30,10 @@ app/site branding and deployment; no route/auth/model change is implied.
   docs/ETTIN-C-EXECUTION.md and data/experiments/ettin-mixed-v3-c/ define C;
   docs/DEPLOYMENT.md and configs/detector_frontend_registry.json define serving.
 - The user authorized repository review, cleanup and reproducibility preparation,
-  including clean public copies of source-bearing reports. Keep commits local.
-  No remote, publication, upload, new paid collection, training or model promotion
-  follows from release preparation. Do not change the live app for documentation.
+  including clean public copies of source-bearing reports and coordinated public
+  release of the reviewed source, model and GitHub Pages site once the site is ready.
+  No new paid collection, training, model promotion or live app deployment follows
+  from publication. Do not change the live app for documentation.
 - Preserve frozen source/config/code hashes and retained checkpoints. Do not
   rewrite old registries or repin them to modern adapters. New behavior needs
   separate versioned evidence. Keep unrelated dirty/background-run metadata intact.
@@ -105,43 +106,31 @@ Reality Check may inspect synthetic fixtures and metadata only; automatic review
 previously declined exposing the private corpus to its additional Codex verifier.
 Do not bypass that boundary. Keep its screenshots and source-bearing reports private.
 
-User authorized local Hugging Face model-card/weights preparation and bounded
-synthetic parity. No Hub repository creation/upload, new training, corpus inference
-or live-app checkpoint change is authorized by that preparation. Never display token values. Private operator details belong only in ignored
-local-data/private-operations/, not in publication materials.
+## Source, model and website release
 
-Publication privacy: exclude personal host names, internal network domains/IPs,
+The user explicitly authorized public release of the reviewed GitHub source,
+Hugging Face model and GitHub Pages site once the site is ready. Preserve the
+allowlisted distribution with its independent Git history; never push this working
+repository's raw history. Publish only site/ on the gh-pages branch. docs/PAGES.md
+records preview and deployment. The static site performs no inference or text upload.
+
+Publication privacy excludes personal host names, internal network domains/IPs,
 user home/workspace paths, authentication state and private service inventories.
 Hardware may be described as NVIDIA DGX Spark/GB10 with 128GB unified memory and
-qualified software versions. Model cards describe the completed artifact, with
-stable repository links and bundled PNG/SVG assets; keep release-status scratch
-notes private. Scan exports with provenance publication-privacy and private deny
-rules kept outside Git. Never publish this working repository's raw history.
+qualified software versions. Private operator notes and deny rules stay outside Git.
+Scan candidate distributions before uploading; a failed export has no final manifest.
+Human originals, full mixed text and unreviewed synthetic responses remain private.
+Public release does not expand the separate data-publication boundary.
 
-For local operator maintenance, read ignored local-data/private-operations/README.md
-when present. Never copy that directory or private deny rules into a publication.
+The model card and landing page lead with limited-data research/education limits.
+No formal grading, discipline, misconduct, literary authentication or other decisions
+about people or work are intended uses. Do not promise production accuracy or
+calibrated authorship probabilities. Scientific records retain original identities.
 
-The user subsequently explicitly authorized private Hub upload and download/inference
-verification. Model repository robotdad/telltale-ettin-400m-v1 is private, verified
-at revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f. Public visibility remains
-unauthorized. Do not recreate or overwrite the repository or infer public-release
-authority from the completed private upload.
-
-The user subsequently authorized a private GitHub source repository for owner review.
-Use a new allowlisted source tree and clean history; never push this working history.
-Keep the GitHub source and Hub model private until explicit public-release authority.
-
-Private source delivery is verified at robotdad/telltale commit
-4017613f6dee1e597f098139a8c07ca8fc057c5d. See docs/SOURCE-RELEASE.md and
-data/releases/telltale-source-private-v1/verification.json. The source checkout
-is an allowlisted distribution with independent history, not a remote of this
-working repository. Future updates must preserve that boundary. Both source and
-model remain private; the user intends to review before a coordinated public release.
-
-Consumer deployment now uses docs/QUICKSTART.md and docs/AGENT-DEPLOYMENT.md with
+Consumer deployment uses docs/QUICKSTART.md and docs/AGENT-DEPLOYMENT.md with
 backend api --model-dir, preserving the bundled scoring policy. A fresh DGX Spark
 install and real GPU/browser check passed; matching Python development headers
 are required for first-use Triton compilation. See docs/public/FRESH-DEPLOYMENT.md.
-The latest private HF documentation revision is e8fb5ed81dc4077084e7742dfd780ea93542e1f0;
-weights/inference are unchanged and the quickstart keeps the tested revision 92a91f7.
-Public visibility remains unauthorized. The existing application was not replaced.
+The quickstart pins the original verified inference revision. Documentation-only
+model-card updates preserve all inference, weight and tokenizer bytes. The existing
+private application is not replaced by publishing source, weights or a static site.

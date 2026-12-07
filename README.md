@@ -4,6 +4,8 @@
 
 Tools for studying human and AI writing.
 
+[Website](https://robotdad.github.io/telltale/) · [Model weights](https://huggingface.co/robotdad/telltale-ettin-400m-v1) · [Quickstart](docs/QUICKSTART.md)
+
 **For research and education only.** Telltale is an experimental model trained
 and evaluated on a limited collection of English writing. Results may not
 generalize beyond the authors, genres, generators and writing conditions studied.
@@ -40,7 +42,7 @@ python -m prose_detector backend api serve \
 
 Open **http://127.0.0.1:8080** to paste text or drop a UTF-8 text/Markdown file.
 The same process serves the API. An SSH tunnel lets you use a remote GPU server
-from your own browser. Both source and model are private during owner review.
+from your own browser.
 
 | What you want | Guide |
 | --- | --- |
@@ -65,6 +67,7 @@ use the [release maintenance guide](docs/HUGGING-FACE-RELEASE.md).
 
 | Location | Purpose |
 | --- | --- |
+| site/ | Public GitHub Pages landing page |
 | prose_detector/ | Packaged acquisition, generation, training, evaluation, backend and release tools |
 | tests/ | Automated checks, including synthetic privacy/export fixtures |
 | configs/ | Study settings, registries and historical environment records |

@@ -30,10 +30,8 @@ CUDA availability alone does not test this prerequisite.
 ## Install and download
 
 These commands use a Linux shell, including an SSH session. No browser is needed
-on the serving machine. Both repositories require access while they are private.
-For private GitHub access, authenticate your Git client first. Private model access
-needs a read-capable Hugging Face token through `hf auth login`; do not put tokens
-in commands, source files or instructions. Public downloads need no account.
+on the serving machine. Source and model downloads are public and require no
+account, token or provider API key.
 
 ```bash
 git clone https://github.com/robotdad/telltale.git
@@ -42,7 +40,6 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e . huggingface-hub==1.33.0
 
-# Only while private: run hf auth login, then supply a read token interactively.
 hf download robotdad/telltale-ettin-400m-v1 \
   --revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f \
   --local-dir local-data/models/telltale-v1

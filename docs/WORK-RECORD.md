@@ -121,3 +121,19 @@ limited-data research/education notice. Only README.md and its integrity manifes
 changed; all inference and weight bytes are retained. Downloaded metadata hashes,
 weight identity and private visibility were verified. The receipt is
 data/releases/telltale-research-use-v1/hf-card-update.json.
+
+## GitHub Pages and public-release authorization
+
+The user authorized making the reviewed source and model public once the landing
+page was ready. site/ introduces the experiment, links directly to weights and
+app setup, includes copyable download/run commands and an agent task, and keeps
+limited-data research-use caveats prominent. The letter with highlights is visibly
+an illustration, not a model result. No input, inference endpoint, analytics,
+third-party scripts, generated corpus or human text is part of the static site.
+
+Desktop and mobile browser checks covered layout, section navigation, illustration
+toggle, snippet tabs, keyboard navigation, copy feedback and asset loading. Mobile
+layout had no page-width overflow. JavaScript syntax and local links/anchors passed.
+Pages deployment uses only site/ on gh-pages with no additional credential scope.
+Current docs no longer require authentication for the intended public downloads.
+The existing private detector app and frozen scientific evidence remain unchanged.

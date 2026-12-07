@@ -43,6 +43,7 @@ checkpoint and its document-scoring runtime.
 [Files and versions](https://huggingface.co/robotdad/telltale-ettin-400m-v1/tree/main) ·
 [MIT license](https://huggingface.co/robotdad/telltale-ettin-400m-v1/blob/main/LICENSE)
 
+Explore the [Telltale website](https://robotdad.github.io/telltale/).
 To run the web app and API with these weights, follow the
 [app quickstart](https://github.com/robotdad/telltale/blob/main/docs/QUICKSTART.md).
 The [source repository](https://github.com/robotdad/telltale) also includes an

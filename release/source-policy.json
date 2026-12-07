@@ -19,7 +19,8 @@
     "data/experiments/ettin-mixed-v3-c/C/selection.json",
     "data/releases/*/*.json",
     "release/huggingface/**/*", "release/source-policy.json",
-    "scripts/windows/check-token-near.ps1", "scripts/windows/Set-TypeSafeKey.ps1"
+    "scripts/windows/check-token-near.ps1", "scripts/windows/Set-TypeSafeKey.ps1",
+    "site/**/*"
   ],
   "exclude": ["configs/history/*", "**/*.pdf", "**/*.pt", "**/*.bin", "**/*.safetensors"],
   "publication_hash_links": [

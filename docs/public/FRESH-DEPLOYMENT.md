@@ -32,7 +32,8 @@ or operating system is not established. This is deployment/integrity evidence
 using synthetic text, not a new detector accuracy benchmark or a latency guarantee.
 
 The [metadata-only receipt](../../data/releases/telltale-fresh-deployment-v1/verification.json)
-records package wheel names/hashes, model/source versions and acceptance checks.
+records core software versions, model/source versions and acceptance checks.
+The full package installation report is retained privately with its digest in the receipt.
 Private host names, paths, endpoints, operational logs and credential state are
 excluded. The repositories remain private; no public visibility change occurred.
 

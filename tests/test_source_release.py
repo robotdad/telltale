@@ -50,6 +50,12 @@ class SourceSelectionTests(unittest.TestCase):
             self.assertFalse(record['publication_view'])
             self.assertNotIn('](omitted.md)',(out/'README.md').read_text(encoding='utf-8'))
             with self.assertRaises(FileExistsError):build(root,out,policy)
+            (root/'README.md').write_text('http://'+'10.'+'2.3.4',encoding='utf-8')
+            git('add','README.md')
+            git('-c','user.name=Fixture','-c','user.email=fixture@example.org','commit','-m','Private fixture')
+            rejected=root/'release-staging/rejected'
+            with self.assertRaises(ValueError):build(root,rejected,policy)
+            self.assertFalse((rejected/'SOURCE-MANIFEST.json').exists())
 
 
 if __name__ == '__main__':

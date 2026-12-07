@@ -102,8 +102,9 @@ def build(root, out, policy_path, substitutions_path=None, rules_path=None):
                     frozen_evidence='Original hashes are retained. Modified files are explicitly marked publication views, not original byte-identical receipts.',
                     omitted_historical_links_rendered_as_plain_citations=omitted_links,
                     files=entries)
-    (out / 'SOURCE-MANIFEST.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
     assert_public(out, rules_path=rules_path)
+    # A failed candidate must not carry the manifest consumed by upload workflows.
+    (out / 'SOURCE-MANIFEST.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
     return dict(source_commit=commit, files=len(entries)+1, bytes=sum(e['bytes'] for e in entries), privacy_passed=True)
 
 

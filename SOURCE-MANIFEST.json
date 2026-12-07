@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "1d99837ca1ebd0e6b5d3e09f7c5fa3750940db62",
+  "source_commit": "0ffef0429ed838ab64b2a3daceac058763e734dc",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
@@ -766,9 +766,9 @@
     },
     {
       "path": "data/releases/telltale-fresh-deployment-v1/verification.json",
-      "bytes": 14425,
-      "original_sha256": "188ebbb737a77d764e4923f55979848105327addd7e34e5a2c27cfc90ba54d11",
-      "sha256": "188ebbb737a77d764e4923f55979848105327addd7e34e5a2c27cfc90ba54d11",
+      "bytes": 1833,
+      "original_sha256": "827f4384fe7d361185f1c987f628e6f5edcd5222bf666568a14bc25bb43ab06d",
+      "sha256": "827f4384fe7d361185f1c987f628e6f5edcd5222bf666568a14bc25bb43ab06d",
       "publication_view": false
     },
     {
@@ -1459,9 +1459,9 @@
     },
     {
       "path": "docs/public/FRESH-DEPLOYMENT.md",
-      "bytes": 2675,
-      "original_sha256": "f97153497cbe3d7fc590218ccd4b552a8807ae5c087a9c5c36a634060ddd585e",
-      "sha256": "f97153497cbe3d7fc590218ccd4b552a8807ae5c087a9c5c36a634060ddd585e",
+      "bytes": 2762,
+      "original_sha256": "c577e7008acaf97e8275a8653084559356ca1bfac3011ce2e218135b0bd4f33f",
+      "sha256": "c577e7008acaf97e8275a8653084559356ca1bfac3011ce2e218135b0bd4f33f",
       "publication_view": false
     },
     {
@@ -2572,9 +2572,9 @@
     },
     {
       "path": "prose_detector/provenance/source_release.py",
-      "bytes": 6684,
-      "original_sha256": "a98cb6acd8997be424182a2e9135059ef200dba5864443ceaa2a393ddfd5ffe2",
-      "sha256": "a98cb6acd8997be424182a2e9135059ef200dba5864443ceaa2a393ddfd5ffe2",
+      "bytes": 6767,
+      "original_sha256": "d9ff0b7827923d9ee2405c78393597e92070a0f264148d45e2c1536c9f350b68",
+      "sha256": "d9ff0b7827923d9ee2405c78393597e92070a0f264148d45e2c1536c9f350b68",
       "publication_view": false
     },
     {
@@ -3188,9 +3188,9 @@
     },
     {
       "path": "tests/test_source_release.py",
-      "bytes": 3064,
-      "original_sha256": "fb5f3ae0a074770da898905bdd2be47688da8052f829326c67d2c1a13cc4acc7",
-      "sha256": "fb5f3ae0a074770da898905bdd2be47688da8052f829326c67d2c1a13cc4acc7",
+      "bytes": 3496,
+      "original_sha256": "8dfa32a2edd0e71b59134bb401f57cb3e52cc9c40d65d03a60aafea1d8470141",
+      "sha256": "8dfa32a2edd0e71b59134bb401f57cb3e52cc9c40d65d03a60aafea1d8470141",
       "publication_view": false
     },
     {

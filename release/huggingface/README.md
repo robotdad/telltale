@@ -31,6 +31,12 @@ checkpoint and its document-scoring runtime.
 [Files and versions](https://huggingface.co/robotdad/telltale-ettin-400m-v1/tree/main) ·
 [MIT license](https://huggingface.co/robotdad/telltale-ettin-400m-v1/blob/main/LICENSE)
 
+To run the web app and API with these weights, follow the
+[app quickstart](https://github.com/robotdad/telltale/blob/main/docs/QUICKSTART.md).
+The [source repository](https://github.com/robotdad/telltale) also includes an
+[agent deployment runbook](https://github.com/robotdad/telltale/blob/main/docs/AGENT-DEPLOYMENT.md).
+No training corpus or retraining is needed for inference.
+
 ## What the scores mean
 
 Token class 0 is HUMAN and class 1 is AI. These labels describe training ancestry;

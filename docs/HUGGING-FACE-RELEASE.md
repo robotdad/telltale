@@ -6,8 +6,8 @@ This guide is for model maintainers rebuilding, validating and publishing artifa
 Model repository: [robotdad/telltale-ettin-400m-v1](https://huggingface.co/robotdad/telltale-ettin-400m-v1).
 The [model card](../release/huggingface/README.md) describes the completed model,
 training/evaluation, hardware, input policy and limitations. It links to the model
-repository and its bundled inference code; a separate source-project URL is added
-only when that repository exists.
+repository, bundled inference code, [source project](https://github.com/robotdad/telltale)
+and app/agent deployment guides.
 
 ## Artifact contents
 

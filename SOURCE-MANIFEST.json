@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "c476db4c6a41b11b3df6bed45cf1bd864b9eb1ee",
+  "source_commit": "1d99837ca1ebd0e6b5d3e09f7c5fa3750940db62",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
@@ -38,9 +38,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 5071,
-      "original_sha256": "3f7a952ba605f5e6d49603d34ac9feb6f97bd962bf88067455acd7cb142b1a3d",
-      "sha256": "3f7a952ba605f5e6d49603d34ac9feb6f97bd962bf88067455acd7cb142b1a3d",
+      "bytes": 5206,
+      "original_sha256": "f864974462be8cc6d7e3ed491c11f463dcea070d24f793f7c81e36555f038306",
+      "sha256": "f864974462be8cc6d7e3ed491c11f463dcea070d24f793f7c81e36555f038306",
       "publication_view": false
     },
     {
@@ -765,6 +765,13 @@
       "publication_view": false
     },
     {
+      "path": "data/releases/telltale-fresh-deployment-v1/verification.json",
+      "bytes": 14425,
+      "original_sha256": "188ebbb737a77d764e4923f55979848105327addd7e34e5a2c27cfc90ba54d11",
+      "sha256": "188ebbb737a77d764e4923f55979848105327addd7e34e5a2c27cfc90ba54d11",
+      "publication_view": false
+    },
+    {
       "path": "data/releases/telltale-source-private-v1/verification.json",
       "bytes": 1010,
       "original_sha256": "31404c97d34251d3167e87379a3b1a8e22d2b7125c78aaf610f004c9267c6999",
@@ -1277,9 +1284,9 @@
     },
     {
       "path": "docs/AGENT-DEPLOYMENT.md",
-      "bytes": 3068,
-      "original_sha256": "c4015122d0140a55c28c7e6b0682d9fd758f4a478c1c99ecb6e16272ba4d4fe1",
-      "sha256": "c4015122d0140a55c28c7e6b0682d9fd758f4a478c1c99ecb6e16272ba4d4fe1",
+      "bytes": 3115,
+      "original_sha256": "f39fe8c6e26499c20a1c6fd5a814a918bf5f602c93d2667b0cd0296ffce05f13",
+      "sha256": "f39fe8c6e26499c20a1c6fd5a814a918bf5f602c93d2667b0cd0296ffce05f13",
       "publication_view": false
     },
     {
@@ -1298,9 +1305,9 @@
     },
     {
       "path": "docs/DEPLOYMENT.md",
-      "bytes": 3625,
-      "original_sha256": "753973f78317cc91dc9c0f1e94feab695841e365f8124f0ff799042048167a45",
-      "sha256": "753973f78317cc91dc9c0f1e94feab695841e365f8124f0ff799042048167a45",
+      "bytes": 4938,
+      "original_sha256": "105ee2b6835194cc16ff58a6cdeefee95a025ec5a0264dc58d2a988e2ab9f159",
+      "sha256": "105ee2b6835194cc16ff58a6cdeefee95a025ec5a0264dc58d2a988e2ab9f159",
       "publication_view": false
     },
     {
@@ -1361,9 +1368,9 @@
     },
     {
       "path": "docs/HUGGING-FACE-RELEASE.md",
-      "bytes": 4435,
-      "original_sha256": "63ac4fbaabd58c2104eb309c341357c74b21aa37dd083e2321d331f53801012d",
-      "sha256": "63ac4fbaabd58c2104eb309c341357c74b21aa37dd083e2321d331f53801012d",
+      "bytes": 4443,
+      "original_sha256": "bbdc4cefdab4956d959b0654c68cc6b99bbbc8750dbb0bd0d5fea09ac0b93c89",
+      "sha256": "bbdc4cefdab4956d959b0654c68cc6b99bbbc8750dbb0bd0d5fea09ac0b93c89",
       "publication_view": false
     },
     {
@@ -1403,9 +1410,9 @@
     },
     {
       "path": "docs/QUICKSTART.md",
-      "bytes": 6716,
-      "original_sha256": "aba0306dfd293ebc2e258c20c843b2a0f0e876b24c25b084d64c8d728073fa61",
-      "sha256": "aba0306dfd293ebc2e258c20c843b2a0f0e876b24c25b084d64c8d728073fa61",
+      "bytes": 7414,
+      "original_sha256": "39691bc1ff985c9678f8a34eaff7d11a19137243c3a8abcb8761fd4ef1d24499",
+      "sha256": "39691bc1ff985c9678f8a34eaff7d11a19137243c3a8abcb8761fd4ef1d24499",
       "publication_view": false
     },
     {
@@ -1417,9 +1424,9 @@
     },
     {
       "path": "docs/REPRODUCING.md",
-      "bytes": 12742,
-      "original_sha256": "aee2caf1d58b8262d2db28b3be25e0485dcbf760ea52c01b0c1e67b15cfb4cc8",
-      "sha256": "aee2caf1d58b8262d2db28b3be25e0485dcbf760ea52c01b0c1e67b15cfb4cc8",
+      "bytes": 12804,
+      "original_sha256": "20cec317123e42ade5f857631ea43809c0b5477fa5487f22bd1a92c354a9b797",
+      "sha256": "20cec317123e42ade5f857631ea43809c0b5477fa5487f22bd1a92c354a9b797",
       "publication_view": false
     },
     {
@@ -1438,9 +1445,9 @@
     },
     {
       "path": "docs/WORK-RECORD.md",
-      "bytes": 5435,
-      "original_sha256": "f0dc807763115f5ba563c772d52218dca4473f0419f8e2d63e7b24a186933365",
-      "sha256": "f0dc807763115f5ba563c772d52218dca4473f0419f8e2d63e7b24a186933365",
+      "bytes": 6628,
+      "original_sha256": "b419e95b98f5ddac4d7f63362888f5f6ae6522298d14ae6a89e5fdec41c9c08b",
+      "sha256": "b419e95b98f5ddac4d7f63362888f5f6ae6522298d14ae6a89e5fdec41c9c08b",
       "publication_view": false
     },
     {
@@ -1448,6 +1455,13 @@
       "bytes": 1626,
       "original_sha256": "add850d9027e5ab6ede84d989645b0971964690064368154884623ebcac9fded",
       "sha256": "add850d9027e5ab6ede84d989645b0971964690064368154884623ebcac9fded",
+      "publication_view": false
+    },
+    {
+      "path": "docs/public/FRESH-DEPLOYMENT.md",
+      "bytes": 2675,
+      "original_sha256": "f97153497cbe3d7fc590218ccd4b552a8807ae5c087a9c5c36a634060ddd585e",
+      "sha256": "f97153497cbe3d7fc590218ccd4b552a8807ae5c087a9c5c36a634060ddd585e",
       "publication_view": false
     },
     {
@@ -2789,9 +2803,9 @@
     },
     {
       "path": "release/huggingface/README.md",
-      "bytes": 14541,
-      "original_sha256": "3cd561e860ca8779fb35e40eb61a8fcaf6634145f71ead2f09c9b01d989686b3",
-      "sha256": "3cd561e860ca8779fb35e40eb61a8fcaf6634145f71ead2f09c9b01d989686b3",
+      "bytes": 14923,
+      "original_sha256": "99665bf20fb98ab044ec1549e9fb345ba28c4e697bf19d2970f57a9785e76323",
+      "sha256": "99665bf20fb98ab044ec1549e9fb345ba28c4e697bf19d2970f57a9785e76323",
       "publication_view": false
     },
     {

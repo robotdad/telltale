@@ -19,7 +19,7 @@ Do not run every command in the CLI catalog: many are retained historical steps.
 | Mixed A/B | data/experiments/ettin-mixed-v3-ab/ and ettin-mixed-v3-thresholds-v1/ | Completed, retained checkpoints; B epoch2 initializes C |
 | Mixed C | data/experiments/ettin-mixed-v3-c/; ETTIN-C-EXECUTION.md | Selected epoch1; MIT safe-format package and standalone runtime prepared locally, with exact synthetic parity; privately uploaded and download-verified |
 | Gemma | data/experiments/gemma-layout-v2/; document-backend-v1/mixed-run/ | Completed retained comparison; Gemma 500-word inference skipped by agreement |
-| API/app | DETECTOR-BACKEND.md; DEPLOYMENT.md; backend-audit-v1/ | Existing private deployment verified; one-command fresh public installation is not yet qualified |
+| API/app | QUICKSTART.md; DEPLOYMENT.md; public/FRESH-DEPLOYMENT.md | Fresh isolated DGX Spark deployment from GitHub and Hugging Face verified, including real inference and browser results; other platforms remain unqualified |
 
 Original generated membership includes historical generators. Training/current mixed
 comparisons use the six current models listed in the generation record, not every

@@ -16,6 +16,8 @@ Start with **[the quickstart](docs/QUICKSTART.md)**: install an isolated environ
 download the pinned weights, and launch the app. No training, human corpus or paid
 text-generation API is needed. The qualified runtime is Linux/Python 3.12 with an
 NVIDIA CUDA/BF16 GPU; see the guide for requirements and hardware limits.
+The [fresh deployment check](docs/public/FRESH-DEPLOYMENT.md) records an actual
+new environment, model download and browser/API run.
 
 Once installed and downloaded as described in the quickstart:
 

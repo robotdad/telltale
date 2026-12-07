@@ -73,3 +73,21 @@ were not changed. Reproduction/data-release limits remain in SOURCE-RELEASE.md.
 The metadata-only receipt is data/releases/telltale-source-private-v1/verification.json.
 The source and model repositories remain private pending the owner's review and
 separate authorization to make both public.
+
+## Model-first use and fresh deployment
+
+The README now leads with downloadable weights, app/API use, the quickstart and
+agent deployment runbook. The release guide is maintainer documentation. The API
+CLI accepts --model-dir instead of requiring an experiment registry; it checks
+bundle hashes before importing the retained standalone runtime and leaves model
+scoring/cutoffs unchanged. Consumer launcher tests use invented bundles only.
+The clean export ran 251 Python checks, with 238 passing and 13 explicit skips.
+
+A fresh private GitHub clone, isolated Python environment, new HF download and
+real CUDA/browser analysis were tested on a DGX Spark. The first-use missing-header
+failure was retained and the guide corrected with compiler/Python-header requirements.
+Extracted distribution headers kept system packages untouched. The original model
+score was reproduced exactly, short prose stayed unscored, browser highlights worked,
+and the existing service process stayed healthy. Only the temporary server/tunnel
+were stopped. docs/public/FRESH-DEPLOYMENT.md and the metadata-only verification
+receipt record results; operational logs and machine paths stay private.

@@ -6,7 +6,8 @@ and DEPLOYMENT.md. Do not run acquisition, generation, training, calibration or
 historical supervisors to make the app work.
 
 1. Establish the requested destination, access method and platform from available
-   context. Check Python, NVIDIA driver, CUDA and BF16 support read-only. Reuse
+   context. Check Python, matching development headers, a C compiler, NVIDIA driver,
+   CUDA and BF16 support read-only. Reuse
    existing authorization for routine isolated installation. Do not replace shared
    environments, GPU drivers, running services or existing checkpoints.
 2. Clone the source and create a dedicated Python 3.12 environment. Use the model

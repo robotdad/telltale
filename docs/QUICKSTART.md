@@ -15,6 +15,13 @@ See the [model card](https://huggingface.co/robotdad/telltale-ettin-400m-v1#reso
 for measured memory and numerical limitations. Use an isolated environment; keep
 your installed GPU driver and other applications' environments intact.
 
+Python's matching development headers and a C compiler are also required for
+PyTorch/Triton's first-use compilation. On a dedicated Ubuntu machine, install
+`python3.12-dev` and `build-essential` through the system's package manager before
+creating the environment. On a shared machine, coordinate system package changes
+with its operator or use the isolated-header option in [deployment](DEPLOYMENT.md#python-development-headers-on-a-shared-host).
+CUDA availability alone does not test this prerequisite.
+
 ## Install and download
 
 These commands use a Linux shell, including an SSH session. No browser is needed
@@ -121,6 +128,7 @@ python local-data/models/telltale-v1/predict.py --input your-local-text.txt
 | --- | --- |
 | Download denied / repository not found | Check private-repository access and read-token login; never paste tokens into an issue |
 | CUDA/BF16 check fails | Resolve the driver/runtime/GPU support; this release has no qualified CPU fallback |
+| First analysis reports missing Python.h | Install matching Python development headers and check compiler include paths; restarting or redownloading weights will not supply headers |
 | Integrity check fails | Download the pinned revision to a fresh directory; do not edit the weights/runtime/manifest to bypass it |
 | Health works, analysis fails | Check the server console and GPU/runtime; liveness is not inference verification |
 | Unsupported prose | Supply a longer passage; do not reinterpret unsupported as human |

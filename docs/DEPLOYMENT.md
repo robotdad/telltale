@@ -74,3 +74,29 @@ idle; model caches, shared runtimes and unrelated services are outside an app up
 The SVG source and naming rules are in BRAND.md. API/window/highlight semantics are
 in DETECTOR-BACKEND.md. Model distribution and versioning are in HUGGING-FACE-RELEASE.md.
 Private operation history is retained outside publication copies.
+
+## Python development headers on a shared host
+
+The initial PyTorch/Triton kernel compilation needs a C compiler and matching
+Python development headers even when the CUDA check passes. A normal Ubuntu
+installation supplies these with `python3.12-dev` and `build-essential`. Obtain
+operator agreement before changing system packages on a shared machine.
+
+For an existing Ubuntu Python 3.12 and compiler, the headers can instead be
+downloaded from that machine's configured distribution repositories and extracted
+privately. This changes no installed system package:
+
+```bash
+mkdir -p local-data/python-dev-headers
+cd local-data/python-dev-headers
+apt-get download libpython3.12-dev
+dpkg-deb -x libpython3.12-dev_*.deb prefix
+cd ../..
+export C_INCLUDE_PATH="$PWD/local-data/python-dev-headers/prefix/usr/include/python3.12:$PWD/local-data/python-dev-headers/prefix/usr/include${C_INCLUDE_PATH:+:$C_INCLUDE_PATH}"
+```
+
+Keep that environment variable on the serving process and when using `predict.py`.
+Match the headers to the selected interpreter and distribution; this option is
+not a general cross-platform package recipe. If your compiler or distribution
+cannot supply them, resolve that prerequisite with the operator. Do not disable
+optimized kernels or change model precision to hide a compilation failure.

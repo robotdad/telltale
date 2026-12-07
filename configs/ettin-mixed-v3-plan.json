@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "record_kind": "training_plan_not_launch_config",
+  "execution_authorized": false,
+  "status": "awaiting_plan_review_no_training_started",
+  "plan": "docs/ETTIN-MIXED-TRAINING-PLAN.md",
+  "backbone": "jhu-clsp/ettin-encoder-400m",
+  "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+  "input_policy": "encoder-layout-v2",
+  "window_words": 200,
+  "window_actual_word_band": [180, 220],
+  "natural_forms": "whole poetry/correspondence, including short returns; separately reported",
+  "cutoff": 0.5,
+  "generator_roles": "configs/generator_roles.json",
+  "primary_generator_ids": ["gpt-6.2-sol", "gpt-6.1-terra", "gpt-6-luna", "claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"],
+  "availability_before_preflight_filters": {
+    "original_human_roots": 500,
+    "new_human_anchors": 300,
+    "original_current_generator_training_units": 3256,
+    "conditional_training_cases": 5400,
+    "conditional_prose_at_least_180_recorded_words": 1921,
+    "conditional_natural_form_returns": 1800,
+    "conditional_prose_below_180_recorded_words": 1679,
+    "conditional_passage_examples_upper_bound": 3721,
+    "original_control_examples_upper_bound": 4056,
+    "conditional_arm_examples_upper_bound": 7777,
+    "counts_are_materialized_admitted_manifest": false
+  },
+  "training_data_gates": [
+    "hashes and source reconstruction pass",
+    "selected response bound to exact run/custom ID/model/output hash",
+    "no pending copying check or unresolved candidate in primary loss",
+    "confirmed copied wording excluded from hard AI-authorship supervision",
+    "cross-collection group/duplicate checks; quarantine conflicts without resplitting freezes",
+    "exact canonical window/label alignment; no truncation or invented padding",
+    "publish final admitted counts, group IDs, weights and manifest hashes"
+  ],
+  "arms": [
+    {
+      "run": "encoder-ettin-mixed-v3-original-control",
+      "initialization": "pinned pretrained backbone; seeded new passage head",
+      "data": "original current-generator passages plus original/fresh human roots",
+      "epochs": 3,
+      "learning_rate": 0.00002
+    },
+    {
+      "run": "encoder-ettin-mixed-v3-conditional",
+      "initialization": "same pretrained backbone/head initialization as original-control",
+      "data": "original-control plus every admitted isolated conditional passage/natural form",
+      "epochs": 3,
+      "learning_rate": 0.00002
+    },
+    {
+      "run": "encoder-ettin-mixed-v3-localizer",
+      "initialization": "selected conditional-arm encoder; seeded new token head",
+      "data": "every admitted mixed case, up to 3 deterministic transition/interior windows; pure human/AI replay",
+      "launch_gate": "separate training authorization plus a conditional epoch passing human-error gate and improving conditional macro-genre recall over retained conservative baseline",
+      "epochs": 3,
+      "encoder_learning_rate": 0.00001,
+      "head_learning_rate": 0.00002
+    }
+  ],
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "microbatch": 2,
+  "effective_batch": 32,
+  "seed": 42,
+  "precision": "float32 parameters and optimizer, bf16 autocast",
+  "attention": "sdpa",
+  "max_tokens_without_new_amendment": 7999,
+  "exposure": "every admitted row/window once per epoch, deterministic group-interleaved shuffle; weight sibling groups instead of subsampling AI roots",
+  "passage_loss": "equal human/AI, equal genres; B generated loss half original/half conditional; then equal model/condition/group/root weights; human pool half original/half fresh",
+  "localization_loss": "token cross-entropy; equal origin and pure/mixed pool totals, equal genre then generator/condition/group/root weights; divide parent weights across windows/tokens",
+  "development_selection": {
+    "pure_human_false_flags_max": 0,
+    "mixed_human_false_highlight_max": "retained encoder-ettin-layout-v2-head-500 at 200 windows on identical development inputs",
+    "rank_passing_epochs": ["highest equal-cohort macro-genre AI recall", "fewest highlighted human characters", "earliest epoch"],
+    "no_passing_epoch": "report failure and keep original detector default; no cutoff tuning"
+  },
+  "calibration": "unused; no threshold fitting",
+  "opened_tests": "diagnostic/regression only, not fresh blind successor confirmation",
+  "new_generation": false,
+  "paid_judge_calls": false,
+  "gpu_policy": "one existing DGX Spark GPU job at a time; wait for Gemma inference completion",
+  "time_estimate_hours_including_development_scans": [2, 4],
+  "estimated_not_measured_for_successor": true
+}

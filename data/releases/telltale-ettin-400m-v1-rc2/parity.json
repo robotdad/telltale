@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "tensor_count": 172,
+  "tensor_values_bitwise_identical": true,
+  "tokenizer_ids_and_offsets_identical": true,
+  "logit_max_absolute_difference": 0,
+  "word_max_absolute_difference": 0.0,
+  "identical_execution_geometry": true,
+  "synthetic_cases": [
+    {
+      "case": 0,
+      "words": 180,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.9999916019279651,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 1,
+      "words": 200,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.9999904837483059,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 2,
+      "words": 219,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.999989216687777,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 3,
+      "words": 240,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.999989216687777,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 4,
+      "words": 400,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.999989216687777,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 5,
+      "words": 500,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.999989216687777,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 6,
+      "words": 75,
+      "status": "unsupported_length",
+      "flagged": null,
+      "document_score": null,
+      "matching_coordinates_and_scores": true
+    },
+    {
+      "case": 7,
+      "words": 207,
+      "status": "scored",
+      "flagged": true,
+      "document_score": 0.9999838124185639,
+      "matching_coordinates_and_scores": true
+    }
+  ],
+  "document_scores_and_highlights_identical": true,
+  "precision": "FP32 weights, CUDA/BF16 logits, CPU float64 softmax; SDPA; same batching/padding",
+  "no_claim_of_cross_batch_or_cross_hardware_identity": true,
+  "trained_model_accuracy_not_reassessed": true,
+  "elapsed_seconds": 69.03,
+  "peak_torch_cuda_allocated_bytes": 1801231360,
+  "host_peak_rss_kib": 5564416
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "collection_id": "fixed-human-1000-v1",
+  "purpose": "Explicit per-sample genre labels omitted from the initial metadata-only core index export; selection, source text, hashes and splits are unchanged.",
+  "base_freeze_sha256": "80b52c834e85918dfbad1a7e2484356e2a4d62387ffe8e2e29e32f26e8cc18c1",
+  "private_humans_sha256": "69c5d733589886ed1df99cdf83fca0a02c6f90a65221da00f83f98842e4c597f",
+  "labels_file": "sample-labels.jsonl",
+  "labels_sha256": "446d7910abb04fca5be322a1af1f0033c9cdf74e24520f4b9874613c197e9c76",
+  "join_key": "excerpt_id",
+  "rows": 1000,
+  "human_collection_remains_closed": true,
+  "original_base_freeze_sha256": "7808ec68c431ee90c5de2e5ceaec01e711ca10ad8f1bceb10342fde4dc27735c",
+  "publication_view": true
+}

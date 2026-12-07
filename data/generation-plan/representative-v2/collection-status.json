@@ -1,0 +1,327 @@
+{
+  "collection_id": "generated-representative-v2",
+  "status": "frozen",
+  "assignments_planned": 800,
+  "assignments_authored": 800,
+  "base_request_slots": 8000,
+  "existing_reuse": 0,
+  "generation_started": true,
+  "requests_submitted": 8000,
+  "accepted_works": 6774,
+  "selected_units_target_per_model": 1000,
+  "selected_units_actual": null,
+  "legacy_collection": "generated-legacy-v1",
+  "legacy_preserved_candidates": 3078,
+  "local_model_use_authorized": false,
+  "continuation_policy_status": "single_response_agreed",
+  "research_refresh_before_training": "required_not_completed",
+  "continuations_enabled": false,
+  "assignments_approved": 800,
+  "responses_collected": 8000,
+  "outcomes": {
+    "response_with_text": 8000
+  },
+  "generated_collection_frozen": true,
+  "last_updated_at": "2026-12-06T10:09:43.343400+00:00",
+  "batches": [
+    {
+      "shard": "pilot-12",
+      "model_key": "gpt4o",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "batch_6b14ba5e56d08190a483a0404c5a4e84",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:28:59.628343+00:00",
+      "collected_at": "2026-12-06T01:43:29.815048+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "haiku",
+      "model": "claude-haiku-5-5",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "msgbatch_01QFcfoZAHEsVarasWiDPvrp",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:28:57.859132+00:00",
+      "collected_at": "2026-12-06T01:43:29.762448+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "luna",
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "state": "collected",
+      "route": "batch_recovery_and_regular",
+      "count": 12,
+      "batch_id": "batch_6b14d3de548c8190abebbaf5b2591543",
+      "provider_status": "cancelled",
+      "submitted_at": "2026-12-06T03:17:46.701507+00:00",
+      "collected_at": "2026-12-06T09:30:54.348989+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "opus",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "msgbatch_01F7NiY9EdVBE1fhe8h8tBnt",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:28:57.823133+00:00",
+      "collected_at": "2026-12-06T01:43:29.821048+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "opus45",
+      "model": "claude-opus-4-5-20251101",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "msgbatch_01L3MxVKtqugNvBVt1bhYAtx",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:28:57.875136+00:00",
+      "collected_at": "2026-12-06T01:43:29.796531+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "sol",
+      "model": "gpt-6.2-sol",
+      "provider": "openai",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "batch_6b14ba5e5e8081909303d124b1693fac",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:28:59.603346+00:00",
+      "collected_at": "2026-12-06T01:43:29.794518+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "sol56",
+      "model": "gpt-5.6-sol",
+      "provider": "openai",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "batch_6b14ba5e6218819081f4d82539b5d507",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:28:59.462191+00:00",
+      "collected_at": "2026-12-06T01:43:29.935424+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "sonnet",
+      "model": "claude-sonnet-5-5",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "msgbatch_01PFcXuqtcnpoiZVR2pRUxNo",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:28:57.875136+00:00",
+      "collected_at": "2026-12-06T01:43:29.770448+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "sonnet46",
+      "model": "claude-sonnet-4-6",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "msgbatch_013HdjZQMZ1zGgTLY597mAJW",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:28:57.844134+00:00",
+      "collected_at": "2026-12-06T01:43:29.804529+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "pilot-12",
+      "model_key": "terra",
+      "model": "gpt-6.1-terra",
+      "provider": "openai",
+      "state": "collected",
+      "count": 12,
+      "batch_id": "batch_6b14ba5e59708190a444629508858bad",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:28:59.534239+00:00",
+      "collected_at": "2026-12-06T01:43:29.891863+00:00",
+      "outcomes": {
+        "response_with_text": 12
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "gpt4o",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "batch_6b14be5197a48190b962d566d9221825",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:45:50.173355+00:00",
+      "collected_at": "2026-12-06T01:57:39.923053+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "haiku",
+      "model": "claude-haiku-5-5",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "msgbatch_01BZ5YPkSmv1dkdVsJnTr9Bx",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:45:49.751692+00:00",
+      "collected_at": "2026-12-06T01:57:40.528329+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "luna",
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "state": "collected",
+      "route": "regular",
+      "count": 788,
+      "collected_at": "2026-12-06T09:45:07.157164+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "opus",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "msgbatch_01VYPyeaUVM6e4V9iYpQCrdF",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:45:49.675844+00:00",
+      "collected_at": "2026-12-06T04:36:38.104141+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "opus45",
+      "model": "claude-opus-4-5-20251101",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "msgbatch_017eMbaX3eb7U7whsjrA97SC",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:45:49.755692+00:00",
+      "collected_at": "2026-12-06T01:52:32.945748+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "sol",
+      "model": "gpt-6.2-sol",
+      "provider": "openai",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "batch_6b14be51645c8190a45f9d6c512fdfde",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:45:50.010804+00:00",
+      "collected_at": "2026-12-06T01:52:33.146085+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "sol56",
+      "model": "gpt-5.6-sol",
+      "provider": "openai",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "batch_6b14be516c6c8190bc355954d3a3afab",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:45:50.008803+00:00",
+      "collected_at": "2026-12-06T02:30:29.143061+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "sonnet",
+      "model": "claude-sonnet-5-5",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "msgbatch_01Kw9WRWwMVfAHRMRtmnwCiK",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:45:49.689843+00:00",
+      "collected_at": "2026-12-06T01:52:32.837457+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "sonnet46",
+      "model": "claude-sonnet-4-6",
+      "provider": "anthropic",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "msgbatch_01RuH9kgtV4ekhzhi4SBXcSx",
+      "provider_status": "ended",
+      "submitted_at": "2026-12-06T01:45:49.688841+00:00",
+      "collected_at": "2026-12-06T01:52:32.753433+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    },
+    {
+      "shard": "remainder-788",
+      "model_key": "terra",
+      "model": "gpt-6.1-terra",
+      "provider": "openai",
+      "state": "collected",
+      "count": 788,
+      "batch_id": "batch_6b14be51c070819099427f77e23700d5",
+      "provider_status": "completed",
+      "submitted_at": "2026-12-06T01:45:50.366137+00:00",
+      "collected_at": "2026-12-06T01:52:33.605650+00:00",
+      "outcomes": {
+        "response_with_text": 788
+      }
+    }
+  ]
+}

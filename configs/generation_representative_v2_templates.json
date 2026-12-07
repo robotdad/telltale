@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "version": "representative-v2-complete-works",
+  "status": "initial_templates_recorded_no_requests_submitted",
+  "concise": "{task}\n\n{form_instruction} Return only the requested work. Do not use tools.",
+  "contextual": "Context: {context}\nAudience: {audience}\nPurpose: {purpose}\n\n{task}\n\n{form_instruction} Return only the requested work. Do not use tools.",
+  "constrained": "{task}\n\nWriting constraints:\n{constraints}\n\n{form_instruction} Return only the requested work. Do not use tools.",
+  "form_instructions": {
+    "prose": "",
+    "poetry": "Preserve verse line and stanza breaks.",
+    "correspondence": "Use the requested letter or email form, with a greeting and closing when appropriate."
+  },
+  "policy": "Request a complete work in its named form. No length target or authorship-style steering. No human passage or source reconstruction. Exact rendered prompts saved. Form constraints cannot silently impose length targets.",
+  "role": "authoring_examples_only_not_runtime_wrappers",
+  "runtime_prompt_source": "datasets/generated/briefs/representative-v2"
+}

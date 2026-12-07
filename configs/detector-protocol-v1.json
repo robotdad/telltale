@@ -1,0 +1,14 @@
+{
+  "study": "detector-protocol-v1",
+  "seed": 42,
+  "human_freeze_sha256": "7808ec68c431ee90c5de2e5ceaec01e711ca10ad8f1bceb10342fde4dc27735c",
+  "generated_freeze_sha256": "7307dacf473393747817fe26b0d60e336645dc2bad4afe21c85e156fe9c87943",
+  "lengths": [200, 500, 1000],
+  "conditions": ["original", "layout_normalized"],
+  "controls": ["length", "format", "word", "character", "word_character"],
+  "tfidf": {"max_features_per_branch": 30000, "word_ngrams": [1, 2], "char_ngrams": [3, 5], "sublinear_tf": true, "min_df": 1},
+  "logistic": {"C": 1.0, "solver": "liblinear", "max_iter": 1000},
+  "development_threshold": 0.5,
+  "operating_max_calibration_human_fpr": 0.05,
+  "bootstrap_replicates": 2000
+}

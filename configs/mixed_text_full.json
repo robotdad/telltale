@@ -1,0 +1,33 @@
+{
+  "collection": "mixed-text-v1-full-200-v1",
+  "human_collection": "mixed-human-600-v1.1",
+  "models": [
+    "sol",
+    "opus",
+    "terra",
+    "luna",
+    "sonnet",
+    "haiku"
+  ],
+  "conditions": [
+    "append",
+    "prepend",
+    "infill"
+  ],
+  "primary_window_words": 200,
+  "comparison_window_words": 500,
+  "max_total_attempts_per_case": 3,
+  "length_eligibility": "assembled document >=200 whitespace words, with nonempty human and AI spans; not a 200-AI-word minimum",
+  "retry_reasons": [
+    "assembled_document_below_200_words"
+  ],
+  "retry_for_500_comparison": false,
+  "retain_every_return": true,
+  "reuse_main_pilot_as_attempt_one": true,
+  "request_word_counts": false,
+  "automatic_continuations": false,
+  "fidelity_or_detector_score_retries": false,
+  "poll_interval_seconds": 60,
+  "straggler_review_hours": 6,
+  "execution_authorized": true
+}

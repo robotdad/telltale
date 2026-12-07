@@ -1,0 +1,29 @@
+{
+  "include": [
+    "README.md", "AGENTS.md", "LICENSE", ".gitignore", ".gitattributes", "pyproject.toml",
+    "prose_detector/**/*.py", "prose_detector/review/*.cs", "prose_detector/commands.json", "prose_detector/backend/web/*",
+    "tests/*.py", "tests/*.js", "assets/brand/telltale/*.svg",
+    "configs/*.json", "configs/environments/README.md",
+    "docs/*.md", "docs/public/*.md",
+    "datasets/generated/*.md", "datasets/generated/*.json", "datasets/generated/briefs/**/*",
+    "data/collections/fixed-human-1000-v1/*", "data/collections/mixed-human-600-v1.1/*",
+    "data/collections/generated-representative-v2/*",
+    "data/generation-plan/representative-v2/assignment-index.jsonl",
+    "data/generation-plan/representative-v2/supplement-01/assignment-index.jsonl",
+    "data/generation-plan/representative-v2/slot-matrix.jsonl",
+    "data/generation-plan/representative-v2/model-output-limits.json",
+    "data/generation-plan/representative-v2/collection-status.json",
+    "data/generation-plan/representative-v2/supplement-01/current-freeze.json",
+    "data/experiments/**/*metrics.json", "data/experiments/**/*preflight.json",
+    "data/experiments/ettin-mixed-v3-c/abc-document-comparison.json",
+    "data/experiments/ettin-mixed-v3-c/C/selection.json",
+    "data/releases/*/*.json",
+    "release/huggingface/**/*", "release/source-policy.json",
+    "scripts/windows/check-token-near.ps1", "scripts/windows/Set-TypeSafeKey.ps1"
+  ],
+  "exclude": ["configs/history/*", "**/*.pdf", "**/*.pt", "**/*.bin", "**/*.safetensors"],
+  "publication_hash_links": [
+    ["data/collections/fixed-human-1000-v1/metadata-addendum.json", "base_freeze_sha256", "data/collections/fixed-human-1000-v1/freeze.json"],
+    ["configs/generation_fixed_humans.json", "human_freeze_sha256", "data/collections/fixed-human-1000-v1/freeze.json"]
+  ]
+}

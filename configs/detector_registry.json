@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "encoder-ettin-layout-v2-head-200",
+      "backbone": "jhu-clsp/ettin-encoder-400m",
+      "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+      "run": "encoder-ettin-layout-v2",
+      "adapter": "prose_detector.backend.adapters:EttinAdapter",
+      "train_words": 200,
+      "input_policy": "encoder-layout-v2",
+      "checkpoint": "/local/telltale/experiments/encoder-ettin-layout-v2/best-200.pt",
+      "checkpoint_sha256": "32e8fc5eedeb3748935638ac1d27224aa1da3e206f9055a993d2fb248e4c96b8",
+      "cache_dir": "/local/telltale/experiments/encoder-ettin-layout-v2/cache",
+      "batch_size": 8,
+      "adapter_sha256": "6c6362133c7a19bc6d197b02ed0fa767713e1c981b6c9fe58d3a3863eaafae11"
+    },
+    {
+      "id": "encoder-ettin-layout-v2-head-500",
+      "backbone": "jhu-clsp/ettin-encoder-400m",
+      "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+      "run": "encoder-ettin-layout-v2",
+      "adapter": "prose_detector.backend.adapters:EttinAdapter",
+      "train_words": 500,
+      "input_policy": "encoder-layout-v2",
+      "checkpoint": "/local/telltale/experiments/encoder-ettin-layout-v2/best-500.pt",
+      "checkpoint_sha256": "104f51075c012c2f0d58750c73f16008ddd99781c02a955ba7291c37496e43d3",
+      "cache_dir": "/local/telltale/experiments/encoder-ettin-layout-v2/cache",
+      "batch_size": 8,
+      "adapter_sha256": "6c6362133c7a19bc6d197b02ed0fa767713e1c981b6c9fe58d3a3863eaafae11"
+    },
+    {
+      "id": "gemma-layout-v2-head-200",
+      "backbone": "google/gemma-4-26B-A4B",
+      "revision": "24548b62aa021d562695c04aaf7758a1ea47990b",
+      "run": "gemma-layout-v2",
+      "adapter": "prose_detector.backend.adapters:GemmaAdapter",
+      "train_words": 200,
+      "input_policy": "encoder-layout-v2",
+      "checkpoint": "/local/telltale/experiments/gemma-layout-v2/frozen-head-200.pt",
+      "checkpoint_sha256": "c2e51322ee6e270627ff1b216f19fcb42211b191c754a764ba0bad34b4aeb259",
+      "backbone_path": "/local/telltale/experiments/gemma-layout-v2/cache/models--google--gemma-4-26B-A4B/snapshots/24548b62aa021d562695c04aaf7758a1ea47990b",
+      "feature_cache": "/local/telltale/experiments/document-backend-v1/gemma-features.sqlite",
+      "adapter_sha256": "6c6362133c7a19bc6d197b02ed0fa767713e1c981b6c9fe58d3a3863eaafae11"
+    },
+    {
+      "id": "gemma-layout-v2-head-500",
+      "backbone": "google/gemma-4-26B-A4B",
+      "revision": "24548b62aa021d562695c04aaf7758a1ea47990b",
+      "run": "gemma-layout-v2",
+      "adapter": "prose_detector.backend.adapters:GemmaAdapter",
+      "train_words": 500,
+      "input_policy": "encoder-layout-v2",
+      "checkpoint": "/local/telltale/experiments/gemma-layout-v2/frozen-head-500.pt",
+      "checkpoint_sha256": "7765aafb985bd81aba3c260b7d3227e5dfe8417011bf7ec5f5cdcc313df6b2c1",
+      "backbone_path": "/local/telltale/experiments/gemma-layout-v2/cache/models--google--gemma-4-26B-A4B/snapshots/24548b62aa021d562695c04aaf7758a1ea47990b",
+      "feature_cache": "/local/telltale/experiments/document-backend-v1/gemma-features.sqlite",
+      "adapter_sha256": "6c6362133c7a19bc6d197b02ed0fa767713e1c981b6c9fe58d3a3863eaafae11"
+    }
+  ]
+}

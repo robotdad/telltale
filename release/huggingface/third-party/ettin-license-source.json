@@ -1,0 +1,10 @@
+{
+  "model": "jhu-clsp/ettin-encoder-400m",
+  "model_revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+  "model_license_declaration": "mit",
+  "model_license_url": "https://huggingface.co/jhu-clsp/ettin-encoder-400m/blob/7662476d60abb071a5bd319c9f3074f3072c062d/README.md",
+  "notice_source": "https://raw.githubusercontent.com/JHU-CLSP/ettin-encoder-vs-decoder/6cbf954a2ecaa7c753be6468a1bccdef401d5f93/LICENSE",
+  "notice_git_commit": "6cbf954a2ecaa7c753be6468a1bccdef401d5f93",
+  "notice_sha256": "7e096e455b9dac457008fa960d25e64066416f417a71c7ad61fbdd65158ba9b9",
+  "note": "Pinned model repository declares MIT but contains no separate LICENSE file; notice preserved from linked upstream Ettin source repository."
+}

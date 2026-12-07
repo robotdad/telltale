@@ -1,0 +1,5809 @@
+{
+  "development_units": 887,
+  "environment": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12 (main, Jan 14 2026, 19:30:21) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "implementation_sha256": "98a333e10320cbc125916dd579b1216b199d81ec310dccbbc44e9dcac900544a",
+  "predictions_sha256": "4e87c3ba13582bef9a479619db1d7019551b15fddfcbbab46ab1883e19160f5f",
+  "protocol_sha256": "19f9c25d9356a404acac0798a72a852699bf1bb9bc96f306a63f81d49f82379c",
+  "results": [
+    {
+      "control": "length",
+      "length": 200,
+      "macro_genre_ba": 0.4937190558878661,
+      "pooled": {
+        "balanced_accuracy": 0.5151778907242693,
+        "false_positives": 53,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 441
+      },
+      "pooled_interval": [
+        0.45536269317253114,
+        0.5864292813564995
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 304
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 53
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 53,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 84
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.32222222222222224,
+            "false_positives": 10,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 58
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.4962264150943396,
+            "false_positives": 11,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 115
+          },
+          "expository": {
+            "balanced_accuracy": 0.5725085910652921,
+            "false_positives": 2,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 27
+          },
+          "fiction": {
+            "balanced_accuracy": 0.5265158371040723,
+            "false_positives": 17,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 162
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.4892857142857143,
+            "false_positives": 9,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 33
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5555555555555556,
+            "false_positives": 4,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 46
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 28,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 15,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 67
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 46
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 9,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 29
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 57
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 22
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 56
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 45
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 51
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "format",
+      "length": 200,
+      "macro_genre_ba": 0.9744933612858141,
+      "pooled": {
+        "balanced_accuracy": 0.9810228716645489,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 765
+      },
+      "pooled_interval": [
+        0.9681535883561988,
+        0.9919257162893207
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 505
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 81
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 179
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9858490566037736,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 206
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.8611111111111112,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 74
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 92
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 79
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 81
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 81
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "word",
+      "length": 200,
+      "macro_genre_ba": 0.960598622613051,
+      "pooled": {
+        "balanced_accuracy": 0.9718233799237611,
+        "false_positives": 5,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 782
+      },
+      "pooled_interval": [
+        0.9378482142857143,
+        0.996778557562346
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 518
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 5,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9976415094339622,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 211
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.9909502262443439,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 217
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.8,
+            "false_positives": 4,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 4,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 92
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "character",
+      "length": 200,
+      "macro_genre_ba": 0.9939159480918637,
+      "pooled": {
+        "balanced_accuracy": 0.9918233799237611,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 782
+      },
+      "pooled_interval": [
+        0.97847038631694,
+        0.9988194278428559
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 518
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9952830188679245,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 210
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.9932126696832579,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 218
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 93
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "word_character",
+      "length": 200,
+      "macro_genre_ba": 0.99430902985287,
+      "pooled": {
+        "balanced_accuracy": 0.9924587039390089,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 783
+      },
+      "pooled_interval": [
+        0.979470204999175,
+        0.9993835151051881
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 519
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9976415094339622,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 211
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.9932126696832579,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 218
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 92
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "length",
+      "length": 200,
+      "macro_genre_ba": 0.5071828387189327,
+      "pooled": {
+        "balanced_accuracy": 0.5410609911054638,
+        "false_positives": 51,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 466
+      },
+      "pooled_interval": [
+        0.47566932826463737,
+        0.6134178707204418
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 321
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 50
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 51,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 95
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.3,
+            "false_positives": 10,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 54
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.5683962264150944,
+            "false_positives": 10,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 135
+          },
+          "expository": {
+            "balanced_accuracy": 0.574914089347079,
+            "false_positives": 1,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 21
+          },
+          "fiction": {
+            "balanced_accuracy": 0.5272398190045249,
+            "false_positives": 19,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 180
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.5003246753246753,
+            "false_positives": 7,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 27
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5722222222222222,
+            "false_positives": 4,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 49
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 29,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 15,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 72
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 44
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 6,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 72
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 25
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 66
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 28
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 63
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 41
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 55
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "format",
+      "length": 200,
+      "macro_genre_ba": 0.6379848774781668,
+      "pooled": {
+        "balanced_accuracy": 0.6434053367217281,
+        "false_positives": 44,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 572
+      },
+      "pooled_interval": [
+        0.59160967521698,
+        0.7011600371309469
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 399
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 58
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 44,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 115
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.6111111111111112,
+            "false_positives": 7,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 83
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.6231132075471698,
+            "false_positives": 8,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 137
+          },
+          "expository": {
+            "balanced_accuracy": 0.7481099656357388,
+            "false_positives": 4,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 74
+          },
+          "fiction": {
+            "balanced_accuracy": 0.6246153846153846,
+            "false_positives": 13,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 170
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.6431818181818182,
+            "false_positives": 7,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 49
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5777777777777777,
+            "false_positives": 5,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 59
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 19,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 13,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 64
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 10,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 76
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 60
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 59
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 57
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 69
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 51
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "word",
+      "length": 200,
+      "macro_genre_ba": 0.960598622613051,
+      "pooled": {
+        "balanced_accuracy": 0.9718233799237611,
+        "false_positives": 5,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 782
+      },
+      "pooled_interval": [
+        0.9378482142857143,
+        0.996778557562346
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 518
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 5,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9976415094339622,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 211
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.9909502262443439,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 217
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.8,
+            "false_positives": 4,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 4,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 92
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "character",
+      "length": 200,
+      "macro_genre_ba": 0.9893561996641909,
+      "pooled": {
+        "balanced_accuracy": 0.9911880559085133,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 781
+      },
+      "pooled_interval": [
+        0.9803734483255707,
+        0.9986721541837932
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 517
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9929245283018868,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 209
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.9932126696832579,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 218
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 93
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 88
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "word_character",
+      "length": 200,
+      "macro_genre_ba": 0.9859756965195366,
+      "pooled": {
+        "balanced_accuracy": 0.9874587039390088,
+        "false_positives": 2,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 783
+      },
+      "pooled_interval": [
+        0.9715091190841616,
+        0.9987578409414517
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 519
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 2,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9976415094339622,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 211
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.9932126696832579,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 218
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 92
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "length",
+      "length": 500,
+      "macro_genre_ba": 0.4500075094925318,
+      "pooled": {
+        "balanced_accuracy": 0.45555908513341803,
+        "false_positives": 85,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 599
+      },
+      "pooled_interval": [
+        0.38844681205683457,
+        0.531711238012603
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 348
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 81
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 85,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 170
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.19999999999999998,
+            "false_positives": 8,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 18
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.4693396226415094,
+            "false_positives": 20,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 199
+          },
+          "expository": {
+            "balanced_accuracy": 0.5020618556701031,
+            "false_positives": 12,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 78
+          },
+          "fiction": {
+            "balanced_accuracy": 0.5,
+            "false_positives": 25,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.4675324675324675,
+            "false_positives": 20,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 72
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5611111111111111,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 11
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 33,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 17,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 72
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 70
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 27,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 81
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 47
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 7,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 62
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 61
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 72
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 66
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "format",
+      "length": 500,
+      "macro_genre_ba": 0.9731481481481481,
+      "pooled": {
+        "balanced_accuracy": 0.9822935196950444,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 767
+      },
+      "pooled_interval": [
+        0.968856007007929,
+        0.9941052564281592
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 503
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.8888888888888888,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 70
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 88
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 93
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 79
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 80
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "word",
+      "length": 500,
+      "macro_genre_ba": 0.9662638195643046,
+      "pooled": {
+        "balanced_accuracy": 0.9737293519695045,
+        "false_positives": 5,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 785
+      },
+      "pooled_interval": [
+        0.946609764360403,
+        0.9941186947677301
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 522
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 5,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 181
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 0.9948453608247423,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 96
+          },
+          "fiction": {
+            "balanced_accuracy": 0.977737556561086,
+            "false_positives": 1,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 220
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.85,
+            "false_positives": 3,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 4,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "character",
+      "length": 500,
+      "macro_genre_ba": 0.996289592760181,
+      "pooled": {
+        "balanced_accuracy": 0.9943646759847522,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 786
+      },
+      "pooled_interval": [
+        0.9830046028789832,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 522
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.977737556561086,
+            "false_positives": 1,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 220
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 90
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "word_character",
+      "length": 500,
+      "macro_genre_ba": 0.9950791855203619,
+      "pooled": {
+        "balanced_accuracy": 0.9937293519695045,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 785
+      },
+      "pooled_interval": [
+        0.9816190705586791,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 521
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.995475113122172,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 219
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 90
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "length",
+      "length": 500,
+      "macro_genre_ba": 0.4822936674745089,
+      "pooled": {
+        "balanced_accuracy": 0.5055908513341805,
+        "false_positives": 60,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 481
+      },
+      "pooled_interval": [
+        0.4342309635843774,
+        0.5853606984030699
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 298
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 66
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 60,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 117
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.17222222222222222,
+            "false_positives": 9,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 22
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.5523584905660377,
+            "false_positives": 13,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 160
+          },
+          "expository": {
+            "balanced_accuracy": 0.6085910652920963,
+            "false_positives": 2,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 34
+          },
+          "fiction": {
+            "balanced_accuracy": 0.4638009049773756,
+            "false_positives": 25,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 205
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.4912337662337662,
+            "false_positives": 11,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 41
+          },
+          "poetry": {
+            "balanced_accuracy": 0.6055555555555555,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 19
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 31,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 18,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 70
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 56
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 10,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 72
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 26
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 64
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 34
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 62
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 44
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 53
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "format",
+      "length": 500,
+      "macro_genre_ba": 0.6595873330111061,
+      "pooled": {
+        "balanced_accuracy": 0.6660292249047015,
+        "false_positives": 41,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 584
+      },
+      "pooled_interval": [
+        0.6141864905380443,
+        0.7228560465159107
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 402
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 62
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 41,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 120
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.65,
+            "false_positives": 6,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 81
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.6193396226415094,
+            "false_positives": 9,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 146
+          },
+          "expository": {
+            "balanced_accuracy": 0.8278350515463917,
+            "false_positives": 3,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 83
+          },
+          "fiction": {
+            "balanced_accuracy": 0.6514027149321266,
+            "false_positives": 12,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 173
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.6811688311688311,
+            "false_positives": 6,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 51
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5277777777777778,
+            "false_positives": 5,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 50
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 20,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 11,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 69
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 67
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 8,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 79
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 66
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 60
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 48
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 74
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 53
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "word",
+      "length": 500,
+      "macro_genre_ba": 0.9662638195643046,
+      "pooled": {
+        "balanced_accuracy": 0.9737293519695045,
+        "false_positives": 5,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 785
+      },
+      "pooled_interval": [
+        0.946609764360403,
+        0.9941186947677301
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 522
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 5,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 181
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 0.9948453608247423,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 96
+          },
+          "fiction": {
+            "balanced_accuracy": 0.977737556561086,
+            "false_positives": 1,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 220
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.85,
+            "false_positives": 3,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 4,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "character",
+      "length": 500,
+      "macro_genre_ba": 0.9875631776658413,
+      "pooled": {
+        "balanced_accuracy": 0.9887293519695044,
+        "false_positives": 2,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 785
+      },
+      "pooled_interval": [
+        0.9739583333333333,
+        0.9994082840236687
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 521
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 2,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9976415094339622,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 211
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.977737556561086,
+            "false_positives": 1,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 220
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 90
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "word_character",
+      "length": 500,
+      "macro_genre_ba": 0.9867458521870286,
+      "pooled": {
+        "balanced_accuracy": 0.9887293519695044,
+        "false_positives": 2,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 785
+      },
+      "pooled_interval": [
+        0.9731182795698925,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 521
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 2,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.995475113122172,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 219
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 90
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "length",
+      "length": 1000,
+      "macro_genre_ba": 0.4738380273896367,
+      "pooled": {
+        "balanced_accuracy": 0.44760482846251587,
+        "false_positives": 81,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 555
+      },
+      "pooled_interval": [
+        0.3597240144805773,
+        0.5338434295500616
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 311
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 71
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 81,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 173
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.4722222222222222,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 4
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.4386792452830189,
+            "false_positives": 20,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 186
+          },
+          "expository": {
+            "balanced_accuracy": 0.5,
+            "false_positives": 15,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 0.4321266968325792,
+            "false_positives": 25,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 191
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.5,
+            "false_positives": 20,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 0
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 33,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 10,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 54
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 71
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 30,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 66
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 7,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 45
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 66
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 50
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 73
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 62
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "format",
+      "length": 1000,
+      "macro_genre_ba": 0.9722222222222223,
+      "pooled": {
+        "balanced_accuracy": 0.9816581956797967,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 766
+      },
+      "pooled_interval": [
+        0.9680264367850601,
+        0.9934299133271941
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 502
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.8833333333333333,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 69
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 88
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 93
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 79
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 79
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "word",
+      "length": 1000,
+      "macro_genre_ba": 0.9708333333333332,
+      "pooled": {
+        "balanced_accuracy": 0.98,
+        "false_positives": 4,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 787
+      },
+      "pooled_interval": [
+        0.9541272701741248,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 523
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 4,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.85,
+            "false_positives": 3,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 3,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "character",
+      "length": 1000,
+      "macro_genre_ba": 0.9996069182389937,
+      "pooled": {
+        "balanced_accuracy": 0.9993646759847522,
+        "false_positives": 0,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 786
+      },
+      "pooled_interval": [
+        0.9980025297822751,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 522
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9976415094339622,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 211
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 85
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "word_character",
+      "length": 1000,
+      "macro_genre_ba": 1.0,
+      "pooled": {
+        "balanced_accuracy": 1.0,
+        "false_positives": 0,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 787
+      },
+      "pooled_interval": [
+        1.0,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 523
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "original"
+    },
+    {
+      "control": "length",
+      "length": 1000,
+      "macro_genre_ba": 0.5170547863894032,
+      "pooled": {
+        "balanced_accuracy": 0.5325794155019059,
+        "false_positives": 56,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 492
+      },
+      "pooled_interval": [
+        0.4612322764397713,
+        0.6054731716362209
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 298
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 69
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 56,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 125
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.3277777777777778,
+            "false_positives": 5,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 14
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.5509433962264152,
+            "false_positives": 14,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 170
+          },
+          "expository": {
+            "balanced_accuracy": 0.6625429553264605,
+            "false_positives": 1,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 38
+          },
+          "fiction": {
+            "balanced_accuracy": 0.48642533936651583,
+            "false_positives": 25,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 215
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.5301948051948051,
+            "false_positives": 11,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 47
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5444444444444444,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 8
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 31,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 13,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 68
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 58
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 9,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 73
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 29
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 2,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 63
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 39
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 60
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 50
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 52
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "format",
+      "length": 1000,
+      "macro_genre_ba": 0.6434842359174144,
+      "pooled": {
+        "balanced_accuracy": 0.6422172808132147,
+        "false_positives": 45,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 578
+      },
+      "pooled_interval": [
+        0.5894758163801497,
+        0.6971636858049901
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 406
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 60
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 45,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 112
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 0.7055555555555555,
+            "false_positives": 5,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 82
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.4910377358490566,
+            "false_positives": 13,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 134
+          },
+          "expository": {
+            "balanced_accuracy": 0.8175257731958763,
+            "false_positives": 3,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 81
+          },
+          "fiction": {
+            "balanced_accuracy": 0.6517647058823529,
+            "false_positives": 13,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 182
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.6616883116883117,
+            "false_positives": 6,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 48
+          },
+          "poetry": {
+            "balanced_accuracy": 0.5333333333333333,
+            "false_positives": 5,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 51
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 22,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 11,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 72
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 69
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 8,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 77
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 74
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 3,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 53
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 43
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 71
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 73
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 46
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "word",
+      "length": 1000,
+      "macro_genre_ba": 0.9708333333333332,
+      "pooled": {
+        "balanced_accuracy": 0.98,
+        "false_positives": 4,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 787
+      },
+      "pooled_interval": [
+        0.9541272701741248,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 523
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 4,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 0.975,
+            "false_positives": 1,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.85,
+            "false_positives": 3,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 3,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "character",
+      "length": 1000,
+      "macro_genre_ba": 0.9992138364779874,
+      "pooled": {
+        "balanced_accuracy": 0.9987293519695044,
+        "false_positives": 0,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 785
+      },
+      "pooled_interval": [
+        0.996778246591287,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 521
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 0.9952830188679245,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 210
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 84
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    },
+    {
+      "control": "word_character",
+      "length": 1000,
+      "macro_genre_ba": 0.9916666666666667,
+      "pooled": {
+        "balanced_accuracy": 0.995,
+        "false_positives": 1,
+        "generated": 787,
+        "humans": 100,
+        "true_positives": 787
+      },
+      "pooled_interval": [
+        0.9845360824742269,
+        1.0
+      ],
+      "slices": {
+        "condition": {
+          "baseline": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 523,
+            "humans": 0,
+            "true_positives": 523
+          },
+          "closeout": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "human": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 100,
+            "true_positives": 0
+          },
+          "supplement-01": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 182,
+            "humans": 0,
+            "true_positives": 182
+          }
+        },
+        "genre": {
+          "correspondence": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          },
+          "essays_reviews_memoir_personal_narrative": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 212,
+            "humans": 20,
+            "true_positives": 212
+          },
+          "expository": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 97,
+            "humans": 15,
+            "true_positives": 97
+          },
+          "fiction": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 221,
+            "humans": 25,
+            "true_positives": 221
+          },
+          "journalism_reportage": {
+            "balanced_accuracy": 1.0,
+            "false_positives": 0,
+            "generated": 77,
+            "humans": 20,
+            "true_positives": 77
+          },
+          "poetry": {
+            "balanced_accuracy": 0.95,
+            "false_positives": 1,
+            "generated": 90,
+            "humans": 10,
+            "true_positives": 90
+          }
+        },
+        "source": {
+          "bnc": {
+            "balanced_accuracy": null,
+            "false_positives": 1,
+            "generated": 0,
+            "humans": 43,
+            "true_positives": 0
+          },
+          "gutenberg-historical": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 19,
+            "true_positives": 0
+          },
+          "gutenberg-postwar": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 1,
+            "true_positives": 0
+          },
+          "haiku": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 89,
+            "humans": 0,
+            "true_positives": 89
+          },
+          "luna": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "oanc": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 30,
+            "true_positives": 0
+          },
+          "opus": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 94,
+            "humans": 0,
+            "true_positives": 94
+          },
+          "opus45": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "pdr": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 0,
+            "humans": 7,
+            "true_positives": 0
+          },
+          "sol": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sol56": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          },
+          "sonnet": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 82,
+            "humans": 0,
+            "true_positives": 82
+          },
+          "sonnet46": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 91,
+            "humans": 0,
+            "true_positives": 91
+          },
+          "terra": {
+            "balanced_accuracy": null,
+            "false_positives": 0,
+            "generated": 86,
+            "humans": 0,
+            "true_positives": 86
+          }
+        }
+      },
+      "transform": "layout_normalized"
+    }
+  ],
+  "run": "cpu-controls-v1",
+  "train_units": 5409,
+  "usage_sha256": "1b7a3043e2e559874b8864254b7c5a904e515c6c50bf45b8d77f357a69a98a2a"
+}

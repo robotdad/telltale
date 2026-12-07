@@ -1,0 +1,21 @@
+{
+  "study": "substantive-v3",
+  "target_human_passages": 2000,
+  "minimum_author_components": 300,
+  "minimum_publication_groups": 6,
+  "minimum_independent_corpora": 2,
+  "maximum_passages_per_author_component": 5,
+  "maximum_passages_per_work": 5,
+  "genre_targets": {"fiction": 700, "essays_reviews_memoir": 500, "journalism": 400, "expository": 300, "correspondence": 100},
+  "publication_caps": {"OANC/Slate": 400, "OANC/technical": 150},
+  "postwar_fraction_target": 0.9,
+  "training_gate": "All selected passages require recorded passage review, resolved author/work/date/rights evidence, duplicate checks and a frozen manifest; fail on unmet coverage rather than backfill with journalism.",
+  "models": {
+    "encoder": {"id": "answerdotai/ModernBERT-base", "adaptation": "Full supervised backbone fine-tuning plus classification head"},
+    "decoder": {"id": "Qwen/Qwen3.5-2B", "adaptation": "Last valid token pooling, new classification head, LoRA on language backbone"},
+    "decision": {"id": "fastino/GLiNER2.5-Decide", "revision": "9d1bfb848cd16d93ee56ccbc59cd92bf0f284d90", "adaptation": "Zero-shot label-order comparison followed by native supervised classification training"},
+    "control": "TF-IDF plus logistic regression"
+  },
+  "evaluation": {"author_work_disjoint": true, "source_holdout": true, "generator_family_holdout": true, "calibration_partition": true, "hard_negative_mining": "Development partition only; freeze each model before a new untouched test is scored"},
+  "storage": {"study_gib_cap": 26, "corpus_gib_cap": 2, "free_gib_reserve": 200}
+}

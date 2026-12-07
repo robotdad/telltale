@@ -1,0 +1,31 @@
+{
+  "status": "prepared_local_not_uploaded",
+  "proposed_repo_id": "robotdad/telltale-ettin-400m-v1",
+  "source_commit": "10427fdd084775b9182ce6d4e944de1cad3077fe",
+  "model_id": "encoder-ettin-mixed-v3-c-epoch-1",
+  "parameters": 394783746,
+  "weights": {
+    "sha256": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+    "bytes": 1579153424
+  },
+  "total_payload_bytes": 1582949366,
+  "payload_files_excluding_manifest": 24,
+  "license": "mit",
+  "original_checkpoint_preserved": true,
+  "all_172_tensors_identical": true,
+  "synthetic_parity_passed": true,
+  "fresh_offline_load_passed": true,
+  "upload_default_plan_tested": true,
+  "python_tests_passed": 21,
+  "human_text_or_source_prompts_included": false,
+  "host_peak_rss_kib": 5564416,
+  "torch_peak_cuda_allocated_bytes": 1801231360,
+  "receipt_sha256": {
+    "export-manifest.json": "44fad0c8334aae0a722b8cd6e55617823d9a66e6dfaf5cb5cccc260445a11910",
+    "parity.json": "f1ecadbcb2b7f5bda04983973a65461d3f10d5a92030eefe5c7f1ac69e68c40b",
+    "environment.json": "c2be30fb21880183f9e4e14d196d60f33a08ce09060877818365616a18f191ce",
+    "fresh-load-verification.json": "e58608b63b8bcdbb00b0ad936bc8e1aebcb77faa4a1f8b9460b6e4eec63f8fd7"
+  },
+  "original_private_record_sha256": "d8409788a75f2748aa37a8acbc836ad9e30af28962172a8198fe8ef5db9132f5",
+  "public_view_omits_operator_details": true
+}

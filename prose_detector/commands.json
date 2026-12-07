@@ -1,0 +1,697 @@
+{
+  "common": {
+    "restricted-network": {
+      "module": "prose_detector.common.restricted_network",
+      "summary": "Restrict a child job to approved package/data hosts through the existing proxy.",
+      "argparse": false
+    },
+    "storage": {
+      "module": "prose_detector.common.storage",
+      "summary": "Conservative storage checks shared by acquisition and model experiments.",
+      "argparse": false
+    }
+  },
+  "corpus": {
+    "acquire-mixed": {
+      "module": "prose_detector.corpus.acquire_mixed",
+      "summary": "Inventory source corpora, cache approved originals and compile reviewed contiguous mixed-text anchors.",
+      "argparse": true
+    },
+    "acquire-bnc": {
+      "module": "prose_detector.corpus.acquire_bnc",
+      "summary": "Bounded BNC acquisition; preserve original archive and license evidence.",
+      "argparse": false
+    },
+    "acquire-expansion": {
+      "module": "prose_detector.corpus.acquire_expansion",
+      "summary": "Bounded, resumable source discovery/intake; never assigns training approval.",
+      "argparse": true
+    },
+    "acquire-pdr-essays": {
+      "module": "prose_detector.corpus.acquire_pdr_essays",
+      "summary": "Bounded historical PDR acquisition. Outputs evidence, never approved labels.",
+      "argparse": true
+    },
+    "audit-combined-cohort": {
+      "module": "prose_detector.corpus.audit_combined_cohort",
+      "summary": "Independent reconstruction, global author grouping and duplicate screening.",
+      "argparse": false
+    },
+    "audit-inventory": {
+      "module": "prose_detector.corpus.audit_inventory",
+      "summary": "Parse distributed metadata and prepare a deterministic written-text review queue.",
+      "argparse": false
+    },
+    "build-bnc-reserve-pool": {
+      "module": "prose_detector.corpus.build_bnc_reserve_pool",
+      "summary": "Recover alternative nonoverlapping windows from already classified BNC works.",
+      "argparse": false
+    },
+    "build-corpus-v3": {
+      "module": "prose_detector.corpus.build_corpus_v3",
+      "summary": "Build a sizeable provenance-aware candidate pool, without declaring it audited.",
+      "argparse": true
+    },
+    "cohort-review": {
+      "module": "prose_detector.corpus.cohort_review",
+      "summary": "Recorded passage-level decisions after reading every candidate passage.",
+      "argparse": false
+    },
+    "discover-pdr-essays": {
+      "module": "prose_detector.corpus.discover_pdr_essays",
+      "summary": "Small HTML-only discovery manifest; no articles are approved as human labels.",
+      "argparse": false
+    },
+    "freeze-human-cohort": {
+      "module": "prose_detector.corpus.freeze_human_cohort",
+      "summary": "Freeze reviewed humans and author-disjoint partitions before generation.",
+      "argparse": false
+    },
+    "inspect-bnc-access": {
+      "module": "prose_detector.corpus.inspect_bnc_access",
+      "summary": "inspect_bnc_access",
+      "argparse": false
+    },
+    "intake": {
+      "module": "prose_detector.corpus.intake",
+      "summary": "Bounded OANC acquisition. Inventory is quarantined until document audit.",
+      "argparse": false
+    },
+    "inventory-bnc": {
+      "module": "prose_detector.corpus.inventory_bnc",
+      "summary": "Inventory BNC XML without expanding its multi-gigabyte annotations.",
+      "argparse": false
+    },
+    "inventory-human-library": {
+      "module": "prose_detector.corpus.inventory_human_library",
+      "summary": "Read-only human-library metadata inventory. Does not approve or split data.",
+      "argparse": true
+    },
+    "prepare-essay-length-candidates": {
+      "module": "prose_detector.corpus.prepare_essay_length_candidates",
+      "summary": "Recover modern essay prose across illustrations, with an omission ledger.",
+      "argparse": false
+    },
+    "prepare-expansion-passages": {
+      "module": "prose_detector.corpus.prepare_expansion_passages",
+      "summary": "Extract inspectable contiguous PG candidates; no model rewriting or approval.",
+      "argparse": false
+    },
+    "prepare-length-candidates": {
+      "module": "prose_detector.corpus.prepare_length_candidates",
+      "summary": "Extract pending-review nested BNC spans from existing cohort documents.",
+      "argparse": false
+    },
+    "prepare-length-views": {
+      "module": "prose_detector.corpus.prepare_length_views",
+      "summary": "Apply the same approximate sentence-length policy to existing human bundles.",
+      "argparse": false
+    },
+    "prepare-nonbnc-length-candidates": {
+      "module": "prose_detector.corpus.prepare_nonbnc_length_candidates",
+      "summary": "Bounded longer-span extraction from already acquired OANC/PDR documents.",
+      "argparse": false
+    },
+    "record-adjudications": {
+      "module": "prose_detector.corpus.record_adjudications",
+      "summary": "Materialize explicit assistant decisions with exact passage text hashes.",
+      "argparse": false
+    },
+    "repair-pdr-citations": {
+      "module": "prose_detector.corpus.repair_pdr_citations",
+      "summary": "Repair only HTML-proven numeric footnote references; retain reversible evidence.",
+      "argparse": false
+    },
+    "reselect-global-cohort": {
+      "module": "prose_detector.corpus.reselect_global_cohort",
+      "summary": "Preserve genre/source quotas while enforcing cross-source author caps.",
+      "argparse": false
+    },
+    "review-pdr-sources": {
+      "module": "prose_detector.corpus.review_pdr_sources",
+      "summary": "Historical source-level review, separate from passage approval.",
+      "argparse": false
+    },
+    "screen-expansion": {
+      "module": "prose_detector.corpus.screen_expansion",
+      "summary": "Offline intake accounting and evidence extraction, not training approval.",
+      "argparse": false
+    },
+    "select-bnc-passages": {
+      "module": "prose_detector.corpus.select_bnc_passages",
+      "summary": "Select review candidates, preserving sentence IDs; never auto-approve labels.",
+      "argparse": true
+    },
+    "select-icic-correspondence": {
+      "module": "prose_detector.corpus.select_icic_correspondence",
+      "summary": "OANC professional-letter holdout: clean source spans, never named-author claims.",
+      "argparse": false
+    },
+    "select-memoir-passages": {
+      "module": "prose_detector.corpus.select_memoir_passages",
+      "summary": "Select memoir candidates using an explicit, reviewable work-level decision.",
+      "argparse": false
+    },
+    "select-pdr-passages": {
+      "module": "prose_detector.corpus.select_pdr_passages",
+      "summary": "Select source-traceable contemporary prose without bridging omitted material.",
+      "argparse": false
+    },
+    "validate-bnc-candidates": {
+      "module": "prose_detector.corpus.validate_bnc_candidates",
+      "summary": "Verify every selected BNC span and screen cross-corpus lexical duplication.",
+      "argparse": false
+    },
+    "validate-corpus-v3": {
+      "module": "prose_detector.corpus.validate_corpus_v3",
+      "summary": "Check candidate provenance and sampling constraints, without approving labels.",
+      "argparse": true
+    },
+    "collect-fixed-plan": {
+      "module": "prose_detector.corpus.collect_fixed_plan",
+      "summary": "Reconstruct private candidate units for the agreed collection; never auto-freeze.",
+      "argparse": true
+    },
+    "select-fixed-collection": {
+      "module": "prose_detector.corpus.select_fixed_collection",
+      "summary": "Select the authorized fixed allocation with author/work and duplicate caps.",
+      "argparse": true
+    },
+    "review-fixed-collection": {
+      "module": "prose_detector.corpus.review_fixed_collection",
+      "summary": "Resumable private local model-assisted structural screen; cannot freeze data.",
+      "argparse": true
+    },
+    "validate-fixed-collection": {
+      "module": "prose_detector.corpus.validate_fixed_collection",
+      "summary": "Independently reconstruct selected sources and verify freeze requirements.",
+      "argparse": true
+    },
+    "freeze-fixed-collection": {
+      "module": "prose_detector.corpus.freeze_fixed_collection",
+      "summary": "Fail-closed, immutable freeze of the authorized human collection.",
+      "argparse": true
+    },
+    "verify-frozen-collection": {
+      "module": "prose_detector.corpus.verify_frozen_collection",
+      "summary": "Read-only verification of the frozen private corpus and Git metadata.",
+      "argparse": true
+    },
+    "verify-collection-record": {
+      "module": "prose_detector.corpus.verify_collection_record",
+      "summary": "Verify the public collection record without access to private human text.",
+      "argparse": true
+    },
+    "expand-mixed-collection": {
+      "module": "prose_detector.corpus.expand_mixed_collection",
+      "summary": "Expand saved sources and construct the separate six-genre human collection.",
+      "argparse": true
+    },
+    "validate-mixed-collection": {
+      "module": "prose_detector.corpus.validate_mixed_collection",
+      "summary": "Validate sources, grouping and duplicate controls; retain a metadata-only freeze and private pilot review.",
+      "argparse": true
+    }
+  },
+  "evaluation": {
+    "compare-cutoffs": {
+      "module": "prose_detector.evaluation.threshold_tradeoff",
+      "summary": "Choose A/B cutoffs using saved development humans and replay diagnostic model/genre detection, without inference.",
+      "argparse": true
+    },
+    "evaluate-generalization": {
+      "module": "prose_detector.evaluation.evaluate_generalization",
+      "summary": "Evaluate frozen classifiers without fitting or threshold selection.",
+      "argparse": false
+    },
+    "score-contemporary": {
+      "module": "prose_detector.evaluation.score_contemporary",
+      "summary": "Score a local prose file with the trained frozen-ModernBERT readout.",
+      "argparse": true
+    },
+    "score-study": {
+      "module": "prose_detector.evaluation.score_study",
+      "summary": "Calibrate once on calibration rows, then score untouched evaluation partitions.",
+      "argparse": true
+    }
+  },
+  "experiments": {
+    "check-encoder-layout": {
+      "module": "prose_detector.experiments.check_encoder_layout",
+      "summary": "Trace human prose layout to its sources and verify the canonical encoder inputs without training.",
+      "argparse": true
+    },
+    "cpu-controls": {
+      "module": "prose_detector.experiments.cpu_controls",
+      "summary": "Run the locked frozen-cohort CPU controls on training and development partitions.",
+      "argparse": true
+    },
+    "baseline": {
+      "module": "prose_detector.experiments.baseline",
+      "summary": "Train a TF-IDF baseline on preassigned partitions, never resplit passages.",
+      "argparse": true
+    },
+    "contemporary": {
+      "module": "prose_detector.experiments.contemporary",
+      "summary": "Build a small audited contemporary cohort and resumable brief-based mirrors.",
+      "argparse": true
+    },
+    "detector": {
+      "module": "prose_detector.experiments.detector",
+      "summary": "Train and evaluate a matched character and word n-gram baseline.",
+      "argparse": true
+    },
+    "generalization": {
+      "module": "prose_detector.experiments.generalization",
+      "summary": "Frozen-model, new-publication challenge with reviewed shared briefs.",
+      "argparse": true
+    },
+    "report-gemma-tests": {
+      "module": "prose_detector.experiments.report_gemma_tests",
+      "summary": "Verify identical Gemma/Ettin locked test populations and report the unchanged 0.5 cutoff.",
+      "argparse": false
+    }
+  },
+  "generation": {
+    "mixed-text": {
+      "module": "prose_detector.generation.mixed_text",
+      "summary": "Prepare conditional mixed-text API runs, track batches, reconcile direct fallback and assemble provenance spans.",
+      "argparse": true
+    },
+    "supplement": {
+      "module": "prose_detector.generation.supplement",
+      "summary": "Run the authorized shared complete-work pilot and yield-gated capped supplement; monitor baseline batches.",
+      "argparse": true
+    },
+    "plan-gap-fill": {
+      "module": "prose_detector.generation.plan_gap_fill",
+      "summary": "Build an offline complete-work supplement proposal from measured long-view deficits; no API calls.",
+      "argparse": false
+    },
+    "replace-luna-batch": {
+      "module": "prose_detector.generation.replace_luna_batch",
+      "summary": "Replace the specifically authorized stalled Luna pilot after confirmed cancellation; preserve old receipts.",
+      "argparse": true
+    },
+    "inspect-briefs": {
+      "module": "prose_detector.generation.inspect_briefs",
+      "summary": "Build a private local index of exact saved briefs; no new text generation.",
+      "argparse": true
+    },
+    "check-api-access": {
+      "module": "prose_detector.generation.check_api_access",
+      "summary": "Read-only API key and selected model availability checks; no generation or batches.",
+      "argparse": true
+    },
+    "audit-generated-pairs": {
+      "module": "prose_detector.generation.audit_generated_pairs",
+      "summary": "Independent, deterministic sampling and cross-split duplication audit.",
+      "argparse": false
+    },
+    "audit-length-pilot": {
+      "module": "prose_detector.generation.audit_length_pilot",
+      "summary": "Describe one-shot Sol/Terra pilot outputs; never retry or approve prose.",
+      "argparse": false
+    },
+    "claude-sample-probe": {
+      "module": "prose_detector.generation.claude_sample_probe",
+      "summary": "Capture Claude Code prose directly to files, including failure output.",
+      "argparse": true
+    },
+    "generate-claude-corpus": {
+      "module": "prose_detector.generation.generate_claude_corpus",
+      "summary": "Resumable one-shot Claude generation from shared brief-only requests.",
+      "argparse": true
+    },
+    "generate-codex-corpus": {
+      "module": "prose_detector.generation.generate_codex_corpus",
+      "summary": "Fresh-session CLI generation from briefs, with durable per-request capture.",
+      "argparse": true
+    },
+    "generate-matched-study": {
+      "module": "prose_detector.generation.generate_matched_study",
+      "summary": "Generate independently from frozen content briefs with resumable receipts.",
+      "argparse": true
+    },
+    "generation-status": {
+      "module": "prose_detector.generation.generation_status",
+      "summary": "Report saved six-model outputs, not merely launched work.",
+      "argparse": false
+    },
+    "merge-reviewed-briefs": {
+      "module": "prose_detector.generation.merge_reviewed_briefs",
+      "summary": "Materialize directly source-checked assignments without changing human splits.",
+      "argparse": false
+    },
+    "prepare-generation-pilot-review": {
+      "module": "prose_detector.generation.prepare_generation_pilot_review",
+      "summary": "Expose every pilot pair for actual assistant reading, without approving it.",
+      "argparse": true
+    },
+    "prepare-inference-handoff": {
+      "module": "prose_detector.generation.prepare_inference_handoff",
+      "summary": "Prepare bounded train-only requests and a separate local review answer key.",
+      "argparse": false
+    },
+    "probe-reasoning-generation": {
+      "module": "prose_detector.generation.probe_reasoning_generation",
+      "summary": "Train-only paired test of Qwen reasoning mode, without changing the briefs.",
+      "argparse": false
+    },
+    "review-and-brief": {
+      "module": "prose_detector.generation.review_and_brief",
+      "summary": "Resumable model-assisted passage screening and content-only writing briefs.",
+      "argparse": true
+    },
+    "run-unattended-generation": {
+      "module": "prose_detector.generation.run_unattended_generation",
+      "summary": "Independent, resumable six-model batch supervisor; no training.",
+      "argparse": true
+    },
+    "screen-pair-comparability": {
+      "module": "prose_detector.generation.screen_pair_comparability",
+      "summary": "Validate a model-assisted comparability screen against reviewed train-only pairs.",
+      "argparse": false
+    },
+    "structured-generation-briefs": {
+      "module": "prose_detector.generation.structured_generation_briefs",
+      "summary": "Source-grounded generation assignments, separate from immutable human splits.",
+      "argparse": true
+    },
+    "summarize-generation": {
+      "module": "prose_detector.generation.summarize_generation",
+      "summary": "Describe collected samples without scoring or training a detector.",
+      "argparse": false
+    },
+    "compile-briefs": {
+      "module": "prose_detector.generation.brief_documents",
+      "summary": "Compile canonical Markdown brief documents offline; drafts blocked by default; no API calls.",
+      "argparse": true
+    },
+    "api-batches": {
+      "module": "prose_detector.generation.api_batches",
+      "summary": "Submit or collect approved-brief provider batches with durable snapshots; execution requires recorded authorization.",
+      "argparse": true
+    },
+    "audit-brief-bank": {
+      "module": "prose_detector.generation.audit_brief_bank",
+      "summary": "Offline coverage/duplicate screen of canonical brief documents; no model calls.",
+      "argparse": true
+    },
+    "mixed-pilot": {
+      "module": "prose_detector.generation.mixed_pilot",
+      "summary": "Run the bounded 72-request main pilot and separate one-request Raven check.",
+      "argparse": true
+    },
+    "mixed-collection": {
+      "module": "prose_detector.generation.mixed_collection",
+      "summary": "Run the full mixed collection with pilot reuse, retained outcomes and three-attempt length caps.",
+      "argparse": true
+    },
+    "mixed-direct": {
+      "module": "prose_detector.generation.mixed_direct",
+      "summary": "Cancel and reconcile one accepted mixed batch before dedicated regular API replay of unexecuted requests.",
+      "argparse": true
+    }
+  },
+  "models": {
+    "acquire-decision-model": {
+      "module": "prose_detector.models.acquire_decision_model",
+      "summary": "Acquire only the pinned decision checkpoint and its tokenizer/config files.",
+      "argparse": false
+    },
+    "acquire-decoder-model": {
+      "module": "prose_detector.models.acquire_decoder_model",
+      "summary": "Pin and budget-check the proposed decoder checkpoint before downloading.",
+      "argparse": false
+    },
+    "acquire-granite-runtime": {
+      "module": "prose_detector.models.acquire_granite_runtime",
+      "summary": "Acquire pinned official Granite GGUF and portable llama.cpp without running GPU code.",
+      "argparse": false
+    },
+    "acquire-stronger-generator": {
+      "module": "prose_detector.models.acquire_stronger_generator",
+      "summary": "Bounded replacement of the temporary 2B generator by a pinned 9B GGUF.",
+      "argparse": false
+    },
+    "convert-qwen-inference-gguf": {
+      "module": "prose_detector.models.convert_qwen_inference_gguf",
+      "summary": "CPU-only direct Q8 conversion of the study's official pinned Qwen checkpoint.",
+      "argparse": false
+    },
+    "decision-runtime-check": {
+      "module": "prose_detector.models.decision_runtime_check",
+      "summary": "Exercise local decision-model inference; deliberately not a detector evaluation.",
+      "argparse": false
+    },
+    "decoder-classifier": {
+      "module": "prose_detector.models.decoder_classifier",
+      "summary": "Qwen language-only LoRA classifier; no vision tower or token-generation head.",
+      "argparse": false
+    },
+    "encoder-smoke": {
+      "module": "prose_detector.models.encoder_smoke",
+      "summary": "Download one pinned safe checkpoint and verify a classification-head update.",
+      "argparse": false
+    },
+    "local-llama-server": {
+      "module": "prose_detector.models.local_llama_server",
+      "summary": "Owned loopback-only llama.cpp process with bounded requests and cleanup.",
+      "argparse": false
+    },
+    "neural-runtime-check": {
+      "module": "prose_detector.models.neural_runtime_check",
+      "summary": "Offline GPU training plumbing check. This is not an authorship experiment.",
+      "argparse": false
+    },
+    "prepare-qwen-gguf-converter": {
+      "module": "prose_detector.models.prepare_qwen_gguf_converter",
+      "summary": "Download only pinned official llama.cpp conversion source; never execute GPU work.",
+      "argparse": false
+    },
+    "qwen-generator": {
+      "module": "prose_detector.models.qwen_generator",
+      "summary": "Local Qwen generation with pinned weights, native template, and timing.",
+      "argparse": false
+    }
+  },
+  "provenance": {
+    "separate-generated-holdout": {
+      "module": "prose_detector.provenance.separate_generated_holdout",
+      "summary": "Move incomplete active generation records to a private external ad hoc holdout.",
+      "argparse": true
+    },
+    "audit-generated-plan": {
+      "module": "prose_detector.provenance.audit_generated_plan",
+      "summary": "Audit existing saved generations against the frozen human cohort; no generation.",
+      "argparse": true
+    },
+    "export-generated": {
+      "module": "prose_detector.provenance.export_generated",
+      "summary": "Prepare an allowlisted, reviewed generated-only bundle; never publish it.",
+      "argparse": true
+    },
+    "index-collection": {
+      "module": "prose_detector.provenance.index_collection",
+      "summary": "Index the existing length-v1 artifacts without changing text or admission.",
+      "argparse": true
+    },
+    "record-run": {
+      "module": "prose_detector.provenance.record_run",
+      "summary": "Record an explicit planned/started/completed use of frozen excerpt IDs.",
+      "argparse": true
+    },
+    "release-audit": {
+      "module": "prose_detector.provenance.release_audit",
+      "summary": "Inventory a committed tree for publication review without exporting text.",
+      "argparse": true
+    },
+    "release-data": {
+      "module": "prose_detector.provenance.release_data",
+      "summary": "Reconstruct frozen excerpts or export reviewed mixed AI spans offline.",
+      "argparse": true
+    },
+    "clean-results": {
+      "module": "prose_detector.provenance.clean_results",
+      "summary": "Regenerate a text-free numeric C diagnostic report.",
+      "argparse": true
+    },
+    "export-hf": {
+      "module": "prose_detector.provenance.export_hf",
+      "summary": "Export, refresh presentation, or verify a privacy-checked safe-format model; no uploads.",
+      "argparse": true
+    },
+    "publication-privacy": {
+      "module": "prose_detector.provenance.publication_privacy",
+      "summary": "Reject private infrastructure/credentials and broken model-card assets in publication exports.",
+      "argparse": true
+    },
+    "source-release": {
+      "module": "prose_detector.provenance.source_release",
+      "summary": "Build an allowlisted, privacy-checked source snapshot without Git history or upload.",
+      "argparse": true
+    }
+  },
+  "review": {
+    "extraction-capacity": {
+      "module": "prose_detector.review.extraction_capacity",
+      "summary": "Measure disjoint sentence-aligned length capacity against frozen humans, without selecting a cohort.",
+      "argparse": true
+    },
+    "generated-collection": {
+      "module": "prose_detector.review.generated_collection",
+      "summary": "Run Jev across returned generated works; report model/genre length and form, without sample rejection.",
+      "argparse": true
+    },
+    "returned-works": {
+      "module": "prose_detector.review.returned_works",
+      "summary": "Measure current generated works and run the bounded TypeSafe brief-adherence pilot.",
+      "argparse": true
+    },
+    "audit-review-tokens": {
+      "module": "prose_detector.review.audit_review_tokens",
+      "summary": "Offline tokenizer-only coverage audit. Never load model weights or train.",
+      "argparse": false
+    },
+    "build-comparison-views": {
+      "module": "prose_detector.review.build_comparison_views",
+      "summary": "Prepare uniform prose-only length views without changing raw generations.",
+      "argparse": false
+    },
+    "build-review-views": {
+      "module": "prose_detector.review.build_review_views",
+      "summary": "Create normalized diagnostic views without approving data or training anything.",
+      "argparse": false
+    },
+    "inspect-development": {
+      "module": "prose_detector.review.inspect_development",
+      "summary": "Inspect optimization on development only; never reads calibration/test text into a model.",
+      "argparse": true
+    },
+    "review-collection": {
+      "module": "prose_detector.review.review_collection",
+      "summary": "Read-only corpus diagnostics and deterministic reading packets; no model fitting.",
+      "argparse": false
+    },
+    "review-generalization": {
+      "module": "prose_detector.review.review_generalization",
+      "summary": "Assistant fidelity review recorded before detector scoring; not reader preference.",
+      "argparse": false
+    },
+    "mixed-copying": {
+      "module": "prose_detector.review.mixed_copying",
+      "summary": "Compare each returned span to hidden originals and visible context, with exact and near-verbatim matches.",
+      "argparse": true
+    },
+    "report-mixed-pilot": {
+      "module": "prose_detector.review.report_mixed_pilot",
+      "summary": "Report the retained main/Raven copying decisions and lengths without detector scoring.",
+      "argparse": false
+    },
+    "validate-mixed": {
+      "module": "prose_detector.review.validate_mixed",
+      "summary": "Validate completed mixed-model sources, prompts, returned lengths and exact/near copying without detector scoring.",
+      "argparse": true
+    },
+    "finish-mixed-validation": {
+      "module": "prose_detector.review.finish_mixed_validation",
+      "summary": "Queue final completed-model validation after the active audit, reusing checked cohorts.",
+      "argparse": false
+    }
+  },
+  "training": {
+    "collect-token-c": {
+      "module": "prose_detector.training.collect_token_c",
+      "summary": "Collect C token-localization metrics/error coordinates without private text; render and commit completed results.",
+      "argparse": true
+    },
+    "prepare-token-c": {
+      "module": "prose_detector.training.prepare_token_c",
+      "summary": "Freeze approved C token-training inputs, pure replay and prospective prose-primary operating-point protocol.",
+      "argparse": true
+    },
+    "run-token-c": {
+      "module": "prose_detector.training.token_c_runtime",
+      "summary": "Train the approved mixed-token localizer C and record development-selected operating points and diagnostic boundaries.",
+      "argparse": true
+    },
+    "collect-mixed-ab": {
+      "module": "prose_detector.training.collect_mixed_ab",
+      "summary": "Collect metadata every five minutes, render A/B model/genre results and commit when finished; never launches localization.",
+      "argparse": true
+    },
+    "prepare-mixed-ab": {
+      "module": "prose_detector.training.prepare_mixed_ab",
+      "summary": "Freeze the explicitly approved A/B-only private launch bundle and evaluation index.",
+      "argparse": true
+    },
+    "run-mixed-ab": {
+      "module": "prose_detector.training.ettin_mixed_runtime",
+      "summary": "Run authorized A/B training after Gemma completion; record results and stop before localization.",
+      "argparse": true
+    },
+    "report-mixed-preflight": {
+      "module": "prose_detector.training.report_mixed_preflight",
+      "summary": "Verify frozen preflight manifests and render admitted counts and exclusions without fitting.",
+      "argparse": true
+    },
+    "mixed-preflight": {
+      "module": "prose_detector.training.mixed_preflight",
+      "summary": "CPU-only provenance, copying, split, tokenization and training-manifest preflight; never fits a model.",
+      "argparse": true
+    },
+    "assemble-training-manifest": {
+      "module": "prose_detector.training.assemble_training_manifest",
+      "summary": "Combine complete matched generations without relaxing human review gates.",
+      "argparse": false
+    },
+    "train-contemporary": {
+      "module": "prose_detector.training.train_contemporary",
+      "summary": "Compare classifiers on fixed contemporary train/validation/test groups.",
+      "argparse": false
+    },
+    "train-lexical-control": {
+      "module": "prose_detector.training.train_lexical_control",
+      "summary": "Lexical shortcut control on exactly the neural arms' two-epoch exposure.",
+      "argparse": true
+    },
+    "train-study": {
+      "module": "prose_detector.training.train_study",
+      "summary": "Gated, reproducible neural comparison on a reviewed and frozen cohort.",
+      "argparse": true
+    }
+  },
+  "backend": {
+    "audit": {
+      "module": "prose_detector.backend.audit",
+      "summary": "Audit live HTTP detector contracts on stratified private fixtures; export metadata only.",
+      "argparse": true
+    },
+    "replay-document-policy": {
+      "module": "prose_detector.evaluation.document_policy_replay",
+      "summary": "Replay document-label coverage thresholds from saved highlights without model inference.",
+      "argparse": true
+    },
+    "compare-isolated": {
+      "module": "prose_detector.evaluation.isolated_transfer",
+      "summary": "Compare retained first-window Ettin scores with the original nominal-200 generated benchmark, without inference.",
+      "argparse": true
+    },
+    "api": {
+      "module": "prose_detector.backend.cli",
+      "summary": "Analyze text via versioned single/multiple/cascade detector API or serve loopback HTTP.",
+      "argparse": true
+    },
+    "benchmark": {
+      "module": "prose_detector.backend.benchmark",
+      "summary": "Freeze mixed-document fixtures and compare retained detectors through the same backend.",
+      "argparse": true
+    },
+    "collect-results": {
+      "module": "prose_detector.backend.collect_run",
+      "summary": "Collect allowlisted remote result metadata and optionally commit completed comparison results locally.",
+      "argparse": true
+    }
+  }
+}

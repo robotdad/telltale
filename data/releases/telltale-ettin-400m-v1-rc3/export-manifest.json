@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "status": "verified_export",
+  "model_id": "encoder-ettin-mixed-v3-c-epoch-1",
+  "source_commit": "10427fdd084775b9182ce6d4e944de1cad3077fe",
+  "source_checkpoint_sha256": "1a0a5988660f785a0b1cbc5815c56810e69fb491d9ffda107c04d6bd8accc051",
+  "parameters": 394783746,
+  "weights_dtype": "float32",
+  "license": "mit",
+  "upstream_notice": "LICENSE-ETTIN.txt",
+  "optimizer_or_training_text_included": false,
+  "parity_run": true,
+  "files": {
+    "LICENSE": {
+      "sha256": "82b8632f266427c519b4843b58dc79a3fde467c5d10837b05ce0537efb927474",
+      "bytes": 1078
+    },
+    "LICENSE-ETTIN.txt": {
+      "sha256": "7e096e455b9dac457008fa960d25e64066416f417a71c7ad61fbdd65158ba9b9",
+      "bytes": 1123
+    },
+    "README.md": {
+      "sha256": "3cd561e860ca8779fb35e40eb61a8fcaf6634145f71ead2f09c9b01d989686b3",
+      "bytes": 14541
+    },
+    "config.json": {
+      "sha256": "b2b2fc661c3f46b9950b089753a4e0e7c6f95d5c44b3d3f0e210fda71013b301",
+      "bytes": 2377
+    },
+    "environment.json": {
+      "sha256": "c2be30fb21880183f9e4e14d196d60f33a08ce09060877818365616a18f191ce",
+      "bytes": 155
+    },
+    "ettin-license-source.json": {
+      "sha256": "95d31d0ebf978707641be74eaca91a02d8cc4d23f87aa6bf451db2c9d7f1ce91",
+      "bytes": 735
+    },
+    "evaluation.json": {
+      "sha256": "8d76f8f8d021fefa6d19972ab8a594a43d6a5fa051ca321d9203db644fd7debb",
+      "bytes": 156483
+    },
+    "model.safetensors": {
+      "sha256": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+      "bytes": 1579153424
+    },
+    "modeling_telltale.py": {
+      "sha256": "a071602ba73e37dd349e298ee8a0766ac3010cd51a7298f64abcbd3ec40f603b",
+      "bytes": 1824
+    },
+    "parity.json": {
+      "sha256": "f1ecadbcb2b7f5bda04983973a65461d3f10d5a92030eefe5c7f1ac69e68c40b",
+      "bytes": 2154
+    },
+    "predict.py": {
+      "sha256": "482341326678238174664b42ddae40669b601d14259ecf6fcb9b599e5a252e88",
+      "bytes": 1084
+    },
+    "requirements.txt": {
+      "sha256": "5f7e5b62abd0933c733082d6ce7948585176e5fa9dbad7e2100a3c3c542bdcb4",
+      "bytes": 78
+    },
+    "telltale.json": {
+      "sha256": "55779d320872a10bc7d3d58847dbed317991ad9d577339ab203905c21fcd151f",
+      "bytes": 1470
+    },
+    "telltale.png": {
+      "sha256": "49bd1a57e4610f41f29fd945e2df7fb38a85b2aa9999209aa0c49bc5750ff803",
+      "bytes": 1999
+    },
+    "telltale.svg": {
+      "sha256": "9cae0d7a7ea2448b7f7e93c6309af5a808a25b28039df5c09e474e049d9c5196",
+      "bytes": 639
+    },
+    "telltale_runtime/__init__.py": {
+      "sha256": "3086439cc181eee64808a62cb718132c41779e0bbd02069e252339df53934ccf",
+      "bytes": 897
+    },
+    "telltale_runtime/adapter.py": {
+      "sha256": "5437d7b328be48e4a768949ba9c5d9c6b58e63e497654284346b06336278bfef",
+      "bytes": 1920
+    },
+    "telltale_runtime/document_policy.py": {
+      "sha256": "8595f12e0978785fe372fc66daa79cf16f9bec72b3c19948c7f448660120a626",
+      "bytes": 3073
+    },
+    "telltale_runtime/normalization.py": {
+      "sha256": "a7f618e7f69ec373e8785ca49be28446779ae328e78a97090d697824df7cc6c7",
+      "bytes": 739
+    },
+    "telltale_runtime/registry.py": {
+      "sha256": "6fc51ec13b59bc23bc4af6eecd02d19a3f171b268dff3673135ac84c92350baa",
+      "bytes": 2068
+    },
+    "telltale_runtime/scanner.py": {
+      "sha256": "cec6803186b690670fe2a523a0af51e2947d413ea6003ac907b589ea3dde021c",
+      "bytes": 7359
+    },
+    "telltale_runtime/service.py": {
+      "sha256": "43fd0239d229769f01278b66b0b24051302666138ac42a57bb68b2805cc82e98",
+      "bytes": 10713
+    },
+    "telltale_runtime/token_scanner.py": {
+      "sha256": "0137b13fba93fea91250155aada85c79f6c6371137e839d7471ea5580b27a319",
+      "bytes": 3606
+    },
+    "tokenizer.json": {
+      "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+      "bytes": 3583228
+    },
+    "tokenizer_config.json": {
+      "sha256": "239885aa9c2ae7d31caf67e9a284f8741cb87846847a4ef74627efa3b6f33eb3",
+      "bytes": 379
+    }
+  },
+  "materials_source_commit": "1afbc72f57415533652e1e91063b42c95d323e14",
+  "presentation_update_only": true,
+  "prior_export_manifest_sha256": "44fad0c8334aae0a722b8cd6e55617823d9a66e6dfaf5cb5cccc260445a11910",
+  "retained_inference_file_sha256": {
+    "LICENSE": "82b8632f266427c519b4843b58dc79a3fde467c5d10837b05ce0537efb927474",
+    "LICENSE-ETTIN.txt": "7e096e455b9dac457008fa960d25e64066416f417a71c7ad61fbdd65158ba9b9",
+    "config.json": "b2b2fc661c3f46b9950b089753a4e0e7c6f95d5c44b3d3f0e210fda71013b301",
+    "environment.json": "c2be30fb21880183f9e4e14d196d60f33a08ce09060877818365616a18f191ce",
+    "ettin-license-source.json": "95d31d0ebf978707641be74eaca91a02d8cc4d23f87aa6bf451db2c9d7f1ce91",
+    "evaluation.json": "8d76f8f8d021fefa6d19972ab8a594a43d6a5fa051ca321d9203db644fd7debb",
+    "model.safetensors": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+    "modeling_telltale.py": "a071602ba73e37dd349e298ee8a0766ac3010cd51a7298f64abcbd3ec40f603b",
+    "parity.json": "f1ecadbcb2b7f5bda04983973a65461d3f10d5a92030eefe5c7f1ac69e68c40b",
+    "predict.py": "482341326678238174664b42ddae40669b601d14259ecf6fcb9b599e5a252e88",
+    "requirements.txt": "5f7e5b62abd0933c733082d6ce7948585176e5fa9dbad7e2100a3c3c542bdcb4",
+    "telltale_runtime/__init__.py": "3086439cc181eee64808a62cb718132c41779e0bbd02069e252339df53934ccf",
+    "telltale_runtime/adapter.py": "5437d7b328be48e4a768949ba9c5d9c6b58e63e497654284346b06336278bfef",
+    "telltale_runtime/document_policy.py": "8595f12e0978785fe372fc66daa79cf16f9bec72b3c19948c7f448660120a626",
+    "telltale_runtime/normalization.py": "a7f618e7f69ec373e8785ca49be28446779ae328e78a97090d697824df7cc6c7",
+    "telltale_runtime/registry.py": "6fc51ec13b59bc23bc4af6eecd02d19a3f171b268dff3673135ac84c92350baa",
+    "telltale_runtime/scanner.py": "cec6803186b690670fe2a523a0af51e2947d413ea6003ac907b589ea3dde021c",
+    "telltale_runtime/service.py": "43fd0239d229769f01278b66b0b24051302666138ac42a57bb68b2805cc82e98",
+    "telltale_runtime/token_scanner.py": "0137b13fba93fea91250155aada85c79f6c6371137e839d7471ea5580b27a319",
+    "tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer_config.json": "239885aa9c2ae7d31caf67e9a284f8741cb87846847a4ef74627efa3b6f33eb3"
+  },
+  "numerical_policy_changed": false
+}

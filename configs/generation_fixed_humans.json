@@ -1,0 +1,289 @@
+{
+  "models": {
+    "sol": "gpt-6.2-sol",
+    "terra": "gpt-6.1-terra",
+    "luna": "gpt-6-luna",
+    "opus": "claude-opus-5-5",
+    "sonnet": "claude-sonnet-5-5",
+    "haiku": "claude-haiku-5-5",
+    "gpt4o": "gpt-4o-2024-11-20",
+    "opus45": "claude-opus-4-5-20251101",
+    "sonnet46": "claude-sonnet-4-6",
+    "sol56": "gpt-5.6-sol"
+  },
+  "current_model_keys": [
+    "sol",
+    "terra",
+    "luna",
+    "opus",
+    "sonnet",
+    "haiku"
+  ],
+  "historical_model_keys": [
+    "gpt4o",
+    "opus45",
+    "sonnet46",
+    "sol56"
+  ],
+  "excluded_model_lines": [
+    "astra",
+    "fable"
+  ],
+  "accepted_provenance_evidence": [
+    "provider_reported_exact_requested_id",
+    "controlled_cli_requested_route_no_returned_model_id"
+  ],
+  "model_identity_policy": "Exact saved request naming model paired with matching response; returned model ID optional",
+  "generation_transport": {
+    "openai": {
+      "mode": "batch_api",
+      "request_endpoint": "/v1/responses",
+      "group_by": "exact_model_id"
+    },
+    "anthropic": {
+      "mode": "message_batches_api",
+      "request_endpoint": "/v1/messages/batches",
+      "api_version": "2026-10-21",
+      "group_by": "exact_model_id"
+    }
+  },
+  "human_freeze_sha256": "80b52c834e85918dfbad1a7e2484356e2a4d62387ffe8e2e29e32f26e8cc18c1",
+  "schema_version": 4,
+  "collection_id": "generated-representative-v2",
+  "status": "bank_frozen_generation_in_progress",
+  "record": "docs/GENERATION-RECORD.md",
+  "human_collection": "fixed-human-1000-v1",
+  "human_collection_reopened": false,
+  "reuse_candidates": 0,
+  "new_requests": 8000,
+  "retained_models": {},
+  "retained_outcomes": 0,
+  "legacy_collection": "generated-legacy-v1",
+  "legacy_receipt": "data/usage/generated-legacy-v1-relocation.json",
+  "legacy_config": "data/history/generation/fixed-human-1000-v1/generation-config.json",
+  "assignment_origin": "Codex_authored_independent_tasks_no_human_passage_reconstruction",
+  "local_model_tasks_require_explicit_user_agreement": true,
+  "automated_briefing_model": null,
+  "source_text_sent_to_generators": false,
+  "inherit_parent_leakage_group_and_split": false,
+  "matrix": "data/generation-plan/representative-v2/slot-matrix.jsonl",
+  "assignment_index": "data/generation-plan/representative-v2/assignment-index.jsonl",
+  "status_record": "data/generation-plan/representative-v2/collection-status.json",
+  "api_access_receipt": "data/generation-plan/representative-v2/api-access-current.json",
+  "api_receipt_scope": "historical_access_check_includes_three_legacy_only_models_not_new_launch_validation",
+  "prompt_templates": "configs/generation_representative_v2_templates.json",
+  "generation_started": true,
+  "training_authorized": false,
+  "training-host_setup_authorized": false,
+  "automatic_model_fallback": false,
+  "briefs_prepared": 800,
+  "legacy_samples_admitted": 0,
+  "pretraining_research_refresh_required": true,
+  "genre_counts": {
+    "fiction": 200,
+    "essays_reviews_memoir_personal_narrative": 200,
+    "journalism_reportage": 125,
+    "expository": 75,
+    "poetry": 100,
+    "correspondence": 100
+  },
+  "prompt_family_counts": {
+    "concise": 320,
+    "contextual": 320,
+    "constrained": 160
+  },
+  "split_genre_counts": {
+    "fiction": [
+      100,
+      20,
+      20,
+      30,
+      30
+    ],
+    "essays_reviews_memoir_personal_narrative": [
+      100,
+      20,
+      20,
+      30,
+      30
+    ],
+    "journalism_reportage": [
+      63,
+      12,
+      12,
+      19,
+      19
+    ],
+    "expository": [
+      37,
+      8,
+      8,
+      11,
+      11
+    ],
+    "poetry": [
+      50,
+      10,
+      10,
+      15,
+      15
+    ],
+    "correspondence": [
+      50,
+      10,
+      10,
+      15,
+      15
+    ]
+  },
+  "subforms": {
+    "fiction": [
+      "short_story",
+      "self_contained_chapter"
+    ],
+    "essays_reviews_memoir_personal_narrative": [
+      "argumentative_essay",
+      "personal_essay",
+      "memoir_piece",
+      "review",
+      "cultural_or_literary_essay"
+    ],
+    "journalism_reportage": [
+      "news_article",
+      "reported_feature",
+      "profile_or_interview_feature",
+      "opinion_column"
+    ],
+    "expository": [
+      "explanatory_article",
+      "report",
+      "how_to_article",
+      "reference_article"
+    ],
+    "poetry": [
+      "lyric",
+      "narrative_poem",
+      "dramatic_monologue",
+      "specified_form"
+    ],
+    "correspondence": [
+      "personal_letter",
+      "professional_email",
+      "request_or_complaint",
+      "reflective_letter"
+    ]
+  },
+  "counts_provisional": false,
+  "approved_brief_count": 800,
+  "human_source_extract_audit": "data/generation-plan/representative-v2/human-source-extract-audit.json",
+  "assignments_per_model": 800,
+  "base_generation_requests": 8000,
+  "selected_units_target_per_model": 1000,
+  "selected_unit_counts_are_targets_not_guaranteed": true,
+  "requested_word_count": null,
+  "requested_word_count_policy": "No word/token/sentence/paragraph-count target in initial writing prompts; length emerges from requested complete form",
+  "extraction_policy": {
+    "prose": "Select disjoint source-contiguous passages, maximum two per completed work; derive nested 200/500/1000-word views where the text supports them",
+    "natural_forms": "Retain complete poems and correspondence, with actual lengths",
+    "short_outputs": "Retain and report; do not expand or reroll naturally completed works to meet excerpt quotas",
+    "selection": "Deterministic length/position-based sampling, no stylistic or detector-score selection"
+  },
+  "api_token_ceiling_policy": "Generous finite provider/model-compatible ceiling; values and reasoning settings frozen after bounded preflight, no word-count instruction",
+  "continuation_policy": {
+    "status": "single_response_agreed",
+    "enabled": false,
+    "max_additional_calls": 0,
+    "when_natural_stop": "retain_completed_work_at_natural_length",
+    "when_output_token_limit": "retain_and_mark_truncated_no_automatic_continuation",
+    "when_no_visible_text": "record_technical_incomplete_outcome",
+    "transport_recovery": "record_retries_separately_no_stylistic_rerolls"
+  },
+  "selected_unit_targets_by_genre": {
+    "fiction": 250,
+    "essays_reviews_memoir_personal_narrative": 250,
+    "journalism_reportage": 200,
+    "expository": 100,
+    "poetry": 100,
+    "correspondence": 100
+  },
+  "split_order": [
+    "train",
+    "development",
+    "calibration",
+    "internal_test",
+    "challenge_test"
+  ],
+  "base_request_split_counts": {
+    "train": 4000,
+    "development": 800,
+    "calibration": 800,
+    "internal_test": 1200,
+    "challenge_test": 1200
+  },
+  "subform_counts": {
+    "fiction": {
+      "short_story": 100,
+      "self_contained_chapter": 100
+    },
+    "essays_reviews_memoir_personal_narrative": {
+      "argumentative_essay": 40,
+      "personal_essay": 40,
+      "memoir_piece": 40,
+      "review": 40,
+      "cultural_or_literary_essay": 40
+    },
+    "journalism_reportage": {
+      "news_article": 32,
+      "reported_feature": 31,
+      "profile_or_interview_feature": 31,
+      "opinion_column": 31
+    },
+    "expository": {
+      "explanatory_article": 19,
+      "report": 19,
+      "how_to_article": 19,
+      "reference_article": 18
+    },
+    "poetry": {
+      "lyric": 25,
+      "narrative_poem": 25,
+      "dramatic_monologue": 25,
+      "specified_form": 25
+    },
+    "correspondence": {
+      "personal_letter": 25,
+      "professional_email": 25,
+      "request_or_complaint": 25,
+      "reflective_letter": 25
+    }
+  },
+  "brief_authoring_method": {
+    "author": "Codex_direct_in_chat_task",
+    "external_or_local_helper_model": null,
+    "first_review_packet": "12 complete rendered briefs, two per genre",
+    "review": "coverage, clear complete-work request, plausible inputs, duplication and grouping; no human-source fidelity or target authorship style"
+  },
+  "brief_documents_root": "datasets/generated/briefs/representative-v2",
+  "briefs_approved": 800,
+  "brief_source_format": "Markdown batches with JSON brief metadata and complete prompt blocks; loader adds no wrapper",
+  "preview_assignment_order": [
+    "representative-v2:fiction:008",
+    "representative-v2:fiction:005",
+    "representative-v2:essays_reviews_memoir_personal_narrative:010",
+    "representative-v2:essays_reviews_memoir_personal_narrative:024",
+    "representative-v2:journalism_reportage:003",
+    "representative-v2:journalism_reportage:055",
+    "representative-v2:expository:014",
+    "representative-v2:expository:062",
+    "representative-v2:poetry:004",
+    "representative-v2:poetry:009",
+    "representative-v2:correspondence:003",
+    "representative-v2:correspondence:016"
+  ],
+  "generation_execution_authorized": true,
+  "generation_execution_authorization_date": "2026-12-05",
+  "generation_execution_authorization_scope": "Complete remaining 788 briefs, audit variety/duplicates, initiate single-response API batches as approved bank becomes ready; ten selected models in parallel",
+  "brief_bank_freeze": "data/generation-plan/representative-v2/brief-bank-freeze.json",
+  "original_human_freeze_sha256": "7808ec68c431ee90c5de2e5ceaec01e711ca10ad8f1bceb10342fde4dc27735c",
+  "publication_view": true
+}

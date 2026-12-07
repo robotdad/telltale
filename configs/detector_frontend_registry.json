@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "backbone": "jhu-clsp/ettin-encoder-400m",
+      "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+      "cache_dir": "/local/telltale/experiments/encoder-ettin-layout-v2/cache",
+      "id": "encoder-ettin-mixed-v3-c-epoch-1",
+      "run": "encoder-ettin-mixed-v3-c",
+      "adapter": "prose_detector.backend.token_adapter:TokenEttinAdapter",
+      "adapter_sha256": "beeb65c93b21ade9c2c11a1d887608fc2cb5e4e2e613ebe5c7ab12d178bbe744",
+      "checkpoint": "/local/telltale/experiments/ettin-mixed-v3-c/C/epoch-1.pt",
+      "checkpoint_sha256": "1a0a5988660f785a0b1cbc5815c56810e69fb491d9ffda107c04d6bd8accc051",
+      "output_type": "token_evidence",
+      "input_policy": "encoder-layout-v2",
+      "train_words": 200,
+      "cutoff": 0.999836535297546,
+      "batch_size": 8
+    },
+    {
+      "id": "encoder-ettin-mixed-v3-b-epoch-2",
+      "backbone": "jhu-clsp/ettin-encoder-400m",
+      "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+      "run": "encoder-ettin-mixed-v3-b",
+      "adapter": "prose_detector.backend.adapters:EttinAdapter",
+      "adapter_sha256": "c5d95b33ff6e6feb2e53fe7e397605987c213ee6e261c6723f5dddd653461eac",
+      "checkpoint": "/local/telltale/experiments/ettin-mixed-v3-ab/B/epoch-2.pt",
+      "checkpoint_sha256": "0691bcd109128604ba2dceb21ac82f708a6f635f5dd1a3824e7c202e438c701b",
+      "cache_dir": "/local/telltale/experiments/encoder-ettin-layout-v2/cache",
+      "train_words": 200,
+      "input_policy": "encoder-layout-v2",
+      "batch_size": 8,
+      "cutoff": 0.9978677034378053
+    },
+    {
+      "id": "encoder-ettin-mixed-v3-a-epoch-1",
+      "backbone": "jhu-clsp/ettin-encoder-400m",
+      "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+      "run": "encoder-ettin-mixed-v3-a",
+      "adapter": "prose_detector.backend.adapters:EttinAdapter",
+      "adapter_sha256": "c5d95b33ff6e6feb2e53fe7e397605987c213ee6e261c6723f5dddd653461eac",
+      "checkpoint": "/local/telltale/experiments/ettin-mixed-v3-ab/A/epoch-1.pt",
+      "checkpoint_sha256": "14cf79daa53634c311bfb4bb383dba6b1c4abfd914dd02c9cc1b2bb4d7fb5f82",
+      "cache_dir": "/local/telltale/experiments/encoder-ettin-layout-v2/cache",
+      "train_words": 200,
+      "input_policy": "encoder-layout-v2",
+      "batch_size": 8,
+      "cutoff": 0.974239468574524
+    },
+    {
+      "id": "encoder-ettin-layout-v2-head-200",
+      "backbone": "jhu-clsp/ettin-encoder-400m",
+      "revision": "7662476d60abb071a5bd319c9f3074f3072c062d",
+      "run": "encoder-ettin-layout-v2",
+      "adapter": "prose_detector.backend.adapters:EttinAdapter",
+      "train_words": 200,
+      "input_policy": "encoder-layout-v2",
+      "checkpoint": "/local/telltale/experiments/encoder-ettin-layout-v2/best-200.pt",
+      "checkpoint_sha256": "32e8fc5eedeb3748935638ac1d27224aa1da3e206f9055a993d2fb248e4c96b8",
+      "cache_dir": "/local/telltale/experiments/encoder-ettin-layout-v2/cache",
+      "batch_size": 8,
+      "adapter_sha256": "c5d95b33ff6e6feb2e53fe7e397605987c213ee6e261c6723f5dddd653461eac"
+    },
+    {
+      "id": "gemma-layout-v2-head-200",
+      "backbone": "google/gemma-4-26B-A4B",
+      "revision": "24548b62aa021d562695c04aaf7758a1ea47990b",
+      "run": "gemma-layout-v2",
+      "adapter": "prose_detector.backend.adapters:GemmaAdapter",
+      "train_words": 200,
+      "input_policy": "encoder-layout-v2",
+      "checkpoint": "/local/telltale/experiments/gemma-layout-v2/frozen-head-200.pt",
+      "checkpoint_sha256": "c2e51322ee6e270627ff1b216f19fcb42211b191c754a764ba0bad34b4aeb259",
+      "backbone_path": "/local/telltale/experiments/gemma-layout-v2/cache/models--google--gemma-4-26B-A4B/snapshots/24548b62aa021d562695c04aaf7758a1ea47990b",
+      "feature_cache": "/local/telltale/state/gemma-features.sqlite",
+      "adapter_sha256": "c5d95b33ff6e6feb2e53fe7e397605987c213ee6e261c6723f5dddd653461eac"
+    }
+  ]
+}

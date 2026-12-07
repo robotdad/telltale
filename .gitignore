@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+/runs/
+local-data/
+release-staging/
+# Research-paper copies stay local; tracked research consists of notes/references.
+/docs/research/**/*.pdf
+/data/research/**/*.pdf
+build/
+dist/
+*.egg-info/

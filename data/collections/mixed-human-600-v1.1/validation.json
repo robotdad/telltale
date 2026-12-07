@@ -1,0 +1,85 @@
+{
+  "collection_id": "mixed-human-600-v1.1",
+  "validated_at": "2026-12-06T22:01:18.205944+00:00",
+  "units": 600,
+  "postwar": 400,
+  "genre_counts": {
+    "fiction": 100,
+    "journalism_reportage": 100,
+    "expository": 100,
+    "essays_reviews_memoir_personal_narrative": 100,
+    "poetry": 100,
+    "correspondence": 100
+  },
+  "genre_split_counts": {
+    "fiction": {
+      "calibration": 10,
+      "internal_test": 14,
+      "train": 50,
+      "source_challenge": 16,
+      "development": 10
+    },
+    "essays_reviews_memoir_personal_narrative": {
+      "internal_test": 14,
+      "train": 50,
+      "development": 10,
+      "source_challenge": 16,
+      "calibration": 10
+    },
+    "journalism_reportage": {
+      "train": 50,
+      "development": 10,
+      "calibration": 10,
+      "internal_test": 14,
+      "source_challenge": 16
+    },
+    "expository": {
+      "train": 50,
+      "source_challenge": 15,
+      "internal_test": 15,
+      "development": 10,
+      "calibration": 10
+    },
+    "poetry": {
+      "train": 50,
+      "source_challenge": 15,
+      "calibration": 10,
+      "development": 10,
+      "internal_test": 15
+    },
+    "correspondence": {
+      "train": 50,
+      "development": 10,
+      "internal_test": 16,
+      "source_challenge": 14,
+      "calibration": 10
+    }
+  },
+  "source_counts": {
+    "bnc": 300,
+    "blog-prefix-row": 100,
+    "pg": 200
+  },
+  "source_documents": 283,
+  "author_groups": 213,
+  "leakage_groups": 235,
+  "unknown_author_journalism": 100,
+  "duplicate_flags": [],
+  "original_freeze_intact": true,
+  "original_freeze_files": {
+    "data\\collections\\fixed-human-1000-v1\\freeze.json": "7808ec68c431ee90c5de2e5ceaec01e711ca10ad8f1bceb10342fde4dc27735c",
+    "local-data\\excerpts\\fixed-human-1000-v1\\humans.jsonl": "69c5d733589886ed1df99cdf83fca0a02c6f90a65221da00f83f98842e4c597f",
+    "data\\collections\\fixed-human-1000-v1\\human-index.jsonl": "4d5e3b8b06007032e168cd70bd5a53f30383df2b9042f01588d6360b1abb5d98",
+    "data\\collections\\fixed-human-1000-v1\\metadata-addendum.json": "8fe9626ff320f100a18809791e149286c2b98a62ece86d8863f744909452dae0",
+    "data\\collections\\fixed-human-1000-v1\\review-ledger.jsonl": "96efa3482554cf61dcc0108fe7f43053db313f3a7e5e3e4df4ec3e835e5a87a7",
+    "data\\collections\\fixed-human-1000-v1\\sample-labels.jsonl": "446d7910abb04fca5be322a1af1f0033c9cdf74e24520f4b9874613c197e9c76",
+    "data\\collections\\fixed-human-1000-v1\\selection-events.jsonl": "614f3df6c375a518ac62ccf700ee3f3a64914308fd6886d0a2befdf961b564dc",
+    "data\\collections\\fixed-human-1000-v1\\source-validation.jsonl": "265bc5cc884bcfbc3821059e0fee121a842496f96ca7c505b48ff3699bdcb97d",
+    "data\\collections\\fixed-human-1000-v1\\validation.json": "19ed27df8c332cbaabe7cfe03572f75f25d159556a3f182ca562ccd4ed065440"
+  },
+  "anchors_sha256": "2d6166c3f86964f84520f5d6637520c221e2f2860d99de3705dd4ae74c0a8a79",
+  "checks": "Every source/anchor hash and source slice, upstream BNC member/CSV reconstruction, date evidence, genre counts, author/work caps, split components, no source overlap, exact and 80% eight-word-shingle containment vs old and new",
+  "review_scope": "All natural-unit boundaries/attribution reviewed; bounded prose content spot-check. Not exhaustive manual reading or independent verification of every historical bibliographic assertion.",
+  "date_precision": "Explicit print edition years or conservative prewar composition upper bounds; never ebook/web release dates",
+  "training_use": false
+}

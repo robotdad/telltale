@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "training_windows": 16144,
+  "mixed_windows": 8322,
+  "pure_windows": 7822,
+  "nonignored_tokens": 3909301,
+  "loss_mass": {
+    "('mixed', 0)": 977325.2499994304,
+    "('mixed', 1)": 977325.2500004637,
+    "('pure', 0)": 977325.2500001814,
+    "('pure', 1)": 977325.2499993581
+  },
+  "runtime_tokenizer_matches_preflight": true,
+  "max_tokens": 2156
+}

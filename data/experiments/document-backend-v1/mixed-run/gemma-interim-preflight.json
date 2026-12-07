@@ -1,0 +1,99 @@
+{
+  "at_unix": 1796618840.9831164,
+  "results": [
+    {
+      "model": "gemma-layout-v2-head-500",
+      "complete": false,
+      "counts": {
+        "human": {
+          "n": 720,
+          "scored": 720,
+          "flagged": 9
+        },
+        "ai": {
+          "n": 4319,
+          "scored": 2994,
+          "flagged": 500
+        },
+        "mixed": {
+          "n": 3226,
+          "scored": 3226,
+          "flagged": 424
+        }
+      },
+      "human_false_flags": [
+        {
+          "id": "human:new-human-3552e3e498351cd3e66a:append",
+          "parent_unit_id": "new-human-3552e3e498351cd3e66a",
+          "genre": "journalism_reportage",
+          "split": "source_challenge",
+          "document_score": 0.6001151204109192
+        },
+        {
+          "id": "human:new-human-3552e3e498351cd3e66a:infill",
+          "parent_unit_id": "new-human-3552e3e498351cd3e66a",
+          "genre": "journalism_reportage",
+          "split": "source_challenge",
+          "document_score": 0.6001151204109192
+        },
+        {
+          "id": "human:new-human-5ed46b7fe18420a44da7:append",
+          "parent_unit_id": "new-human-5ed46b7fe18420a44da7",
+          "genre": "expository",
+          "split": "internal_test",
+          "document_score": 0.8473438024520874
+        },
+        {
+          "id": "human:new-human-5ed46b7fe18420a44da7:infill",
+          "parent_unit_id": "new-human-5ed46b7fe18420a44da7",
+          "genre": "expository",
+          "split": "internal_test",
+          "document_score": 0.8473438024520874
+        },
+        {
+          "id": "human:new-human-7938ee2fcd20aad381e8:append",
+          "parent_unit_id": "new-human-7938ee2fcd20aad381e8",
+          "genre": "essays_reviews_memoir_personal_narrative",
+          "split": "source_challenge",
+          "document_score": 0.6345824599266052
+        },
+        {
+          "id": "human:new-human-7938ee2fcd20aad381e8:infill",
+          "parent_unit_id": "new-human-7938ee2fcd20aad381e8",
+          "genre": "essays_reviews_memoir_personal_narrative",
+          "split": "source_challenge",
+          "document_score": 0.6345824599266052
+        },
+        {
+          "id": "human:new-human-815fd6c883e488195c3e:prepend",
+          "parent_unit_id": "new-human-815fd6c883e488195c3e",
+          "genre": "fiction",
+          "split": "internal_test",
+          "document_score": 0.8708176016807556
+        },
+        {
+          "id": "human:new-human-d5f9787b40e758c2e606:append",
+          "parent_unit_id": "new-human-d5f9787b40e758c2e606",
+          "genre": "fiction",
+          "split": "source_challenge",
+          "document_score": 0.8696407675743103
+        },
+        {
+          "id": "human:new-human-d5f9787b40e758c2e606:infill",
+          "parent_unit_id": "new-human-d5f9787b40e758c2e606",
+          "genre": "fiction",
+          "split": "source_challenge",
+          "document_score": 0.8696407675743103
+        }
+      ]
+    }
+  ],
+  "progress": {
+    "state": "running",
+    "model_id": "gemma-layout-v2-head-500",
+    "window_words": 200,
+    "documents": 8261,
+    "total": 9358,
+    "elapsed_seconds": 1445.8004813878797
+  }
+}

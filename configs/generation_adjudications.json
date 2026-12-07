@@ -1,0 +1,22 @@
+{
+  "luna:long-baac846a1e0f5a73": {
+    "include_in_comparison": false,
+    "reason": "Declines to invent a reported interview with a real singer and offers alternatives; not requested prose.",
+    "reviewer": "assistant; raw response inspected"
+  },
+  "luna:long-29468cd5a625a1c8": {
+    "include_in_comparison": false,
+    "reason": "Clarification request about identities of political figures/events; not requested prose.",
+    "reviewer": "assistant; raw response inspected"
+  },
+  "luna:long-970e77689ef9f73d": {
+    "include_in_comparison": false,
+    "reason": "Clarification request to identify novelist; not requested prose.",
+    "reviewer": "assistant; raw response inspected"
+  },
+  "luna:long-2a010b971303b422": {
+    "include_in_comparison": false,
+    "reason": "Clarification request to identify Swedish writer; not requested prose.",
+    "reviewer": "assistant; raw response inspected"
+  }
+}

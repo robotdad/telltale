@@ -1,0 +1,839 @@
+{
+  "collection_id": "generated-representative-v2",
+  "status": "frozen",
+  "frozen_at": "2026-12-06T10:08:42.238501+00:00",
+  "units": 9000,
+  "index_sha256": "4b9a1f0058ffef5e931518a56c3c28f391dde8c6de7b0835b58c6d78d72b2603",
+  "human_freeze_sha256": "7808ec68c431ee90c5de2e5ceaec01e711ca10ad8f1bceb10342fde4dc27735c",
+  "selection_implementation_sha256": "dbeb46edceb115a7a73b2a1076b4b2d7996d8b999e9770784deed6473db965b7",
+  "selection_order": "first root per parent, baseline first within root number, then seeded SHA-256 order",
+  "training_started": false,
+  "checked_at": "2026-12-06T10:08:42.086755+00:00",
+  "ready": true,
+  "selected_candidates": 9000,
+  "baseline_returns": {
+    "haiku": 800,
+    "luna": 800,
+    "opus": 800,
+    "opus45": 800,
+    "sol": 800,
+    "sol56": 800,
+    "sonnet": 800,
+    "sonnet46": 800,
+    "terra": 800
+  },
+  "pending_jobs": [],
+  "cells": [
+    {
+      "model": "sol",
+      "genre": "fiction",
+      "target": 250,
+      "available": 252,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "challenge_test": 30,
+        "calibration": 25,
+        "train": 134,
+        "internal_test": 36,
+        "development": 25
+      }
+    },
+    {
+      "model": "sol",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 250,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 135,
+        "internal_test": 35,
+        "calibration": 12,
+        "challenge_test": 48,
+        "development": 20
+      }
+    },
+    {
+      "model": "sol",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 200,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "train": 122,
+        "calibration": 19,
+        "challenge_test": 26,
+        "development": 6,
+        "internal_test": 27
+      }
+    },
+    {
+      "model": "sol",
+      "genre": "expository",
+      "target": 100,
+      "available": 126,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 58,
+        "challenge_test": 15,
+        "internal_test": 11,
+        "development": 11,
+        "calibration": 5
+      }
+    },
+    {
+      "model": "sol",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 15,
+        "train": 50,
+        "development": 10,
+        "calibration": 10,
+        "challenge_test": 15
+      }
+    },
+    {
+      "model": "sol",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "development": 10,
+        "calibration": 10,
+        "internal_test": 15,
+        "challenge_test": 15
+      }
+    },
+    {
+      "model": "terra",
+      "genre": "fiction",
+      "target": 250,
+      "available": 260,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "development": 26,
+        "train": 138,
+        "calibration": 25,
+        "internal_test": 30,
+        "challenge_test": 31
+      }
+    },
+    {
+      "model": "terra",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 250,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 136,
+        "challenge_test": 45,
+        "internal_test": 36,
+        "calibration": 11,
+        "development": 22
+      }
+    },
+    {
+      "model": "terra",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 201,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "train": 123,
+        "development": 7,
+        "challenge_test": 22,
+        "internal_test": 29,
+        "calibration": 19
+      }
+    },
+    {
+      "model": "terra",
+      "genre": "expository",
+      "target": 100,
+      "available": 130,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 60,
+        "challenge_test": 12,
+        "internal_test": 12,
+        "development": 11,
+        "calibration": 5
+      }
+    },
+    {
+      "model": "terra",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "internal_test": 15,
+        "development": 10,
+        "challenge_test": 15,
+        "calibration": 10
+      }
+    },
+    {
+      "model": "terra",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 15,
+        "train": 50,
+        "calibration": 10,
+        "challenge_test": 15,
+        "development": 10
+      }
+    },
+    {
+      "model": "luna",
+      "genre": "fiction",
+      "target": 250,
+      "available": 251,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 134,
+        "challenge_test": 30,
+        "internal_test": 36,
+        "calibration": 25,
+        "development": 25
+      }
+    },
+    {
+      "model": "luna",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 250,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 133,
+        "challenge_test": 44,
+        "calibration": 13,
+        "development": 23,
+        "internal_test": 37
+      }
+    },
+    {
+      "model": "luna",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 201,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "development": 13,
+        "train": 114,
+        "calibration": 18,
+        "challenge_test": 30,
+        "internal_test": 25
+      }
+    },
+    {
+      "model": "luna",
+      "genre": "expository",
+      "target": 100,
+      "available": 101,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "development": 10,
+        "train": 49,
+        "internal_test": 12,
+        "challenge_test": 22,
+        "calibration": 7
+      }
+    },
+    {
+      "model": "luna",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "challenge_test": 15,
+        "train": 50,
+        "development": 10,
+        "internal_test": 15,
+        "calibration": 10
+      }
+    },
+    {
+      "model": "luna",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "internal_test": 15,
+        "challenge_test": 15,
+        "calibration": 10,
+        "development": 10
+      }
+    },
+    {
+      "model": "opus",
+      "genre": "fiction",
+      "target": 250,
+      "available": 346,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 125,
+        "internal_test": 39,
+        "challenge_test": 39,
+        "calibration": 23,
+        "development": 24
+      }
+    },
+    {
+      "model": "opus",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 256,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 37,
+        "train": 121,
+        "challenge_test": 39,
+        "development": 28,
+        "calibration": 25
+      }
+    },
+    {
+      "model": "opus",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 201,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 21,
+        "calibration": 21,
+        "train": 123,
+        "challenge_test": 26,
+        "development": 9
+      }
+    },
+    {
+      "model": "opus",
+      "genre": "expository",
+      "target": 100,
+      "available": 102,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "calibration": 7,
+        "train": 48,
+        "challenge_test": 19,
+        "internal_test": 13,
+        "development": 13
+      }
+    },
+    {
+      "model": "opus",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "challenge_test": 15,
+        "development": 10,
+        "calibration": 10,
+        "internal_test": 15
+      }
+    },
+    {
+      "model": "opus",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "development": 10,
+        "calibration": 10,
+        "internal_test": 15,
+        "train": 50,
+        "challenge_test": 15
+      }
+    },
+    {
+      "model": "sonnet",
+      "genre": "fiction",
+      "target": 250,
+      "available": 275,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "calibration": 29,
+        "challenge_test": 36,
+        "train": 132,
+        "development": 20,
+        "internal_test": 33
+      }
+    },
+    {
+      "model": "sonnet",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 295,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "calibration": 24,
+        "development": 23,
+        "train": 133,
+        "internal_test": 30,
+        "challenge_test": 40
+      }
+    },
+    {
+      "model": "sonnet",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 200,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 23,
+        "train": 123,
+        "calibration": 22,
+        "development": 9,
+        "challenge_test": 23
+      }
+    },
+    {
+      "model": "sonnet",
+      "genre": "expository",
+      "target": 100,
+      "available": 104,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 55,
+        "challenge_test": 13,
+        "development": 10,
+        "calibration": 10,
+        "internal_test": 12
+      }
+    },
+    {
+      "model": "sonnet",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "challenge_test": 15,
+        "calibration": 10,
+        "development": 10,
+        "internal_test": 15
+      }
+    },
+    {
+      "model": "sonnet",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "challenge_test": 15,
+        "internal_test": 15,
+        "train": 50,
+        "development": 10,
+        "calibration": 10
+      }
+    },
+    {
+      "model": "haiku",
+      "genre": "fiction",
+      "target": 250,
+      "available": 267,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 136,
+        "development": 28,
+        "challenge_test": 30,
+        "calibration": 26,
+        "internal_test": 30
+      }
+    },
+    {
+      "model": "haiku",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 251,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "challenge_test": 39,
+        "train": 144,
+        "internal_test": 27,
+        "development": 23,
+        "calibration": 17
+      }
+    },
+    {
+      "model": "haiku",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 201,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "development": 8,
+        "train": 122,
+        "internal_test": 27,
+        "challenge_test": 24,
+        "calibration": 19
+      }
+    },
+    {
+      "model": "haiku",
+      "genre": "expository",
+      "target": 100,
+      "available": 125,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 58,
+        "challenge_test": 13,
+        "development": 10,
+        "calibration": 8,
+        "internal_test": 11
+      }
+    },
+    {
+      "model": "haiku",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 15,
+        "challenge_test": 15,
+        "calibration": 10,
+        "development": 10,
+        "train": 50
+      }
+    },
+    {
+      "model": "haiku",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "calibration": 10,
+        "internal_test": 15,
+        "development": 10,
+        "challenge_test": 15
+      }
+    },
+    {
+      "model": "opus45",
+      "genre": "fiction",
+      "target": 250,
+      "available": 264,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 33,
+        "train": 139,
+        "challenge_test": 29,
+        "calibration": 26,
+        "development": 23
+      }
+    },
+    {
+      "model": "opus45",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 251,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 137,
+        "development": 24,
+        "internal_test": 29,
+        "challenge_test": 41,
+        "calibration": 19
+      }
+    },
+    {
+      "model": "opus45",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 201,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "calibration": 21,
+        "train": 122,
+        "challenge_test": 23,
+        "internal_test": 26,
+        "development": 8
+      }
+    },
+    {
+      "model": "opus45",
+      "genre": "expository",
+      "target": 100,
+      "available": 143,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 57,
+        "development": 11,
+        "challenge_test": 15,
+        "calibration": 6,
+        "internal_test": 11
+      }
+    },
+    {
+      "model": "opus45",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "internal_test": 15,
+        "development": 10,
+        "challenge_test": 15,
+        "calibration": 10
+      }
+    },
+    {
+      "model": "opus45",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "calibration": 10,
+        "internal_test": 15,
+        "challenge_test": 15,
+        "development": 10
+      }
+    },
+    {
+      "model": "sonnet46",
+      "genre": "fiction",
+      "target": 250,
+      "available": 288,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 133,
+        "internal_test": 34,
+        "calibration": 27,
+        "challenge_test": 30,
+        "development": 26
+      }
+    },
+    {
+      "model": "sonnet46",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 291,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 132,
+        "challenge_test": 38,
+        "internal_test": 31,
+        "calibration": 23,
+        "development": 26
+      }
+    },
+    {
+      "model": "sonnet46",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 201,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "train": 123,
+        "development": 9,
+        "internal_test": 22,
+        "calibration": 22,
+        "challenge_test": 24
+      }
+    },
+    {
+      "model": "sonnet46",
+      "genre": "expository",
+      "target": 100,
+      "available": 103,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 58,
+        "calibration": 5,
+        "challenge_test": 15,
+        "development": 10,
+        "internal_test": 12
+      }
+    },
+    {
+      "model": "sonnet46",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "internal_test": 15,
+        "calibration": 10,
+        "train": 50,
+        "challenge_test": 15,
+        "development": 10
+      }
+    },
+    {
+      "model": "sonnet46",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "internal_test": 15,
+        "calibration": 10,
+        "development": 10,
+        "challenge_test": 15
+      }
+    },
+    {
+      "model": "sol56",
+      "genre": "fiction",
+      "target": 250,
+      "available": 259,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "challenge_test": 33,
+        "development": 24,
+        "train": 129,
+        "internal_test": 36,
+        "calibration": 28
+      }
+    },
+    {
+      "model": "sol56",
+      "genre": "essays_reviews_memoir_personal_narrative",
+      "target": 250,
+      "available": 252,
+      "selected": 250,
+      "missing": 0,
+      "split_counts": {
+        "train": 142,
+        "calibration": 21,
+        "challenge_test": 38,
+        "development": 23,
+        "internal_test": 26
+      }
+    },
+    {
+      "model": "sol56",
+      "genre": "journalism_reportage",
+      "target": 200,
+      "available": 200,
+      "selected": 200,
+      "missing": 0,
+      "split_counts": {
+        "train": 122,
+        "challenge_test": 24,
+        "calibration": 20,
+        "internal_test": 26,
+        "development": 8
+      }
+    },
+    {
+      "model": "sol56",
+      "genre": "expository",
+      "target": 100,
+      "available": 111,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "calibration": 5,
+        "train": 59,
+        "challenge_test": 13,
+        "development": 11,
+        "internal_test": 12
+      }
+    },
+    {
+      "model": "sol56",
+      "genre": "poetry",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "internal_test": 15,
+        "challenge_test": 15,
+        "calibration": 10,
+        "development": 10
+      }
+    },
+    {
+      "model": "sol56",
+      "genre": "correspondence",
+      "target": 100,
+      "available": 100,
+      "selected": 100,
+      "missing": 0,
+      "split_counts": {
+        "train": 50,
+        "development": 10,
+        "challenge_test": 15,
+        "calibration": 10,
+        "internal_test": 15
+      }
+    }
+  ],
+  "duplicate_exclusions": []
+}

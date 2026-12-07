@@ -1,0 +1,11 @@
+{
+  "collection_id": "fixed-human-1000-v1",
+  "verified": true,
+  "human_count": 1000,
+  "source_reconstruction_repeated": true,
+  "public_private_hashes": "passed",
+  "review_gate": "passed",
+  "cohort_audit": "passed",
+  "frozen_implementation_and_configs": "passed",
+  "command": "Study Python 3.12: python -m prose_detector corpus verify-frozen-collection"
+}

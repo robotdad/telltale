@@ -1,0 +1,50 @@
+{
+  "updated_at": "2026-12-06T22:58:23.353490+00:00",
+  "default_role": "primary_candidate",
+  "models": {
+    "gpt4o": {
+      "requested_model": "gpt-4o-2024-11-20",
+      "role": "historical_diagnostic_only",
+      "include_in_primary_training": false,
+      "allow_new_generation": false,
+      "retain_existing_outputs_and_provenance": true,
+      "collect_already_accepted_jobs": true,
+      "authorization": "User confirmed historical diagnostics only, no further top-ups, 5 December 2026"
+    },
+    "opus45": {
+      "requested_model": "claude-opus-4-5-20251101",
+      "role": "historical_diagnostic_only",
+      "include_in_primary_training": false,
+      "allow_new_generation": false,
+      "retain_existing_outputs_and_provenance": true,
+      "collect_already_accepted_jobs": true,
+      "authorization": "User directed historical diagnostics only, 6 December 2026; existing freezes and trained checkpoints retained unchanged"
+    },
+    "sonnet46": {
+      "requested_model": "claude-sonnet-4-6",
+      "role": "historical_diagnostic_only",
+      "include_in_primary_training": false,
+      "allow_new_generation": false,
+      "retain_existing_outputs_and_provenance": true,
+      "collect_already_accepted_jobs": true,
+      "authorization": "User directed historical diagnostics only, 6 December 2026; existing freezes and trained checkpoints retained unchanged"
+    },
+    "sol56": {
+      "requested_model": "gpt-5.6-sol",
+      "role": "historical_diagnostic_only",
+      "include_in_primary_training": false,
+      "allow_new_generation": false,
+      "retain_existing_outputs_and_provenance": true,
+      "collect_already_accepted_jobs": true,
+      "authorization": "User directed historical diagnostics only, 6 December 2026; existing freezes and trained checkpoints retained unchanged"
+    }
+  },
+  "unspent_budget_reallocated": false,
+  "sources": [
+    "https://developers.openai.com/api/docs/deprecations",
+    "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list",
+    "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+  ]
+}

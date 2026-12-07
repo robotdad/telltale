@@ -1,0 +1,1733 @@
+{
+  "operating_point": "original_0.5",
+  "results": [
+    {
+      "train_length": 200,
+      "test_length": 200,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1159,
+      "recall": 0.9682539682539683,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 280,
+          "recall": 0.9722222222222222
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 102,
+          "recall": 0.9622641509433962
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 284,
+          "recall": 0.9250814332247557
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 133,
+          "recall": 0.9851851851851852
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 717,
+          "recall": 0.9598393574297188
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 136,
+          "recall": 0.9855072463768116
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 306,
+          "recall": 0.9807692307692307
+        }
+      }
+    },
+    {
+      "train_length": 200,
+      "test_length": 200,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 1,
+      "human_fpr": 0.006666666666666667,
+      "generated": 1289,
+      "true_positives": 1258,
+      "recall": 0.9759503491078355,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 358,
+          "recall": 0.9623655913978495
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 131,
+          "recall": 0.9562043795620438
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 1,
+          "human_fpr": 0.25,
+          "generated": 288,
+          "true_positives": 279,
+          "recall": 0.96875
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 764,
+          "recall": 0.9695431472081218
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 163,
+          "recall": 0.9878787878787879
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 1,
+          "human_fpr": 0.006666666666666667,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 331,
+          "recall": 0.9851190476190477
+        }
+      }
+    },
+    {
+      "train_length": 200,
+      "test_length": 500,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1188,
+      "recall": 0.9924812030075187,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 286,
+          "recall": 0.9930555555555556
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 106,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 303,
+          "recall": 0.9869706840390879
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 133,
+          "recall": 0.9851851851851852
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 738,
+          "recall": 0.9879518072289156
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 138,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 312,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 200,
+      "test_length": 500,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 2,
+      "human_fpr": 0.013333333333333334,
+      "generated": 1289,
+      "true_positives": 1280,
+      "recall": 0.9930178432893716,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 1,
+          "human_fpr": 0.011904761904761904,
+          "generated": 372,
+          "true_positives": 367,
+          "recall": 0.9865591397849462
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 136,
+          "recall": 0.9927007299270073
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 1,
+          "human_fpr": 0.25,
+          "generated": 288,
+          "true_positives": 287,
+          "recall": 0.9965277777777778
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 781,
+          "recall": 0.9911167512690355
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 165,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 2,
+          "human_fpr": 0.013333333333333334,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 334,
+          "recall": 0.9940476190476191
+        }
+      }
+    },
+    {
+      "train_length": 200,
+      "test_length": 1000,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1193,
+      "recall": 0.9966583124477861,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 287,
+          "recall": 0.9965277777777778
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 106,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 307,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 133,
+          "recall": 0.9851851851851852
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 743,
+          "recall": 0.9946452476572959
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 138,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 312,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 200,
+      "test_length": 1000,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 1,
+      "human_fpr": 0.006666666666666667,
+      "generated": 1289,
+      "true_positives": 1283,
+      "recall": 0.9953452288595811,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 369,
+          "recall": 0.9919354838709677
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 137,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 1,
+          "human_fpr": 0.25,
+          "generated": 288,
+          "true_positives": 287,
+          "recall": 0.9965277777777778
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 783,
+          "recall": 0.9936548223350253
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 164,
+          "recall": 0.9939393939393939
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 1,
+          "human_fpr": 0.006666666666666667,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 336,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 500,
+      "test_length": 200,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1171,
+      "recall": 0.9782790309106099,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 278,
+          "recall": 0.9652777777777778
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 100,
+          "recall": 0.9433962264150944
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 300,
+          "recall": 0.9771986970684039
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 223,
+          "recall": 0.9867256637168141
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 729,
+          "recall": 0.9759036144578314
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 137,
+          "recall": 0.9927536231884058
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 305,
+          "recall": 0.9775641025641025
+        }
+      }
+    },
+    {
+      "train_length": 500,
+      "test_length": 200,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1289,
+      "true_positives": 1264,
+      "recall": 0.9806051202482544,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 361,
+          "recall": 0.9704301075268817
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 130,
+          "recall": 0.948905109489051
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 285,
+          "recall": 0.9895833333333334
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 219,
+          "recall": 0.9864864864864865
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 768,
+          "recall": 0.9746192893401016
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 163,
+          "recall": 0.9878787878787879
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 333,
+          "recall": 0.9910714285714286
+        }
+      }
+    },
+    {
+      "train_length": 500,
+      "test_length": 500,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1195,
+      "recall": 0.9983291562238931,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 287,
+          "recall": 0.9965277777777778
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 105,
+          "recall": 0.9905660377358491
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 307,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 745,
+          "recall": 0.9973226238286479
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 138,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 312,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 500,
+      "test_length": 500,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1289,
+      "true_positives": 1286,
+      "recall": 0.9976726144297905,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 370,
+          "recall": 0.9946236559139785
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 137,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 288,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 785,
+          "recall": 0.9961928934010152
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 165,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 336,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 500,
+      "test_length": 1000,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1197,
+      "recall": 1.0,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 288,
+          "recall": 1.0
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 106,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 307,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 747,
+          "recall": 1.0
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 138,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 312,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 500,
+      "test_length": 1000,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1289,
+      "true_positives": 1286,
+      "recall": 0.9976726144297905,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 134,
+          "recall": 0.9925925925925926
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 371,
+          "recall": 0.9973118279569892
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 137,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 287,
+          "recall": 0.9965277777777778
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 786,
+          "recall": 0.9974619289340102
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 164,
+          "recall": 0.9939393939393939
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 336,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 1000,
+      "test_length": 200,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1163,
+      "recall": 0.9715956558061821,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 278,
+          "recall": 0.9652777777777778
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 102,
+          "recall": 0.9622641509433962
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 289,
+          "recall": 0.9413680781758957
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 224,
+          "recall": 0.9911504424778761
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 720,
+          "recall": 0.963855421686747
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 137,
+          "recall": 0.9927536231884058
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 306,
+          "recall": 0.9807692307692307
+        }
+      }
+    },
+    {
+      "train_length": 1000,
+      "test_length": 200,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 2,
+      "human_fpr": 0.013333333333333334,
+      "generated": 1289,
+      "true_positives": 1261,
+      "recall": 0.978277734678045,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 1,
+          "human_fpr": 0.05,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 361,
+          "recall": 0.9704301075268817
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 129,
+          "recall": 0.9416058394160584
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 1,
+          "human_fpr": 0.25,
+          "generated": 288,
+          "true_positives": 279,
+          "recall": 0.96875
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 765,
+          "recall": 0.9708121827411168
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 164,
+          "recall": 0.9939393939393939
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 2,
+          "human_fpr": 0.013333333333333334,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 332,
+          "recall": 0.9880952380952381
+        }
+      }
+    },
+    {
+      "train_length": 1000,
+      "test_length": 500,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1191,
+      "recall": 0.9949874686716792,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 286,
+          "recall": 0.9930555555555556
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 105,
+          "recall": 0.9905660377358491
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 304,
+          "recall": 0.990228013029316
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 742,
+          "recall": 0.9933065595716198
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 138,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 311,
+          "recall": 0.9967948717948718
+        }
+      }
+    },
+    {
+      "train_length": 1000,
+      "test_length": 500,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 5,
+      "human_fpr": 0.03333333333333333,
+      "generated": 1289,
+      "true_positives": 1287,
+      "recall": 0.9984484096198604,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 1,
+          "human_fpr": 0.05,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 3,
+          "human_fpr": 0.03571428571428571,
+          "generated": 372,
+          "true_positives": 371,
+          "recall": 0.9973118279569892
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 136,
+          "recall": 0.9927007299270073
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 1,
+          "human_fpr": 0.25,
+          "generated": 288,
+          "true_positives": 288,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 786,
+          "recall": 0.9974619289340102
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 165,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 5,
+          "human_fpr": 0.03333333333333333,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 336,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 1000,
+      "test_length": 1000,
+      "split": "internal_test",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 0,
+      "human_fpr": 0.0,
+      "generated": 1197,
+      "true_positives": 1197,
+      "recall": 1.0,
+      "genres": {
+        "correspondence": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 26,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 288,
+          "recall": 1.0
+        },
+        "expository": {
+          "humans": 20,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 106,
+          "true_positives": 106,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 46,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 307,
+          "true_positives": 307,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 28,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 226,
+          "true_positives": 226,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 15,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 747,
+          "true_positives": 747,
+          "recall": 1.0
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 138,
+          "true_positives": 138,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 312,
+          "true_positives": 312,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "train_length": 1000,
+      "test_length": 1000,
+      "split": "challenge",
+      "cutoff": 0.5,
+      "humans": 150,
+      "false_positives": 1,
+      "human_fpr": 0.006666666666666667,
+      "generated": 1289,
+      "true_positives": 1288,
+      "recall": 0.9992242048099301,
+      "genres": {
+        "correspondence": {
+          "humans": 20,
+          "false_positives": 1,
+          "human_fpr": 0.05,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        },
+        "essays_reviews_memoir_personal_narrative": {
+          "humans": 84,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 372,
+          "true_positives": 371,
+          "recall": 0.9973118279569892
+        },
+        "expository": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 137,
+          "true_positives": 137,
+          "recall": 1.0
+        },
+        "fiction": {
+          "humans": 4,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 288,
+          "true_positives": 288,
+          "recall": 1.0
+        },
+        "journalism_reportage": {
+          "humans": 12,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 222,
+          "true_positives": 222,
+          "recall": 1.0
+        },
+        "poetry": {
+          "humans": 30,
+          "false_positives": 0,
+          "human_fpr": 0.0,
+          "generated": 135,
+          "true_positives": 135,
+          "recall": 1.0
+        }
+      },
+      "conditions": {
+        "baseline": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 788,
+          "true_positives": 787,
+          "recall": 0.998730964467005
+        },
+        "closeout": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 165,
+          "true_positives": 165,
+          "recall": 1.0
+        },
+        "human": {
+          "humans": 150,
+          "false_positives": 1,
+          "human_fpr": 0.006666666666666667,
+          "generated": 0,
+          "true_positives": 0,
+          "recall": null
+        },
+        "supplement-01": {
+          "humans": 0,
+          "false_positives": 0,
+          "human_fpr": null,
+          "generated": 336,
+          "true_positives": 336,
+          "recall": 1.0
+        }
+      }
+    }
+  ]
+}

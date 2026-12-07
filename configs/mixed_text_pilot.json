@@ -1,0 +1,6 @@
+{
+  "collection": "mixed-text-v1",
+  "models": ["sol", "opus"],
+  "conditions": ["append", "prepend", "infill"],
+  "request_cap": 72
+}

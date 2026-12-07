@@ -1,0 +1,7 @@
+[
+  {"id":1342,"author":"Jane Austen","work":"Pride and Prejudice","year":1813,"genre":"social novel"},
+  {"id":2701,"author":"Herman Melville","work":"Moby-Dick","year":1851,"genre":"literary adventure"},
+  {"id":98,"author":"Charles Dickens","work":"A Tale of Two Cities","year":1859,"genre":"historical novel"},
+  {"id":84,"author":"Mary Shelley","work":"Frankenstein","year":1818,"genre":"Gothic novel"},
+  {"id":345,"author":"Bram Stoker","work":"Dracula","year":1897,"genre":"epistolary Gothic horror"}
+]

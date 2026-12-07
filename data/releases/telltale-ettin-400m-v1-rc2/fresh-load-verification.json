@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "isolated_offline_cache": true,
+  "original_project_and_base_cache_not_on_path": true,
+  "hub_credentials_removed_from_child": true,
+  "card_parsed_by_hf": true,
+  "input_words": 200,
+  "document_score": 0.9999904837483059,
+  "flagged": true,
+  "threshold": 0.999836535297546,
+  "probability_ai": null,
+  "matched_original_same_geometry": true,
+  "elapsed_seconds": 13.462,
+  "bundle": {
+    "verified": true,
+    "files": 24,
+    "bytes": 1582949366
+  },
+  "unexpected_interactive_prompt": false
+}

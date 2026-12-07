@@ -1,0 +1,40 @@
+{
+  "model_repo": "robotdad/telltale-ettin-400m-v1",
+  "materials_source_commit": "1afbc72f57415533652e1e91063b42c95d323e14",
+  "weights": {
+    "sha256": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+    "bytes": 1579153424
+  },
+  "card_sha256": "3cd561e860ca8779fb35e40eb61a8fcaf6634145f71ead2f09c9b01d989686b3",
+  "wordmark_png": {
+    "width": 240,
+    "height": 64,
+    "sha256": "49bd1a57e4610f41f29fd945e2df7fb38a85b2aa9999209aa0c49bc5750ff803"
+  },
+  "inference_files_unchanged": true,
+  "numerical_policy_changed": false,
+  "parity_reused_for_byte_identical_inference_files": true,
+  "privacy_check": {
+    "passed": true,
+    "private_deny_rules_applied": true,
+    "operator_details_included": false
+  },
+  "offline_upload_plan": {
+    "passed": true,
+    "creates_repository": false,
+    "uploads_files": false
+  },
+  "source_scan": {
+    "baseline_tracked_files": 950,
+    "baseline_files_with_private_references": 104,
+    "current_publication_material_files_checked": 34,
+    "current_publication_material_findings": 0,
+    "raw_working_history_approved_for_publication": false
+  },
+  "tests": {
+    "python": 26,
+    "node": 5
+  },
+  "hardware_described_generically": "NVIDIA DGX Spark, GB10, 128GB unified memory",
+  "consumer_hardware_requirements_are_estimates": true
+}

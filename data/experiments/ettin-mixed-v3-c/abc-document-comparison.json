@@ -1,0 +1,211 @@
+{
+  "criterion": "Each checkpoint uses zero-observed-nonpoetry-human development flags; observed diagnostic FPR is not identical",
+  "diagnostic_ids_identical": true,
+  "source_hashes": {
+    "data\\experiments\\ettin-mixed-v3-c\\results\\diagnostic-C-primary_prose_zero-predictions.jsonl": "f65813c9a0e617a2419b42452d8363e2a4f9741266179399c8eda05855cce9dc",
+    "data\\experiments\\ettin-mixed-v3-ab\\results\\development-A-epoch-1-predictions.jsonl": "6188f69bebc1764ac3766200dacecc952c01e7a8aa08eafbc990ec906a89c9f6",
+    "data\\experiments\\ettin-mixed-v3-ab\\results\\diagnostic-A-predictions.jsonl": "6419256a92ee128bfde950ccdd6821e958276a02548b19ef4903613a4ec9a060",
+    "data\\experiments\\ettin-mixed-v3-ab\\results\\development-B-epoch-2-predictions.jsonl": "ae970d9d79c9cec432a8f558536d9c8529262243e9ab93bdea2314ff44d56712",
+    "data\\experiments\\ettin-mixed-v3-ab\\results\\diagnostic-B-predictions.jsonl": "719e943b457793b2f4ffd4d4cfb217144a7a5db6d30aba69d1a94fbc5e510d65"
+  },
+  "arms": {
+    "A": {
+      "model_id": "encoder-ettin-mixed-v3-a-epoch-1",
+      "cutoff": 0.974239468574524,
+      "all_human": {
+        "documents": 840,
+        "supported": 834,
+        "unsupported": 6,
+        "source_groups": 247,
+        "human_documents": 834,
+        "human_false_flags": 3,
+        "human_false_flag_rate": 0.0035971223021582736,
+        "ai_documents": 0,
+        "ai_detected": 0,
+        "ai_detection_rate": null
+      },
+      "nonpoetry_human": {
+        "documents": 705,
+        "supported": 699,
+        "unsupported": 6,
+        "source_groups": 232,
+        "human_documents": 699,
+        "human_false_flags": 2,
+        "human_false_flag_rate": 0.002861230329041488,
+        "ai_documents": 0,
+        "ai_detected": 0,
+        "ai_detection_rate": null
+      },
+      "panels": {
+        "original": {
+          "documents": 1685,
+          "supported": 1676,
+          "unsupported": 9,
+          "source_groups": 385,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 1676,
+          "ai_detected": 1664,
+          "ai_detection_rate": 0.9928400954653938
+        },
+        "conditional_isolated": {
+          "documents": 3240,
+          "supported": 2254,
+          "unsupported": 986,
+          "source_groups": 76,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 2254,
+          "ai_detected": 565,
+          "ai_detection_rate": 0.2506654835847382
+        },
+        "mixed": {
+          "documents": 3240,
+          "supported": 3240,
+          "unsupported": 0,
+          "source_groups": 76,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 3240,
+          "ai_detected": 537,
+          "ai_detection_rate": 0.16574074074074074
+        }
+      }
+    },
+    "B": {
+      "model_id": "encoder-ettin-mixed-v3-b-epoch-2",
+      "cutoff": 0.9978677034378053,
+      "all_human": {
+        "documents": 840,
+        "supported": 834,
+        "unsupported": 6,
+        "source_groups": 247,
+        "human_documents": 834,
+        "human_false_flags": 20,
+        "human_false_flag_rate": 0.023980815347721823,
+        "ai_documents": 0,
+        "ai_detected": 0,
+        "ai_detection_rate": null
+      },
+      "nonpoetry_human": {
+        "documents": 705,
+        "supported": 699,
+        "unsupported": 6,
+        "source_groups": 232,
+        "human_documents": 699,
+        "human_false_flags": 7,
+        "human_false_flag_rate": 0.010014306151645207,
+        "ai_documents": 0,
+        "ai_detected": 0,
+        "ai_detection_rate": null
+      },
+      "panels": {
+        "original": {
+          "documents": 1685,
+          "supported": 1676,
+          "unsupported": 9,
+          "source_groups": 385,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 1676,
+          "ai_detected": 1638,
+          "ai_detection_rate": 0.977326968973747
+        },
+        "conditional_isolated": {
+          "documents": 3240,
+          "supported": 2254,
+          "unsupported": 986,
+          "source_groups": 76,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 2254,
+          "ai_detected": 2080,
+          "ai_detection_rate": 0.9228039041703638
+        },
+        "mixed": {
+          "documents": 3240,
+          "supported": 3240,
+          "unsupported": 0,
+          "source_groups": 76,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 3240,
+          "ai_detected": 1717,
+          "ai_detection_rate": 0.5299382716049382
+        }
+      }
+    },
+    "C": {
+      "model_id": "encoder-ettin-mixed-v3-c-epoch-1",
+      "cutoff": 0.999836535297546,
+      "all_human": {
+        "documents": 840,
+        "supported": 834,
+        "unsupported": 6,
+        "source_groups": 247,
+        "human_documents": 834,
+        "human_false_flags": 14,
+        "human_false_flag_rate": 0.016786570743405275,
+        "ai_documents": 0,
+        "ai_detected": 0,
+        "ai_detection_rate": null
+      },
+      "nonpoetry_human": {
+        "documents": 705,
+        "supported": 699,
+        "unsupported": 6,
+        "source_groups": 232,
+        "human_documents": 699,
+        "human_false_flags": 8,
+        "human_false_flag_rate": 0.011444921316165951,
+        "ai_documents": 0,
+        "ai_detected": 0,
+        "ai_detection_rate": null
+      },
+      "panels": {
+        "original": {
+          "documents": 1685,
+          "supported": 1676,
+          "unsupported": 9,
+          "source_groups": 385,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 1676,
+          "ai_detected": 1675,
+          "ai_detection_rate": 0.9994033412887828
+        },
+        "conditional_isolated": {
+          "documents": 3240,
+          "supported": 2254,
+          "unsupported": 986,
+          "source_groups": 76,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 2254,
+          "ai_detected": 2041,
+          "ai_detection_rate": 0.9055013309671694
+        },
+        "mixed": {
+          "documents": 3240,
+          "supported": 3240,
+          "unsupported": 0,
+          "source_groups": 76,
+          "human_documents": 0,
+          "human_false_flags": 0,
+          "human_false_flag_rate": null,
+          "ai_documents": 3240,
+          "ai_detected": 2513,
+          "ai_detection_rate": 0.7756172839506172
+        }
+      }
+    }
+  }
+}

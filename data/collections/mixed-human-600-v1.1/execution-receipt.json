@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-06T22:02:41.673298+00:00",
+  "freeze_sha256": "4927f936742a04d66f9c8e3a7fe4d956735b1a1d1d6c79bcf56e4ed166078e83",
+  "implementation_hashes": {
+    "prose_detector/corpus/acquire_mixed.py": "d7f719519cb8288012cdf3077d34a18e9c46fa5e8ceaa8bc75f2193c86efdd14",
+    "prose_detector/corpus/expand_mixed_collection.py": "d4b92fdd2de7eb2a578174694450f05f897a7e7cd6b8f62f7cacd325f41933c6",
+    "prose_detector/corpus/validate_mixed_collection.py": "736aaf68f88d91c254b41aa1a1c7a77b81b9a0f6805843917dd9265063486901",
+    "configs/author_aliases.json": "4f3f8702cfd63d75bc31a81f6c9c0a315060666c82d9b24575db230d6e852291",
+    "configs/mixed_human_natural_selection.json": "08b3b1948c12503b4589490ea6a0a8b0573c28f7c26c11514c442ba8a20a2233",
+    "configs/mixed_human_author_aliases.json": "6c16ad38178b3763632bbba35dc8df08dc0f4b0bca50cc26b8f09996482f4332"
+  },
+  "tests": {
+    "run": 136,
+    "skipped": 2,
+    "failed": 0
+  },
+  "no_paid_calls": true,
+  "original_freeze_unchanged": true,
+  "review": "200 natural-unit boundary/attribution checks; 12 deterministic prose opening/middle/end spot checks plus pilot passage review; no bulk helper LLM",
+  "alias_policy": "Original frozen alias configuration unchanged; successor-only addendum merged for new collection validation."
+}

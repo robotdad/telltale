@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telltale — Writing laboratory</title>
+  <meta name="description" content="Telltale: tools for studying human and AI writing.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="app.css"><script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./" aria-label="Telltale home"><img class="brand-logo" src="telltale.svg" alt="Telltale" width="228" height="60"><span class="brand-sub">WRITING LABORATORY</span></a><span class="environment"><span class="dot"></span> Private experiment</span></header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">READ BETWEEN THE LINES</p><h1>Look closer at the writing.</h1><p class="lead">Explore the passages a detector picks up. Compare models. Try a revision.</p></div><div class="connection" id="connection" role="status">Connecting to detector…</div></div>
+    <div class="workspace">
+      <section class="panel input-panel" aria-labelledby="input-heading">
+        <div class="panel-heading"><h2 id="input-heading"><span class="step">01</span> Your text</h2><button class="text-button" id="clear" type="button">Clear</button></div>
+        <div class="drop-zone" id="drop-zone"><label class="sr-only" for="source">Text to analyze</label><textarea id="source" maxlength="2000000" placeholder="Paste your writing here, or drop a .txt or .md file.&#10;&#10;Start with at least 180 words for the 200-word scanner."></textarea><div class="input-footer"><span id="word-count">0 words</span><label class="file-button" for="file">↗ Open text file</label><input id="file" class="sr-only" type="file" accept=".txt,.md,text/plain,text/markdown"></div></div>
+        <div class="controls"><label for="model">Detector checkpoint</label><select id="model" disabled><option>Loading checkpoints…</option></select>
+          <details id="comparison"><summary>Compare another checkpoint</summary><div id="model-options" class="model-options"></div><p class="help">Selected checkpoints run independently, one at a time.</p></details>
+          <details id="advanced"><summary>Analysis settings</summary><div class="settings-grid"><label>Window size<select id="window"><option value="200">200 words</option><option value="500">500 words</option></select></label><label>Text form<select id="form"><option value="prose">Prose</option><option value="verse">Verse</option></select></label></div><label class="check-row"><input id="short" type="checkbox"> Analyze short text as a whole <span class="muted">(exploratory)</span></label>
+            <label for="cutoff">Evidence cutoff <span class="muted">— primary checkpoint only</span></label><input id="cutoff" type="text" inputmode="decimal" placeholder="Use checkpoint’s saved cutoff"><p class="help">Higher values highlight less. Scores are uncalibrated. Leave blank to use the saved operating point.</p>
+            <label class="check-row"><input id="labels" type="checkbox"> Show coverage-based document labels</label><div id="label-settings" hidden><div class="settings-grid"><label>AI label: minimum highlighted %<input id="ai-fraction" type="number" min="0" max="100" step="any" value="80"></label><label>Human label: minimum unhighlighted %<input id="human-fraction" type="number" min="0" max="100" step="any" value="90"></label></div><p class="help">“Human” is a coverage rule. Unhighlighted text is not established human.</p></div>
+          </details>
+        </div>
+        <div class="run-row"><button class="primary" id="analyze" type="button" disabled>Analyze text <span aria-hidden="true">↗</span></button><p class="help">Text is sent only to this private detector. No automatic saving.</p></div>
+      </section>
+      <section class="panel output-panel" aria-labelledby="output-heading">
+        <div class="panel-heading"><h2 id="output-heading"><span class="step">02</span> Reading the signals</h2><button id="download" class="text-button" disabled>Download analysis</button></div>
+        <div id="message" role="status" aria-live="polite"></div>
+        <div class="empty-state" id="empty"><div class="sample-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>A closer look starts here.</h3><p>Your text will appear with the passages that crossed the detector’s evidence cutoff.</p><span class="legend"><span class="swatch"></span> Highlighted evidence</span></div>
+        <div id="results" hidden><div id="result-tabs" role="tablist" aria-label="Checkpoint results"></div><div id="active-result"></div></div>
+      </section>
+    </div>
+    <footer class="page-footer"><span>TELLTALE · RESEARCH WORKBENCH</span><p>Highlight coverage is not the probability that a document was written by AI.</p></footer>
+  </main>
+</body>
+</html>

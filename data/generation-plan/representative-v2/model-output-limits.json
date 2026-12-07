@@ -1,0 +1,116 @@
+{
+  "check": "documented_output_capacity_not_an_inference_test",
+  "models": [
+    {
+      "model_key": "sol",
+      "requested_model": "gpt-6.2-sol",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": null,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "terra",
+      "requested_model": "gpt-6.1-terra",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": null,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra.md",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "luna",
+      "requested_model": "gpt-6-luna",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": null,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "opus",
+      "requested_model": "claude-opus-5-5",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": 300000,
+      "source": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "sonnet",
+      "requested_model": "claude-sonnet-5-5",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": 300000,
+      "source": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "haiku",
+      "requested_model": "claude-haiku-5-5",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": 300000,
+      "source": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "gpt4o",
+      "requested_model": "gpt-4o-2024-11-20",
+      "standard_max_output_tokens": 16384,
+      "batch_beta_max_output_tokens": null,
+      "source": "https://developers.openai.com/api/docs/models/gpt-4o?snapshot=gpt-4o-2024-11-20",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "opus45",
+      "requested_model": "claude-opus-4-5-20251101",
+      "standard_max_output_tokens": 64000,
+      "batch_beta_max_output_tokens": null,
+      "source": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "sonnet46",
+      "requested_model": "claude-sonnet-4-6",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": 300000,
+      "source": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    },
+    {
+      "model_key": "sol56",
+      "requested_model": "gpt-5.6-sol",
+      "standard_max_output_tokens": 128000,
+      "batch_beta_max_output_tokens": null,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.6-sol.md",
+      "checked_date": "2026-12-05",
+      "evidence": "provider_documentation; Claude standard caps also match saved authenticated model metadata",
+      "actual_work_length_measured": false
+    }
+  ],
+  "generation_calls": 0,
+  "beta_enabled_for_study": false,
+  "token_to_word_estimates": "Rough English scale only; tokenizer and reasoning consumption vary",
+  "reasoning_budget_sources": [
+    "https://developers.openai.com/api/docs/guides/reasoning?api-mode=responses",
+    "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide"
+  ],
+  "stop_reason_sources": [
+    "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+    "https://developers.openai.com/api/reference/resources/responses/methods/create"
+  ]
+}

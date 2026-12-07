@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "errors": [],
+  "near_duplicate_pairs": [],
+  "human_count": 1000,
+  "genre_counts": {
+    "poetry": 100,
+    "correspondence": 100,
+    "fiction": 250,
+    "essays_reviews_memoir_personal_narrative": 250,
+    "journalism_reportage": 200,
+    "expository": 100
+  },
+  "source_cell_counts": {
+    "gutenberg-historical": 175,
+    "hosted-novels": 4,
+    "bnc": 386,
+    "pdr": 59,
+    "gutenberg-shoghi-letters": 5,
+    "oanc-icic": 20,
+    "blog-authorship": 84,
+    "gutenberg-postwar": 20,
+    "bnc-today": 12,
+    "oanc-slate": 168,
+    "oanc-expository": 67
+  },
+  "period_counts": {
+    "prewar": 175,
+    "postwar": 825
+  },
+  "partition_counts": {
+    "source_challenge": 150,
+    "internal_test": 150,
+    "train": 500,
+    "calibration": 100,
+    "development": 100
+  },
+  "known_author_identity_groups": 840,
+  "leakage_groups": 590,
+  "maximum_units_per_known_author": 5,
+  "maximum_long_units_per_known_author": 4,
+  "maximum_long_units_per_work": 2,
+  "maximum_anonymous_bnc_donor_units": 5,
+  "prior_pilot_overlap_units_reserved_from_final_tests": 20
+}

@@ -1,0 +1,137 @@
+{
+  "condition": "supplement-01",
+  "execution_authorized": true,
+  "authorized_at": "2026-12-05",
+  "authorization": "User: create the fifty shared briefs, run the 380-request pilot, and continue passing cells within proposed caps; monitor Luna and Opus.",
+  "total_request_cap": 3840,
+  "pilot_requests": 380,
+  "pilot_yield_threshold": 1.0,
+  "bulk_tranche_max": 50,
+  "source_proposal_sha256": "67d65dc3086ab6fbf5a9a334df85b1d84ef2cf13ba178278ebddb4aacf854296",
+  "human_freeze_manifest_sha256": "7808ec68c431ee90c5de2e5ceaec01e711ca10ad8f1bceb10342fde4dc27735c",
+  "models": {
+    "sol": {
+      "model": "gpt-6.2-sol",
+      "caps": {
+        "fiction": 120,
+        "essays_reviews_memoir_personal_narrative": 250,
+        "journalism_reportage": 200,
+        "expository": 100
+      },
+      "deficits": {
+        "fiction": 118,
+        "essays_reviews_memoir_personal_narrative": 242,
+        "journalism_reportage": 200,
+        "expository": 94
+      }
+    },
+    "terra": {
+      "model": "gpt-6.1-terra",
+      "caps": {
+        "fiction": 30,
+        "essays_reviews_memoir_personal_narrative": 250,
+        "journalism_reportage": 200,
+        "expository": 90
+      },
+      "deficits": {
+        "fiction": 30,
+        "essays_reviews_memoir_personal_narrative": 242,
+        "journalism_reportage": 200,
+        "expository": 90
+      }
+    },
+    "sonnet": {
+      "model": "claude-sonnet-5-5",
+      "caps": {
+        "fiction": 0,
+        "essays_reviews_memoir_personal_narrative": 80,
+        "journalism_reportage": 200,
+        "expository": 30
+      },
+      "deficits": {
+        "fiction": 0,
+        "essays_reviews_memoir_personal_narrative": 74,
+        "journalism_reportage": 192,
+        "expository": 24
+      }
+    },
+    "haiku": {
+      "model": "claude-haiku-5-5",
+      "caps": {
+        "fiction": 40,
+        "essays_reviews_memoir_personal_narrative": 150,
+        "journalism_reportage": 200,
+        "expository": 50
+      },
+      "deficits": {
+        "fiction": 37,
+        "essays_reviews_memoir_personal_narrative": 149,
+        "journalism_reportage": 198,
+        "expository": 45
+      }
+    },
+    "gpt4o": {
+      "model": "gpt-4o-2024-11-20",
+      "caps": {
+        "fiction": 150,
+        "essays_reviews_memoir_personal_narrative": 240,
+        "journalism_reportage": 200,
+        "expository": 90
+      },
+      "deficits": {
+        "fiction": 148,
+        "essays_reviews_memoir_personal_narrative": 231,
+        "journalism_reportage": 200,
+        "expository": 88
+      }
+    },
+    "opus45": {
+      "model": "claude-opus-4-5-20251101",
+      "caps": {
+        "fiction": 40,
+        "essays_reviews_memoir_personal_narrative": 150,
+        "journalism_reportage": 200,
+        "expository": 70
+      },
+      "deficits": {
+        "fiction": 34,
+        "essays_reviews_memoir_personal_narrative": 146,
+        "journalism_reportage": 197,
+        "expository": 63
+      }
+    },
+    "sonnet46": {
+      "model": "claude-sonnet-4-6",
+      "caps": {
+        "fiction": 80,
+        "essays_reviews_memoir_personal_narrative": 70,
+        "journalism_reportage": 170,
+        "expository": 20
+      },
+      "deficits": {
+        "fiction": 79,
+        "essays_reviews_memoir_personal_narrative": 61,
+        "journalism_reportage": 165,
+        "expository": 17
+      }
+    },
+    "sol56": {
+      "model": "gpt-5.6-sol",
+      "caps": {
+        "fiction": 0,
+        "essays_reviews_memoir_personal_narrative": 130,
+        "journalism_reportage": 200,
+        "expository": 40
+      },
+      "deficits": {
+        "fiction": 0,
+        "essays_reviews_memoir_personal_narrative": 130,
+        "journalism_reportage": 200,
+        "expository": 31
+      }
+    }
+  },
+  "pending_model_reserve_released": false,
+  "local_models_authorized": false,
+  "fidelity_rejection": false
+}

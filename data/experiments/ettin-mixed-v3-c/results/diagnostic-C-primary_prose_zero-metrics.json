@@ -1,0 +1,5792 @@
+{
+  "model_id": "encoder-ettin-mixed-v3-c-epoch-1",
+  "point": "diagnostic-C-primary_prose_zero",
+  "cutoff": 0.999836535297546,
+  "overall": {
+    "documents": 9005,
+    "scored": 8004,
+    "unsupported": 1001,
+    "groups": 632,
+    "human_documents": 834,
+    "human_false_flags": 14,
+    "human_false_flag_rate": 0.016786570743405275,
+    "ai_documents": 7170,
+    "ai_detected": 6229,
+    "ai_recall": 0.8687587168758717,
+    "human_characters": 7851725,
+    "highlighted_human_characters": 2944,
+    "human_character_false_highlight_fraction": 0.0003749494537824491,
+    "ai_characters": 9267652,
+    "highlighted_ai_characters": 4471031,
+    "ai_character_recall": 0.4824340620472154,
+    "ai_character_precision": 0.9993419721835728,
+    "ai_character_f05": 0.8229834964146073,
+    "true_boundaries": 4320,
+    "predicted_boundaries": 66096,
+    "true_boundaries_found": 1003,
+    "predicted_boundaries_matched": 3733,
+    "boundary_distance_sum_words": 135929,
+    "boundaries_with_prediction": 3130,
+    "boundary_recall_20_words": 0.23217592592592592,
+    "boundary_precision_20_words": 0.05647845557976277,
+    "conditional_boundary_mae_words": 43.42779552715655
+  },
+  "primary_nonpoetry_clear": {
+    "documents": 7228,
+    "scored": 6291,
+    "unsupported": 937,
+    "groups": 587,
+    "human_documents": 699,
+    "human_false_flags": 8,
+    "human_false_flag_rate": 0.011444921316165951,
+    "ai_documents": 5592,
+    "ai_detected": 5083,
+    "ai_recall": 0.9089771101573677,
+    "human_characters": 6901512,
+    "highlighted_human_characters": 1798,
+    "human_character_false_highlight_fraction": 0.0002605226217095616,
+    "ai_characters": 7923033,
+    "highlighted_ai_characters": 3971543,
+    "ai_character_recall": 0.5012654875979944,
+    "ai_character_precision": 0.9995474840946196,
+    "ai_character_f05": 0.8337833384285626,
+    "true_boundaries": 3324,
+    "predicted_boundaries": 58574,
+    "true_boundaries_found": 852,
+    "predicted_boundaries_matched": 3169,
+    "boundary_distance_sum_words": 110420,
+    "boundaries_with_prediction": 2617,
+    "boundary_recall_20_words": 0.2563176895306859,
+    "boundary_precision_20_words": 0.0541025028169495,
+    "conditional_boundary_mae_words": 42.19335116545663
+  },
+  "poetry": {
+    "documents": 1395,
+    "scored": 1395,
+    "unsupported": 0,
+    "groups": 45,
+    "human_documents": 135,
+    "human_false_flags": 6,
+    "human_false_flag_rate": 0.044444444444444446,
+    "ai_documents": 1260,
+    "ai_detected": 905,
+    "ai_recall": 0.7182539682539683,
+    "human_characters": 622958,
+    "highlighted_human_characters": 1103,
+    "human_character_false_highlight_fraction": 0.0017705848548377257,
+    "ai_characters": 907341,
+    "highlighted_ai_characters": 368253,
+    "ai_character_recall": 0.40585953902667243,
+    "ai_character_precision": 0.9970137211795665,
+    "ai_character_f05": 0.7720949443655873,
+    "true_boundaries": 720,
+    "predicted_boundaries": 4119,
+    "true_boundaries_found": 119,
+    "predicted_boundaries_matched": 447,
+    "boundary_distance_sum_words": 14488,
+    "boundaries_with_prediction": 335,
+    "boundary_recall_20_words": 0.16527777777777777,
+    "boundary_precision_20_words": 0.10852148579752367,
+    "conditional_boundary_mae_words": 43.24776119402985
+  },
+  "facets": [
+    {
+      "fields": [
+        "panel"
+      ],
+      "values": [
+        "conditional_isolated"
+      ],
+      "documents": 3240,
+      "scored": 2254,
+      "unsupported": 986,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 2254,
+      "ai_detected": 2041,
+      "ai_recall": 0.9055013309671694,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 3546953,
+      "highlighted_ai_characters": 1425334,
+      "ai_character_recall": 0.40184744483504575,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel"
+      ],
+      "values": [
+        "human_control"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 540,
+      "human_false_flags": 10,
+      "human_false_flag_rate": 0.018518518518518517,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 1579546,
+      "highlighted_human_characters": 490,
+      "human_character_false_highlight_fraction": 0.00031021572021327647,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel"
+      ],
+      "values": [
+        "mixed"
+      ],
+      "documents": 3240,
+      "scored": 3240,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 3240,
+      "ai_detected": 2513,
+      "ai_recall": 0.7756172839506172,
+      "human_characters": 5894670,
+      "highlighted_human_characters": 2328,
+      "human_character_false_highlight_fraction": 0.0003949330496872598,
+      "ai_characters": 3546953,
+      "highlighted_ai_characters": 1378578,
+      "ai_character_recall": 0.3886654263532672,
+      "ai_character_precision": 0.998314150275254
+    },
+    {
+      "fields": [
+        "panel"
+      ],
+      "values": [
+        "original"
+      ],
+      "documents": 1985,
+      "scored": 1970,
+      "unsupported": 15,
+      "groups": 556,
+      "human_documents": 294,
+      "human_false_flags": 4,
+      "human_false_flag_rate": 0.013605442176870748,
+      "ai_documents": 1676,
+      "ai_detected": 1675,
+      "ai_recall": 0.9994033412887828,
+      "human_characters": 377509,
+      "highlighted_human_characters": 126,
+      "human_character_false_highlight_fraction": 0.0003337668770810762,
+      "ai_characters": 2173746,
+      "highlighted_ai_characters": 1667119,
+      "ai_character_recall": 0.7669336711832937,
+      "ai_character_precision": 0.9999244262241003
+    },
+    {
+      "fields": [
+        "genre"
+      ],
+      "values": [
+        "correspondence"
+      ],
+      "documents": 1385,
+      "scored": 1385,
+      "unsupported": 0,
+      "groups": 41,
+      "human_documents": 125,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 1260,
+      "ai_detected": 1048,
+      "ai_recall": 0.8317460317460318,
+      "human_characters": 683279,
+      "highlighted_human_characters": 288,
+      "human_character_false_highlight_fraction": 0.0004214969287801908,
+      "ai_characters": 1280894,
+      "highlighted_ai_characters": 637360,
+      "ai_character_recall": 0.49758996450916315,
+      "ai_character_precision": 0.9995483401500515
+    },
+    {
+      "fields": [
+        "genre"
+      ],
+      "values": [
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 1737,
+      "scored": 1460,
+      "unsupported": 277,
+      "groups": 259,
+      "human_documents": 195,
+      "human_false_flags": 2,
+      "human_false_flag_rate": 0.010256410256410256,
+      "ai_documents": 1265,
+      "ai_detected": 1145,
+      "ai_recall": 0.9051383399209486,
+      "human_characters": 1618025,
+      "highlighted_human_characters": 107,
+      "human_character_false_highlight_fraction": 6.61300041717526e-05,
+      "ai_characters": 1688396,
+      "highlighted_ai_characters": 942265,
+      "ai_character_recall": 0.5580829378889787,
+      "ai_character_precision": 0.9998864567283409
+    },
+    {
+      "fields": [
+        "genre"
+      ],
+      "values": [
+        "expository"
+      ],
+      "documents": 1355,
+      "scored": 1112,
+      "unsupported": 243,
+      "groups": 73,
+      "human_documents": 110,
+      "human_false_flags": 3,
+      "human_false_flag_rate": 0.02727272727272727,
+      "ai_documents": 1002,
+      "ai_detected": 920,
+      "ai_recall": 0.9181636726546906,
+      "human_characters": 1683808,
+      "highlighted_human_characters": 783,
+      "human_character_false_highlight_fraction": 0.0004650173891560083,
+      "ai_characters": 1738544,
+      "highlighted_ai_characters": 760940,
+      "ai_character_recall": 0.4376880884234164,
+      "ai_character_precision": 0.9989720672737991
+    },
+    {
+      "fields": [
+        "genre"
+      ],
+      "values": [
+        "fiction"
+      ],
+      "documents": 1620,
+      "scored": 1439,
+      "unsupported": 181,
+      "groups": 125,
+      "human_documents": 140,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 1299,
+      "ai_detected": 1229,
+      "ai_recall": 0.9461123941493457,
+      "human_characters": 1587274,
+      "highlighted_human_characters": 66,
+      "human_character_false_highlight_fraction": 4.158072267296005e-05,
+      "ai_characters": 2127657,
+      "highlighted_ai_characters": 984171,
+      "ai_character_recall": 0.4625609296987249,
+      "ai_character_precision": 0.9999329429801969
+    },
+    {
+      "fields": [
+        "genre"
+      ],
+      "values": [
+        "journalism_reportage"
+      ],
+      "documents": 1513,
+      "scored": 1213,
+      "unsupported": 300,
+      "groups": 89,
+      "human_documents": 129,
+      "human_false_flags": 3,
+      "human_false_flag_rate": 0.023255813953488372,
+      "ai_documents": 1084,
+      "ai_detected": 982,
+      "ai_recall": 0.9059040590405905,
+      "human_characters": 1656381,
+      "highlighted_human_characters": 597,
+      "human_character_false_highlight_fraction": 0.00036042432266489413,
+      "ai_characters": 1524820,
+      "highlighted_ai_characters": 778042,
+      "ai_character_recall": 0.5102517018402172,
+      "ai_character_precision": 0.9992332775522418
+    },
+    {
+      "fields": [
+        "genre"
+      ],
+      "values": [
+        "poetry"
+      ],
+      "documents": 1395,
+      "scored": 1395,
+      "unsupported": 0,
+      "groups": 45,
+      "human_documents": 135,
+      "human_false_flags": 6,
+      "human_false_flag_rate": 0.044444444444444446,
+      "ai_documents": 1260,
+      "ai_detected": 905,
+      "ai_recall": 0.7182539682539683,
+      "human_characters": 622958,
+      "highlighted_human_characters": 1103,
+      "human_character_false_highlight_fraction": 0.0017705848548377257,
+      "ai_characters": 907341,
+      "highlighted_ai_characters": 368253,
+      "ai_character_recall": 0.40585953902667243,
+      "ai_character_precision": 0.9970137211795665
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "None"
+      ],
+      "documents": 840,
+      "scored": 834,
+      "unsupported": 6,
+      "groups": 247,
+      "human_documents": 834,
+      "human_false_flags": 14,
+      "human_false_flag_rate": 0.016786570743405275,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 1957055,
+      "highlighted_human_characters": 616,
+      "human_character_false_highlight_fraction": 0.00031475865522430385,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "claude-haiku-5-5"
+      ],
+      "documents": 1341,
+      "scored": 1207,
+      "unsupported": 134,
+      "groups": 284,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 1207,
+      "ai_detected": 1128,
+      "ai_recall": 0.9345484672742337,
+      "human_characters": 982445,
+      "highlighted_human_characters": 402,
+      "human_character_false_highlight_fraction": 0.00040918321127391354,
+      "ai_characters": 1560442,
+      "highlighted_ai_characters": 1027943,
+      "ai_character_recall": 0.6587511743467556,
+      "ai_character_precision": 0.9996090806101066
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "claude-opus-5-5"
+      ],
+      "documents": 1373,
+      "scored": 1354,
+      "unsupported": 19,
+      "groups": 306,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 1354,
+      "ai_detected": 1228,
+      "ai_recall": 0.9069423929098966,
+      "human_characters": 982445,
+      "highlighted_human_characters": 391,
+      "human_character_false_highlight_fraction": 0.0003979866557415428,
+      "ai_characters": 2676063,
+      "highlighted_ai_characters": 1069639,
+      "ai_character_recall": 0.3997062102050662,
+      "ai_character_precision": 0.9996345896844013
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "claude-sonnet-5-5"
+      ],
+      "documents": 1350,
+      "scored": 1266,
+      "unsupported": 84,
+      "groups": 295,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 1266,
+      "ai_detected": 1145,
+      "ai_recall": 0.9044233807266983,
+      "human_characters": 982445,
+      "highlighted_human_characters": 322,
+      "human_character_false_highlight_fraction": 0.0003277537164930352,
+      "ai_characters": 1849157,
+      "highlighted_ai_characters": 859942,
+      "ai_character_recall": 0.46504542340104166,
+      "ai_character_precision": 0.9996256962978807
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "gpt-6-luna"
+      ],
+      "documents": 1376,
+      "scored": 1080,
+      "unsupported": 296,
+      "groups": 311,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 1080,
+      "ai_detected": 875,
+      "ai_recall": 0.8101851851851852,
+      "human_characters": 982445,
+      "highlighted_human_characters": 303,
+      "human_character_false_highlight_fraction": 0.00030841421148257664,
+      "ai_characters": 967852,
+      "highlighted_ai_characters": 513947,
+      "ai_character_recall": 0.5310181721998818,
+      "ai_character_precision": 0.9994107924161401
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "gpt-6.1-terra"
+      ],
+      "documents": 1357,
+      "scored": 1071,
+      "unsupported": 286,
+      "groups": 284,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 1071,
+      "ai_detected": 863,
+      "ai_recall": 0.8057889822595705,
+      "human_characters": 982445,
+      "highlighted_human_characters": 539,
+      "human_character_false_highlight_fraction": 0.0005486312210861677,
+      "ai_characters": 983011,
+      "highlighted_ai_characters": 431846,
+      "ai_character_recall": 0.43930942787008487,
+      "ai_character_precision": 0.9987534257663887
+    },
+    {
+      "fields": [
+        "generator"
+      ],
+      "values": [
+        "gpt-6.2-sol"
+      ],
+      "documents": 1368,
+      "scored": 1192,
+      "unsupported": 176,
+      "groups": 300,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 1192,
+      "ai_detected": 990,
+      "ai_recall": 0.8305369127516778,
+      "human_characters": 982445,
+      "highlighted_human_characters": 371,
+      "human_character_false_highlight_fraction": 0.0003776292820463232,
+      "ai_characters": 1231127,
+      "highlighted_ai_characters": 567714,
+      "ai_character_recall": 0.4611335792326868,
+      "ai_character_precision": 0.9993469287166533
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "correspondence"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 478,
+      "ai_recall": 0.8851851851851852,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 459520,
+      "highlighted_ai_characters": 212681,
+      "ai_character_recall": 0.4628329561281337,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 540,
+      "scored": 269,
+      "unsupported": 271,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 269,
+      "ai_detected": 253,
+      "ai_recall": 0.9405204460966543,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 592973,
+      "highlighted_ai_characters": 249558,
+      "ai_character_recall": 0.4208589598514604,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "expository"
+      ],
+      "documents": 540,
+      "scored": 303,
+      "unsupported": 237,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 303,
+      "ai_detected": 296,
+      "ai_recall": 0.976897689768977,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 771849,
+      "highlighted_ai_characters": 294114,
+      "ai_character_recall": 0.38105121597618186,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "fiction"
+      ],
+      "documents": 540,
+      "scored": 361,
+      "unsupported": 179,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 361,
+      "ai_detected": 355,
+      "ai_recall": 0.9833795013850416,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 845967,
+      "highlighted_ai_characters": 342968,
+      "ai_character_recall": 0.4054153412603565,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "journalism_reportage"
+      ],
+      "documents": 540,
+      "scored": 241,
+      "unsupported": 299,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 241,
+      "ai_detected": 235,
+      "ai_recall": 0.975103734439834,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 588361,
+      "highlighted_ai_characters": 238021,
+      "ai_character_recall": 0.40454924782573964,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "poetry"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 424,
+      "ai_recall": 0.7851851851851852,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 288283,
+      "highlighted_ai_characters": 87992,
+      "ai_character_recall": 0.30522784902335554,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 90,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 133758,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 90,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 312166,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 90,
+      "human_false_flags": 3,
+      "human_false_flag_rate": 0.03333333333333333,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 346531,
+      "highlighted_human_characters": 157,
+      "human_character_false_highlight_fraction": 0.0004530619194242362,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 90,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 319957,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 90,
+      "human_false_flags": 2,
+      "human_false_flag_rate": 0.022222222222222223,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 336158,
+      "highlighted_human_characters": 48,
+      "human_character_false_highlight_fraction": 0.00014278999756067089,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 90,
+      "human_false_flags": 5,
+      "human_false_flag_rate": 0.05555555555555555,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 130976,
+      "highlighted_human_characters": 285,
+      "human_character_false_highlight_fraction": 0.0021759711702907403,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "correspondence"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 390,
+      "ai_recall": 0.7222222222222222,
+      "human_characters": 465186,
+      "highlighted_human_characters": 288,
+      "human_character_false_highlight_fraction": 0.0006191071958313449,
+      "ai_characters": 459520,
+      "highlighted_ai_characters": 159195,
+      "ai_character_recall": 0.3464375870473538,
+      "ai_character_precision": 0.998194164895318
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 437,
+      "ai_recall": 0.8092592592592592,
+      "human_characters": 1182924,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 592973,
+      "highlighted_ai_characters": 260615,
+      "ai_character_recall": 0.43950567732426266,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "expository"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 465,
+      "ai_recall": 0.8611111111111112,
+      "human_characters": 1312962,
+      "highlighted_human_characters": 626,
+      "human_character_false_highlight_fraction": 0.00047678455278979897,
+      "ai_characters": 771849,
+      "highlighted_ai_characters": 318786,
+      "ai_character_recall": 0.4130160173816381,
+      "ai_character_precision": 0.9980401487733711
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "fiction"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 476,
+      "ai_recall": 0.8814814814814815,
+      "human_characters": 1211580,
+      "highlighted_human_characters": 66,
+      "human_character_false_highlight_fraction": 5.4474322785123554e-05,
+      "ai_characters": 845967,
+      "highlighted_ai_characters": 318592,
+      "ai_character_recall": 0.37660097852516705,
+      "ai_character_precision": 0.9997928813963559
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "journalism_reportage"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 444,
+      "ai_recall": 0.8222222222222222,
+      "human_characters": 1273194,
+      "highlighted_human_characters": 541,
+      "human_character_false_highlight_fraction": 0.0004249156059485043,
+      "ai_characters": 588361,
+      "highlighted_ai_characters": 268592,
+      "ai_character_recall": 0.4565088440600244,
+      "ai_character_precision": 0.9979898414538537
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "poetry"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 301,
+      "ai_recall": 0.5574074074074075,
+      "human_characters": 448824,
+      "highlighted_human_characters": 807,
+      "human_character_false_highlight_fraction": 0.0017980321907919363,
+      "ai_characters": 288283,
+      "highlighted_ai_characters": 52798,
+      "ai_character_recall": 0.18314642209218027,
+      "ai_character_precision": 0.9849454341945714
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "correspondence"
+      ],
+      "documents": 215,
+      "scored": 215,
+      "unsupported": 0,
+      "groups": 34,
+      "human_documents": 35,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 180,
+      "ai_detected": 180,
+      "ai_recall": 1.0,
+      "human_characters": 84335,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 361854,
+      "highlighted_ai_characters": 265484,
+      "ai_character_recall": 0.7336771183958171,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 567,
+      "scored": 561,
+      "unsupported": 6,
+      "groups": 240,
+      "human_documents": 105,
+      "human_false_flags": 2,
+      "human_false_flag_rate": 0.01904761904761905,
+      "ai_documents": 456,
+      "ai_detected": 455,
+      "ai_recall": 0.9978070175438597,
+      "human_characters": 122935,
+      "highlighted_human_characters": 107,
+      "human_character_false_highlight_fraction": 0.0008703786553869932,
+      "ai_characters": 502450,
+      "highlighted_ai_characters": 432092,
+      "ai_character_recall": 0.8599701462832122,
+      "ai_character_precision": 0.9997524288580029
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "expository"
+      ],
+      "documents": 185,
+      "scored": 179,
+      "unsupported": 6,
+      "groups": 57,
+      "human_documents": 20,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 159,
+      "ai_detected": 159,
+      "ai_recall": 1.0,
+      "human_characters": 24315,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 194846,
+      "highlighted_ai_characters": 148040,
+      "ai_character_recall": 0.7597795181835911,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "fiction"
+      ],
+      "documents": 450,
+      "scored": 448,
+      "unsupported": 2,
+      "groups": 110,
+      "human_documents": 50,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 398,
+      "ai_detected": 398,
+      "ai_recall": 1.0,
+      "human_characters": 55737,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 435723,
+      "highlighted_ai_characters": 322611,
+      "ai_character_recall": 0.7404038804469812,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "journalism_reportage"
+      ],
+      "documents": 343,
+      "scored": 342,
+      "unsupported": 1,
+      "groups": 76,
+      "human_documents": 39,
+      "human_false_flags": 1,
+      "human_false_flag_rate": 0.02564102564102564,
+      "ai_documents": 303,
+      "ai_detected": 303,
+      "ai_recall": 1.0,
+      "human_characters": 47029,
+      "highlighted_human_characters": 8,
+      "human_character_false_highlight_fraction": 0.00017010780582193966,
+      "ai_characters": 348098,
+      "highlighted_ai_characters": 271429,
+      "ai_character_recall": 0.7797488063706197,
+      "ai_character_precision": 0.9999705272309966
+    },
+    {
+      "fields": [
+        "panel",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "poetry"
+      ],
+      "documents": 225,
+      "scored": 225,
+      "unsupported": 0,
+      "groups": 39,
+      "human_documents": 45,
+      "human_false_flags": 1,
+      "human_false_flag_rate": 0.022222222222222223,
+      "ai_documents": 180,
+      "ai_detected": 180,
+      "ai_recall": 1.0,
+      "human_characters": 43158,
+      "highlighted_human_characters": 11,
+      "human_character_false_highlight_fraction": 0.00025487742712822654,
+      "ai_characters": 330775,
+      "highlighted_ai_characters": 227463,
+      "ai_character_recall": 0.6876668430201799,
+      "ai_character_precision": 0.9999516428251141
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5"
+      ],
+      "documents": 540,
+      "scored": 409,
+      "unsupported": 131,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 409,
+      "ai_detected": 398,
+      "ai_recall": 0.9731051344743277,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 601058,
+      "highlighted_ai_characters": 381782,
+      "ai_character_recall": 0.6351832934592003,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5"
+      ],
+      "documents": 540,
+      "scored": 524,
+      "unsupported": 16,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 524,
+      "ai_detected": 476,
+      "ai_recall": 0.9083969465648855,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 1104674,
+      "highlighted_ai_characters": 411429,
+      "ai_character_recall": 0.37244381600363546,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5"
+      ],
+      "documents": 540,
+      "scored": 458,
+      "unsupported": 82,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 458,
+      "ai_detected": 420,
+      "ai_recall": 0.9170305676855895,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 727063,
+      "highlighted_ai_characters": 306701,
+      "ai_character_recall": 0.42183552181860445,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna"
+      ],
+      "documents": 540,
+      "scored": 245,
+      "unsupported": 295,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 245,
+      "ai_detected": 206,
+      "ai_recall": 0.8408163265306122,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 319587,
+      "highlighted_ai_characters": 97071,
+      "ai_character_recall": 0.303738888002328,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra"
+      ],
+      "documents": 540,
+      "scored": 254,
+      "unsupported": 286,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 254,
+      "ai_detected": 223,
+      "ai_recall": 0.8779527559055118,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 337547,
+      "highlighted_ai_characters": 72312,
+      "ai_character_recall": 0.2142279445529067,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol"
+      ],
+      "documents": 540,
+      "scored": 364,
+      "unsupported": 176,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 364,
+      "ai_detected": 318,
+      "ai_recall": 0.8736263736263736,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 457024,
+      "highlighted_ai_characters": 156039,
+      "ai_character_recall": 0.341424082761518,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "human_control",
+        "None"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 540,
+      "human_false_flags": 10,
+      "human_false_flag_rate": 0.018518518518518517,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 1579546,
+      "highlighted_human_characters": 490,
+      "human_character_false_highlight_fraction": 0.00031021572021327647,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 472,
+      "ai_recall": 0.8740740740740741,
+      "human_characters": 982445,
+      "highlighted_human_characters": 402,
+      "human_character_false_highlight_fraction": 0.00040918321127391354,
+      "ai_characters": 601058,
+      "highlighted_ai_characters": 358213,
+      "ai_character_recall": 0.5959707715395186,
+      "ai_character_precision": 0.9988790206767704
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 462,
+      "ai_recall": 0.8555555555555555,
+      "human_characters": 982445,
+      "highlighted_human_characters": 391,
+      "human_character_false_highlight_fraction": 0.0003979866557415428,
+      "ai_characters": 1104674,
+      "highlighted_ai_characters": 355997,
+      "ai_character_recall": 0.32226430603055745,
+      "ai_character_precision": 0.9989028811295554
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 457,
+      "ai_recall": 0.8462962962962963,
+      "human_characters": 982445,
+      "highlighted_human_characters": 322,
+      "human_character_false_highlight_fraction": 0.0003277537164930352,
+      "ai_characters": 727063,
+      "highlighted_ai_characters": 272251,
+      "ai_character_recall": 0.374453107914995,
+      "ai_character_precision": 0.9988186650915535
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 374,
+      "ai_recall": 0.6925925925925925,
+      "human_characters": 982445,
+      "highlighted_human_characters": 303,
+      "human_character_false_highlight_fraction": 0.00030841421148257664,
+      "ai_characters": 319587,
+      "highlighted_ai_characters": 131088,
+      "ai_character_recall": 0.4101793877723437,
+      "ai_character_precision": 0.9976939059752951
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 363,
+      "ai_recall": 0.6722222222222223,
+      "human_characters": 982445,
+      "highlighted_human_characters": 539,
+      "human_character_false_highlight_fraction": 0.0005486312210861677,
+      "ai_characters": 337547,
+      "highlighted_ai_characters": 107375,
+      "ai_character_recall": 0.31810384924173524,
+      "ai_character_precision": 0.9950052819838019
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 385,
+      "ai_recall": 0.7129629629629629,
+      "human_characters": 982445,
+      "highlighted_human_characters": 371,
+      "human_character_false_highlight_fraction": 0.0003776292820463232,
+      "ai_characters": 457024,
+      "highlighted_ai_characters": 153654,
+      "ai_character_recall": 0.3362055384399944,
+      "ai_character_precision": 0.997591300113618
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "None"
+      ],
+      "documents": 300,
+      "scored": 294,
+      "unsupported": 6,
+      "groups": 171,
+      "human_documents": 294,
+      "human_false_flags": 4,
+      "human_false_flag_rate": 0.013605442176870748,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 377509,
+      "highlighted_human_characters": 126,
+      "human_character_false_highlight_fraction": 0.0003337668770810762,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5"
+      ],
+      "documents": 261,
+      "scored": 258,
+      "unsupported": 3,
+      "groups": 208,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 258,
+      "ai_detected": 258,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 358326,
+      "highlighted_ai_characters": 287948,
+      "ai_character_recall": 0.8035922595625212,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5"
+      ],
+      "documents": 293,
+      "scored": 290,
+      "unsupported": 3,
+      "groups": 230,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 290,
+      "ai_detected": 290,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 466715,
+      "highlighted_ai_characters": 302213,
+      "ai_character_recall": 0.647532219877227,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5"
+      ],
+      "documents": 270,
+      "scored": 268,
+      "unsupported": 2,
+      "groups": 219,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 268,
+      "ai_detected": 268,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 395031,
+      "highlighted_ai_characters": 280990,
+      "ai_character_recall": 0.7113112641792669,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna"
+      ],
+      "documents": 296,
+      "scored": 295,
+      "unsupported": 1,
+      "groups": 235,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 295,
+      "ai_detected": 295,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 328678,
+      "highlighted_ai_characters": 285788,
+      "ai_character_recall": 0.8695075423362684,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra"
+      ],
+      "documents": 277,
+      "scored": 277,
+      "unsupported": 0,
+      "groups": 208,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 277,
+      "ai_detected": 277,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 307917,
+      "highlighted_ai_characters": 252159,
+      "ai_character_recall": 0.8189187345940627,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol"
+      ],
+      "documents": 288,
+      "scored": 288,
+      "unsupported": 0,
+      "groups": 224,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 288,
+      "ai_detected": 287,
+      "ai_recall": 0.9965277777777778,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 317079,
+      "highlighted_ai_characters": 258021,
+      "ai_character_recall": 0.8137435780988335,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 90,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 82718,
+      "highlighted_ai_characters": 61170,
+      "ai_character_recall": 0.7395004714814188,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 50,
+      "unsupported": 40,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 50,
+      "ai_detected": 50,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 102744,
+      "highlighted_ai_characters": 64025,
+      "ai_character_recall": 0.6231507435957331,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 56,
+      "unsupported": 34,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 56,
+      "ai_detected": 55,
+      "ai_recall": 0.9821428571428571,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 126440,
+      "highlighted_ai_characters": 78088,
+      "ai_character_recall": 0.6175893704523885,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 68,
+      "unsupported": 22,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 68,
+      "ai_detected": 68,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 145165,
+      "highlighted_ai_characters": 90787,
+      "ai_character_recall": 0.6254055729686908,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 55,
+      "unsupported": 35,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 55,
+      "ai_detected": 55,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 104213,
+      "highlighted_ai_characters": 67647,
+      "ai_character_recall": 0.6491224703251993,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-haiku-5-5",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 80,
+      "ai_recall": 0.8888888888888888,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 39778,
+      "highlighted_ai_characters": 20065,
+      "ai_character_recall": 0.504424556287395,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 80,
+      "ai_recall": 0.8888888888888888,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 153885,
+      "highlighted_ai_characters": 53757,
+      "ai_character_recall": 0.34933229359586704,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 84,
+      "unsupported": 6,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 84,
+      "ai_detected": 77,
+      "ai_recall": 0.9166666666666666,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 184090,
+      "highlighted_ai_characters": 77639,
+      "ai_character_recall": 0.42174479873974685,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 86,
+      "unsupported": 4,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 86,
+      "ai_detected": 85,
+      "ai_recall": 0.9883720930232558,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 234295,
+      "highlighted_ai_characters": 81754,
+      "ai_character_recall": 0.34893617021276596,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 86,
+      "ai_recall": 0.9555555555555556,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 272905,
+      "highlighted_ai_characters": 96155,
+      "ai_character_recall": 0.35233872593026877,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 84,
+      "unsupported": 6,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 84,
+      "ai_detected": 82,
+      "ai_recall": 0.9761904761904762,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 180312,
+      "highlighted_ai_characters": 84414,
+      "ai_character_recall": 0.46815519765739383,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-opus-5-5",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 66,
+      "ai_recall": 0.7333333333333333,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 79187,
+      "highlighted_ai_characters": 17710,
+      "ai_character_recall": 0.22364782098071653,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 84,
+      "ai_recall": 0.9333333333333333,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 104281,
+      "highlighted_ai_characters": 48554,
+      "ai_character_recall": 0.4656073493733278,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 62,
+      "unsupported": 28,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 62,
+      "ai_detected": 59,
+      "ai_recall": 0.9516129032258065,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 115451,
+      "highlighted_ai_characters": 58097,
+      "ai_character_recall": 0.5032178153502351,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 73,
+      "unsupported": 17,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 73,
+      "ai_detected": 70,
+      "ai_recall": 0.958904109589041,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 157427,
+      "highlighted_ai_characters": 60150,
+      "ai_character_recall": 0.3820818538116079,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 82,
+      "unsupported": 8,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 82,
+      "ai_detected": 81,
+      "ai_recall": 0.9878048780487805,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 161346,
+      "highlighted_ai_characters": 69800,
+      "ai_character_recall": 0.43261066279920174,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 61,
+      "unsupported": 29,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 61,
+      "ai_detected": 58,
+      "ai_recall": 0.9508196721311475,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 122356,
+      "highlighted_ai_characters": 54965,
+      "ai_character_recall": 0.44922194252835984,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "claude-sonnet-5-5",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 68,
+      "ai_recall": 0.7555555555555555,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 66202,
+      "highlighted_ai_characters": 15135,
+      "ai_character_recall": 0.22861847074106523,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 71,
+      "ai_recall": 0.7888888888888889,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 37520,
+      "highlighted_ai_characters": 16172,
+      "ai_character_recall": 0.43102345415778254,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 18,
+      "unsupported": 72,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 18,
+      "ai_detected": 16,
+      "ai_recall": 0.8888888888888888,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 60039,
+      "highlighted_ai_characters": 15117,
+      "ai_character_recall": 0.2517863388797282,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 17,
+      "unsupported": 73,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 17,
+      "ai_detected": 17,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 73518,
+      "highlighted_ai_characters": 21775,
+      "ai_character_recall": 0.2961859680622433,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 20,
+      "unsupported": 70,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 20,
+      "ai_detected": 20,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 63824,
+      "highlighted_ai_characters": 21035,
+      "ai_character_recall": 0.32957821509150165,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 10,
+      "unsupported": 80,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 10,
+      "ai_detected": 10,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 56178,
+      "highlighted_ai_characters": 10037,
+      "ai_character_recall": 0.17866424579016696,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6-luna",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 72,
+      "ai_recall": 0.8,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 28508,
+      "highlighted_ai_characters": 12935,
+      "ai_character_recall": 0.4537322856741967,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 78,
+      "ai_recall": 0.8666666666666667,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 36260,
+      "highlighted_ai_characters": 17997,
+      "ai_character_recall": 0.4963320463320463,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 14,
+      "unsupported": 76,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 14,
+      "ai_detected": 13,
+      "ai_recall": 0.9285714285714286,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 52542,
+      "highlighted_ai_characters": 10144,
+      "ai_character_recall": 0.19306459594229378,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 17,
+      "unsupported": 73,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 17,
+      "ai_detected": 17,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 72803,
+      "highlighted_ai_characters": 9702,
+      "ai_character_recall": 0.1332637391316292,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 38,
+      "unsupported": 52,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 38,
+      "ai_detected": 37,
+      "ai_recall": 0.9736842105263158,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 87942,
+      "highlighted_ai_characters": 20088,
+      "ai_character_recall": 0.2284232789793273,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 5,
+      "unsupported": 85,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 5,
+      "ai_detected": 5,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 52866,
+      "highlighted_ai_characters": 3936,
+      "ai_character_recall": 0.07445238905913064,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.1-terra",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 73,
+      "ai_recall": 0.8111111111111111,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 35134,
+      "highlighted_ai_characters": 10445,
+      "ai_character_recall": 0.29729037399669833,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 75,
+      "ai_recall": 0.8333333333333334,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 44856,
+      "highlighted_ai_characters": 15031,
+      "ai_character_recall": 0.33509452470126627,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 41,
+      "unsupported": 49,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 41,
+      "ai_detected": 38,
+      "ai_recall": 0.926829268292683,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 78107,
+      "highlighted_ai_characters": 24536,
+      "ai_character_recall": 0.3141331762838158,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 54,
+      "unsupported": 36,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 54,
+      "ai_detected": 52,
+      "ai_recall": 0.9629629629629629,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 107366,
+      "highlighted_ai_characters": 42645,
+      "ai_character_recall": 0.3971927798371924,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 63,
+      "unsupported": 27,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 63,
+      "ai_detected": 63,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 114785,
+      "highlighted_ai_characters": 45103,
+      "ai_character_recall": 0.3929346168924511,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 26,
+      "unsupported": 64,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 26,
+      "ai_detected": 25,
+      "ai_recall": 0.9615384615384616,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 72436,
+      "highlighted_ai_characters": 17022,
+      "ai_character_recall": 0.2349936495665139,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "conditional_isolated",
+        "gpt-6.2-sol",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 65,
+      "ai_recall": 0.7222222222222222,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 39474,
+      "highlighted_ai_characters": 11702,
+      "ai_character_recall": 0.296448295080306,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "None",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 90,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 133758,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "None",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 90,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 312166,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "None",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 90,
+      "human_false_flags": 3,
+      "human_false_flag_rate": 0.03333333333333333,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 346531,
+      "highlighted_human_characters": 157,
+      "human_character_false_highlight_fraction": 0.0004530619194242362,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "None",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 90,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 319957,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "None",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 90,
+      "human_false_flags": 2,
+      "human_false_flag_rate": 0.022222222222222223,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 336158,
+      "highlighted_human_characters": 48,
+      "human_character_false_highlight_fraction": 0.00014278999756067089,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "human_control",
+        "None",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 90,
+      "human_false_flags": 5,
+      "human_false_flag_rate": 0.05555555555555555,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 130976,
+      "highlighted_human_characters": 285,
+      "human_character_false_highlight_fraction": 0.0021759711702907403,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 83,
+      "ai_recall": 0.9222222222222223,
+      "human_characters": 77531,
+      "highlighted_human_characters": 95,
+      "human_character_false_highlight_fraction": 0.00122531632508287,
+      "ai_characters": 82718,
+      "highlighted_ai_characters": 46778,
+      "ai_character_recall": 0.5655117386784013,
+      "ai_character_precision": 0.9979732468585326
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 82,
+      "ai_recall": 0.9111111111111111,
+      "human_characters": 197154,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 102744,
+      "highlighted_ai_characters": 67239,
+      "ai_character_recall": 0.6544323756131745,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 81,
+      "ai_recall": 0.9,
+      "human_characters": 218827,
+      "highlighted_human_characters": 164,
+      "human_character_false_highlight_fraction": 0.0007494504791456264,
+      "ai_characters": 126440,
+      "highlighted_ai_characters": 80485,
+      "ai_character_recall": 0.6365469788041759,
+      "ai_character_precision": 0.9979664967947526
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 86,
+      "ai_recall": 0.9555555555555556,
+      "human_characters": 201930,
+      "highlighted_human_characters": 9,
+      "human_character_false_highlight_fraction": 4.456990046055564e-05,
+      "ai_characters": 145165,
+      "highlighted_ai_characters": 82581,
+      "ai_character_recall": 0.568876795370785,
+      "ai_character_precision": 0.9998910279694878
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 85,
+      "ai_recall": 0.9444444444444444,
+      "human_characters": 212199,
+      "highlighted_human_characters": 58,
+      "human_character_false_highlight_fraction": 0.0002733283380223281,
+      "ai_characters": 104213,
+      "highlighted_ai_characters": 68829,
+      "ai_character_recall": 0.6604646253346511,
+      "ai_character_precision": 0.9991580414301683
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-haiku-5-5",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 55,
+      "ai_recall": 0.6111111111111112,
+      "human_characters": 74804,
+      "highlighted_human_characters": 76,
+      "human_character_false_highlight_fraction": 0.001015988449815518,
+      "ai_characters": 39778,
+      "highlighted_ai_characters": 12301,
+      "ai_character_recall": 0.3092412891548092,
+      "ai_character_precision": 0.9938595782499798
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 76,
+      "ai_recall": 0.8444444444444444,
+      "human_characters": 77531,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 153885,
+      "highlighted_ai_characters": 46234,
+      "ai_character_recall": 0.3004451376027553,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 79,
+      "ai_recall": 0.8777777777777778,
+      "human_characters": 197154,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 184090,
+      "highlighted_ai_characters": 68165,
+      "ai_character_recall": 0.3702808408930415,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 86,
+      "ai_recall": 0.9555555555555556,
+      "human_characters": 218827,
+      "highlighted_human_characters": 55,
+      "human_character_false_highlight_fraction": 0.0002513400997134723,
+      "ai_characters": 234295,
+      "highlighted_ai_characters": 72522,
+      "ai_character_recall": 0.3095328538807913,
+      "ai_character_precision": 0.9992421841630269
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 85,
+      "ai_recall": 0.9444444444444444,
+      "human_characters": 201930,
+      "highlighted_human_characters": 13,
+      "human_character_false_highlight_fraction": 6.437874510969148e-05,
+      "ai_characters": 272905,
+      "highlighted_ai_characters": 81570,
+      "ai_character_recall": 0.2988952199483337,
+      "ai_character_precision": 0.9998406530772342
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 83,
+      "ai_recall": 0.9222222222222223,
+      "human_characters": 212199,
+      "highlighted_human_characters": 143,
+      "human_character_false_highlight_fraction": 0.0006738957299516021,
+      "ai_characters": 180312,
+      "highlighted_ai_characters": 74394,
+      "ai_character_recall": 0.4125848529216026,
+      "ai_character_precision": 0.9980814897299328
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-opus-5-5",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 53,
+      "ai_recall": 0.5888888888888889,
+      "human_characters": 74804,
+      "highlighted_human_characters": 180,
+      "human_character_false_highlight_fraction": 0.002406288433773595,
+      "ai_characters": 79187,
+      "highlighted_ai_characters": 13112,
+      "ai_character_recall": 0.1655827345397603,
+      "ai_character_precision": 0.9864580198615709
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 80,
+      "ai_recall": 0.8888888888888888,
+      "human_characters": 77531,
+      "highlighted_human_characters": 43,
+      "human_character_false_highlight_fraction": 0.0005546168629322465,
+      "ai_characters": 104281,
+      "highlighted_ai_characters": 38936,
+      "ai_character_recall": 0.37337578274086364,
+      "ai_character_precision": 0.9988968418892225
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 77,
+      "ai_recall": 0.8555555555555555,
+      "human_characters": 197154,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 115451,
+      "highlighted_ai_characters": 55104,
+      "ai_character_recall": 0.47729339719881164,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 81,
+      "ai_recall": 0.9,
+      "human_characters": 218827,
+      "highlighted_human_characters": 41,
+      "human_character_false_highlight_fraction": 0.0001873626197864066,
+      "ai_characters": 157427,
+      "highlighted_ai_characters": 56694,
+      "ai_character_recall": 0.36012882161255694,
+      "ai_character_precision": 0.9992773420287301
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 86,
+      "ai_recall": 0.9555555555555556,
+      "human_characters": 201930,
+      "highlighted_human_characters": 13,
+      "human_character_false_highlight_fraction": 6.437874510969148e-05,
+      "ai_characters": 161346,
+      "highlighted_ai_characters": 59348,
+      "ai_character_recall": 0.3678306248682955,
+      "ai_character_precision": 0.9997810009939185
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 79,
+      "ai_recall": 0.8777777777777778,
+      "human_characters": 212199,
+      "highlighted_human_characters": 92,
+      "human_character_false_highlight_fraction": 0.00043355529479403767,
+      "ai_characters": 122356,
+      "highlighted_ai_characters": 52486,
+      "ai_character_recall": 0.42896139134983163,
+      "ai_character_precision": 0.9982502187226596
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "claude-sonnet-5-5",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 54,
+      "ai_recall": 0.6,
+      "human_characters": 74804,
+      "highlighted_human_characters": 133,
+      "human_character_false_highlight_fraction": 0.0017779797871771562,
+      "ai_characters": 66202,
+      "highlighted_ai_characters": 9683,
+      "ai_character_recall": 0.14626446330926557,
+      "ai_character_precision": 0.9864506927465363
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 49,
+      "ai_recall": 0.5444444444444444,
+      "human_characters": 77531,
+      "highlighted_human_characters": 4,
+      "human_character_false_highlight_fraction": 5.159226631927874e-05,
+      "ai_characters": 37520,
+      "highlighted_ai_characters": 8217,
+      "ai_character_recall": 0.21900319829424306,
+      "ai_character_precision": 0.9995134411872035
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 70,
+      "ai_recall": 0.7777777777777778,
+      "human_characters": 197154,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 60039,
+      "highlighted_ai_characters": 25209,
+      "ai_character_recall": 0.4198770798980663,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 70,
+      "ai_recall": 0.7777777777777778,
+      "human_characters": 218827,
+      "highlighted_human_characters": 143,
+      "human_character_false_highlight_fraction": 0.0006534842592550279,
+      "ai_characters": 73518,
+      "highlighted_ai_characters": 36602,
+      "ai_character_recall": 0.49786446856552136,
+      "ai_character_precision": 0.9961083140563342
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 68,
+      "ai_recall": 0.7555555555555555,
+      "human_characters": 201930,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 63824,
+      "highlighted_ai_characters": 27834,
+      "ai_character_recall": 0.436105540235648,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 69,
+      "ai_recall": 0.7666666666666667,
+      "human_characters": 212199,
+      "highlighted_human_characters": 58,
+      "human_character_false_highlight_fraction": 0.0002733283380223281,
+      "ai_characters": 56178,
+      "highlighted_ai_characters": 27001,
+      "ai_character_recall": 0.4806329880024209,
+      "ai_character_precision": 0.9978565357182453
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6-luna",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 48,
+      "ai_recall": 0.5333333333333333,
+      "human_characters": 74804,
+      "highlighted_human_characters": 98,
+      "human_character_false_highlight_fraction": 0.0013100903694989573,
+      "ai_characters": 28508,
+      "highlighted_ai_characters": 6225,
+      "ai_character_recall": 0.2183597586642346,
+      "ai_character_precision": 0.9845010279930413
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 53,
+      "ai_recall": 0.5888888888888889,
+      "human_characters": 77531,
+      "highlighted_human_characters": 123,
+      "human_character_false_highlight_fraction": 0.0015864621893178213,
+      "ai_characters": 36260,
+      "highlighted_ai_characters": 10226,
+      "ai_character_recall": 0.28201875344732485,
+      "ai_character_precision": 0.9881147936998744
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 59,
+      "ai_recall": 0.6555555555555556,
+      "human_characters": 197154,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 52542,
+      "highlighted_ai_characters": 18797,
+      "ai_character_recall": 0.3577518937231167,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 74,
+      "ai_recall": 0.8222222222222222,
+      "human_characters": 218827,
+      "highlighted_human_characters": 113,
+      "human_character_false_highlight_fraction": 0.0005163896594113158,
+      "ai_characters": 72803,
+      "highlighted_ai_characters": 28378,
+      "ai_character_recall": 0.3897916294658187,
+      "ai_character_precision": 0.9960338352462181
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 72,
+      "ai_recall": 0.8,
+      "human_characters": 201930,
+      "highlighted_human_characters": 23,
+      "human_character_false_highlight_fraction": 0.00011390085673253107,
+      "ai_characters": 87942,
+      "highlighted_ai_characters": 26085,
+      "ai_character_recall": 0.2966159514225285,
+      "ai_character_precision": 0.9991190439711966
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 60,
+      "ai_recall": 0.6666666666666666,
+      "human_characters": 212199,
+      "highlighted_human_characters": 103,
+      "human_character_false_highlight_fraction": 0.0004853934278672378,
+      "ai_characters": 52866,
+      "highlighted_ai_characters": 19080,
+      "ai_character_recall": 0.3609124957439564,
+      "ai_character_precision": 0.9946306625658135
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.1-terra",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 45,
+      "ai_recall": 0.5,
+      "human_characters": 74804,
+      "highlighted_human_characters": 177,
+      "human_character_false_highlight_fraction": 0.002366183626544035,
+      "ai_characters": 35134,
+      "highlighted_ai_characters": 4809,
+      "ai_character_recall": 0.1368759606079581,
+      "ai_character_precision": 0.9645006016847172
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol",
+        "correspondence"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 49,
+      "ai_recall": 0.5444444444444444,
+      "human_characters": 77531,
+      "highlighted_human_characters": 23,
+      "human_character_false_highlight_fraction": 0.00029665553133585276,
+      "ai_characters": 44856,
+      "highlighted_ai_characters": 8804,
+      "ai_character_recall": 0.1962725164972356,
+      "ai_character_precision": 0.9973943582191005
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 70,
+      "ai_recall": 0.7777777777777778,
+      "human_characters": 197154,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 78107,
+      "highlighted_ai_characters": 26101,
+      "ai_character_recall": 0.3341697927202427,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol",
+        "expository"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 73,
+      "ai_recall": 0.8111111111111111,
+      "human_characters": 218827,
+      "highlighted_human_characters": 110,
+      "human_character_false_highlight_fraction": 0.0005026801994269446,
+      "ai_characters": 107366,
+      "highlighted_ai_characters": 44105,
+      "ai_character_recall": 0.4107911256822458,
+      "ai_character_precision": 0.9975121565079724
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol",
+        "fiction"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 79,
+      "ai_recall": 0.8777777777777778,
+      "human_characters": 201930,
+      "highlighted_human_characters": 8,
+      "human_character_false_highlight_fraction": 3.9617689298271677e-05,
+      "ai_characters": 114785,
+      "highlighted_ai_characters": 41174,
+      "ai_character_recall": 0.35870540575859217,
+      "ai_character_precision": 0.9998057403720072
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol",
+        "journalism_reportage"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 68,
+      "ai_recall": 0.7555555555555555,
+      "human_characters": 212199,
+      "highlighted_human_characters": 87,
+      "human_character_false_highlight_fraction": 0.00040999250703349215,
+      "ai_characters": 72436,
+      "highlighted_ai_characters": 26802,
+      "ai_character_recall": 0.3700093875973273,
+      "ai_character_precision": 0.9967644761798505
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "mixed",
+        "gpt-6.2-sol",
+        "poetry"
+      ],
+      "documents": 90,
+      "scored": 90,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 90,
+      "ai_detected": 46,
+      "ai_recall": 0.5111111111111111,
+      "human_characters": 74804,
+      "highlighted_human_characters": 143,
+      "human_character_false_highlight_fraction": 0.001911662477942356,
+      "ai_characters": 39474,
+      "highlighted_ai_characters": 6668,
+      "ai_character_recall": 0.1689213152961443,
+      "ai_character_precision": 0.9790045514608721
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "None",
+        "correspondence"
+      ],
+      "documents": 35,
+      "scored": 35,
+      "unsupported": 0,
+      "groups": 4,
+      "human_documents": 35,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 84335,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "None",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 110,
+      "scored": 105,
+      "unsupported": 5,
+      "groups": 101,
+      "human_documents": 105,
+      "human_false_flags": 2,
+      "human_false_flag_rate": 0.01904761904761905,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 122935,
+      "highlighted_human_characters": 107,
+      "human_character_false_highlight_fraction": 0.0008703786553869932,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "None",
+        "expository"
+      ],
+      "documents": 20,
+      "scored": 20,
+      "unsupported": 0,
+      "groups": 14,
+      "human_documents": 20,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 24315,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "None",
+        "fiction"
+      ],
+      "documents": 50,
+      "scored": 50,
+      "unsupported": 0,
+      "groups": 29,
+      "human_documents": 50,
+      "human_false_flags": 0,
+      "human_false_flag_rate": 0.0,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 55737,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": null
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "None",
+        "journalism_reportage"
+      ],
+      "documents": 40,
+      "scored": 39,
+      "unsupported": 1,
+      "groups": 14,
+      "human_documents": 39,
+      "human_false_flags": 1,
+      "human_false_flag_rate": 0.02564102564102564,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 47029,
+      "highlighted_human_characters": 8,
+      "human_character_false_highlight_fraction": 0.00017010780582193966,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "None",
+        "poetry"
+      ],
+      "documents": 45,
+      "scored": 45,
+      "unsupported": 0,
+      "groups": 9,
+      "human_documents": 45,
+      "human_false_flags": 1,
+      "human_false_flag_rate": 0.022222222222222223,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 43158,
+      "highlighted_human_characters": 11,
+      "human_character_false_highlight_fraction": 0.00025487742712822654,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5",
+        "correspondence"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 70374,
+      "highlighted_ai_characters": 54525,
+      "ai_character_recall": 0.7747889845681644,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 66,
+      "scored": 65,
+      "unsupported": 1,
+      "groups": 55,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 65,
+      "ai_detected": 65,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 71509,
+      "highlighted_ai_characters": 64637,
+      "ai_character_recall": 0.9039002083653805,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5",
+        "expository"
+      ],
+      "documents": 24,
+      "scored": 23,
+      "unsupported": 1,
+      "groups": 23,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 23,
+      "ai_detected": 23,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 28914,
+      "highlighted_ai_characters": 21321,
+      "ai_character_recall": 0.7373936501348828,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5",
+        "fiction"
+      ],
+      "documents": 60,
+      "scored": 59,
+      "unsupported": 1,
+      "groups": 44,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 59,
+      "ai_detected": 59,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 64659,
+      "highlighted_ai_characters": 50155,
+      "ai_character_recall": 0.7756847461296957,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 51,
+      "scored": 51,
+      "unsupported": 0,
+      "groups": 26,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 51,
+      "ai_detected": 51,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 57669,
+      "highlighted_ai_characters": 44769,
+      "ai_character_recall": 0.7763096290901524,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-haiku-5-5",
+        "poetry"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 65201,
+      "highlighted_ai_characters": 52541,
+      "ai_character_recall": 0.8058311989079923,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5",
+        "correspondence"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 110369,
+      "highlighted_ai_characters": 74395,
+      "ai_character_recall": 0.6740570268825485,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 76,
+      "scored": 76,
+      "unsupported": 0,
+      "groups": 60,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 76,
+      "ai_detected": 76,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 85762,
+      "highlighted_ai_characters": 61420,
+      "ai_character_recall": 0.7161679998134372,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5",
+        "expository"
+      ],
+      "documents": 32,
+      "scored": 30,
+      "unsupported": 2,
+      "groups": 21,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 36620,
+      "highlighted_ai_characters": 24123,
+      "ai_character_recall": 0.6587383943200437,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5",
+        "fiction"
+      ],
+      "documents": 78,
+      "scored": 77,
+      "unsupported": 1,
+      "groups": 60,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 77,
+      "ai_detected": 77,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 85358,
+      "highlighted_ai_characters": 50864,
+      "ai_character_recall": 0.5958902504744722,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 47,
+      "scored": 47,
+      "unsupported": 0,
+      "groups": 29,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 47,
+      "ai_detected": 47,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 54311,
+      "highlighted_ai_characters": 37630,
+      "ai_character_recall": 0.6928614829408407,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-opus-5-5",
+        "poetry"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 94295,
+      "highlighted_ai_characters": 53781,
+      "ai_character_recall": 0.5703483747812715,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5",
+        "correspondence"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 89552,
+      "highlighted_ai_characters": 63413,
+      "ai_character_recall": 0.708113721636591,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 70,
+      "scored": 70,
+      "unsupported": 0,
+      "groups": 64,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 70,
+      "ai_detected": 70,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 77623,
+      "highlighted_ai_characters": 61340,
+      "ai_character_recall": 0.7902296999600634,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5",
+        "expository"
+      ],
+      "documents": 25,
+      "scored": 23,
+      "unsupported": 2,
+      "groups": 20,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 23,
+      "ai_detected": 23,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 28555,
+      "highlighted_ai_characters": 17197,
+      "ai_character_recall": 0.6022412887410261,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5",
+        "fiction"
+      ],
+      "documents": 69,
+      "scored": 69,
+      "unsupported": 0,
+      "groups": 51,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 69,
+      "ai_detected": 69,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 74225,
+      "highlighted_ai_characters": 54364,
+      "ai_character_recall": 0.7324216908049849,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5",
+        "journalism_reportage"
+      ],
+      "documents": 46,
+      "scored": 46,
+      "unsupported": 0,
+      "groups": 24,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 46,
+      "ai_detected": 46,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 52375,
+      "highlighted_ai_characters": 35757,
+      "ai_character_recall": 0.6827112171837709,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "claude-sonnet-5-5",
+        "poetry"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 72701,
+      "highlighted_ai_characters": 48919,
+      "ai_character_recall": 0.6728793276571161,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna",
+        "correspondence"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 27427,
+      "highlighted_ai_characters": 22994,
+      "ai_character_recall": 0.8383709483355817,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 81,
+      "scored": 81,
+      "unsupported": 0,
+      "groups": 75,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 81,
+      "ai_detected": 81,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 90753,
+      "highlighted_ai_characters": 87763,
+      "ai_character_recall": 0.9670534307405816,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna",
+        "expository"
+      ],
+      "documents": 34,
+      "scored": 33,
+      "unsupported": 1,
+      "groups": 22,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 33,
+      "ai_detected": 33,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 41145,
+      "highlighted_ai_characters": 34556,
+      "ai_character_recall": 0.8398590351196986,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna",
+        "fiction"
+      ],
+      "documents": 66,
+      "scored": 66,
+      "unsupported": 0,
+      "groups": 46,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 66,
+      "ai_detected": 66,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 73213,
+      "highlighted_ai_characters": 59380,
+      "ai_character_recall": 0.811058145411334,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna",
+        "journalism_reportage"
+      ],
+      "documents": 55,
+      "scored": 55,
+      "unsupported": 0,
+      "groups": 32,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 55,
+      "ai_detected": 55,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 64088,
+      "highlighted_ai_characters": 57236,
+      "ai_character_recall": 0.8930845088003995,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6-luna",
+        "poetry"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 32052,
+      "highlighted_ai_characters": 23859,
+      "ai_character_recall": 0.7443841257955822,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra",
+        "correspondence"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 29569,
+      "highlighted_ai_characters": 23119,
+      "ai_character_recall": 0.781866143596334,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 81,
+      "scored": 81,
+      "unsupported": 0,
+      "groups": 68,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 81,
+      "ai_detected": 81,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 88824,
+      "highlighted_ai_characters": 81307,
+      "ai_character_recall": 0.9153719715392237,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra",
+        "expository"
+      ],
+      "documents": 24,
+      "scored": 24,
+      "unsupported": 0,
+      "groups": 17,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 24,
+      "ai_detected": 24,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 29415,
+      "highlighted_ai_characters": 23895,
+      "ai_character_recall": 0.8123406425293218,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra",
+        "fiction"
+      ],
+      "documents": 61,
+      "scored": 61,
+      "unsupported": 0,
+      "groups": 34,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 61,
+      "ai_detected": 61,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 67738,
+      "highlighted_ai_characters": 52474,
+      "ai_character_recall": 0.7746611946027341,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra",
+        "journalism_reportage"
+      ],
+      "documents": 51,
+      "scored": 51,
+      "unsupported": 0,
+      "groups": 29,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 51,
+      "ai_detected": 51,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 60639,
+      "highlighted_ai_characters": 47848,
+      "ai_character_recall": 0.7890631441811375,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.1-terra",
+        "poetry"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 31732,
+      "highlighted_ai_characters": 23516,
+      "ai_character_recall": 0.7410815580486575,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol",
+        "correspondence"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 34563,
+      "highlighted_ai_characters": 27038,
+      "ai_character_recall": 0.782281630645488,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol",
+        "essays_reviews_memoir_personal_narrative"
+      ],
+      "documents": 83,
+      "scored": 83,
+      "unsupported": 0,
+      "groups": 72,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 83,
+      "ai_detected": 82,
+      "ai_recall": 0.9879518072289156,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 87979,
+      "highlighted_ai_characters": 75625,
+      "ai_character_recall": 0.8595801270757795,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol",
+        "expository"
+      ],
+      "documents": 26,
+      "scored": 26,
+      "unsupported": 0,
+      "groups": 17,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 26,
+      "ai_detected": 26,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 30197,
+      "highlighted_ai_characters": 26948,
+      "ai_character_recall": 0.8924065304500447,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol",
+        "fiction"
+      ],
+      "documents": 66,
+      "scored": 66,
+      "unsupported": 0,
+      "groups": 42,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 66,
+      "ai_detected": 66,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 70530,
+      "highlighted_ai_characters": 55374,
+      "ai_character_recall": 0.7851127179923437,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol",
+        "journalism_reportage"
+      ],
+      "documents": 53,
+      "scored": 53,
+      "unsupported": 0,
+      "groups": 33,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 53,
+      "ai_detected": 53,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 59016,
+      "highlighted_ai_characters": 48189,
+      "ai_character_recall": 0.8165412769418463,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "panel",
+        "generator",
+        "genre"
+      ],
+      "values": [
+        "original",
+        "gpt-6.2-sol",
+        "poetry"
+      ],
+      "documents": 30,
+      "scored": 30,
+      "unsupported": 0,
+      "groups": 30,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 30,
+      "ai_detected": 30,
+      "ai_recall": 1.0,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 34794,
+      "highlighted_ai_characters": 24847,
+      "ai_character_recall": 0.7141173765591768,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "split"
+      ],
+      "values": [
+        "challenge_test"
+      ],
+      "documents": 876,
+      "scored": 871,
+      "unsupported": 5,
+      "groups": 200,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 871,
+      "ai_detected": 870,
+      "ai_recall": 0.9988518943742825,
+      "human_characters": 0,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": null,
+      "ai_characters": 1139449,
+      "highlighted_ai_characters": 878058,
+      "ai_character_recall": 0.7705987718625406,
+      "ai_character_precision": 1.0
+    },
+    {
+      "fields": [
+        "split"
+      ],
+      "values": [
+        "internal_test"
+      ],
+      "documents": 4391,
+      "scored": 3915,
+      "unsupported": 476,
+      "groups": 301,
+      "human_documents": 412,
+      "human_false_flags": 8,
+      "human_false_flag_rate": 0.019417475728155338,
+      "ai_documents": 3503,
+      "ai_detected": 2982,
+      "ai_recall": 0.851270339708821,
+      "human_characters": 3641911,
+      "highlighted_human_characters": 1831,
+      "human_character_false_highlight_fraction": 0.0005027580300561985,
+      "ai_characters": 4422439,
+      "highlighted_ai_characters": 2089526,
+      "ai_character_recall": 0.4724827182466508,
+      "ai_character_precision": 0.999124491896888
+    },
+    {
+      "fields": [
+        "split"
+      ],
+      "values": [
+        "source_challenge"
+      ],
+      "documents": 3738,
+      "scored": 3218,
+      "unsupported": 520,
+      "groups": 131,
+      "human_documents": 422,
+      "human_false_flags": 6,
+      "human_false_flag_rate": 0.014218009478672985,
+      "ai_documents": 2796,
+      "ai_detected": 2377,
+      "ai_recall": 0.850143061516452,
+      "human_characters": 4209814,
+      "highlighted_human_characters": 1113,
+      "human_character_false_highlight_fraction": 0.0002643822268632296,
+      "ai_characters": 3705764,
+      "highlighted_ai_characters": 1503447,
+      "ai_character_recall": 0.4057050044201412,
+      "ai_character_precision": 0.9992602488435157
+    },
+    {
+      "fields": [
+        "copying_status"
+      ],
+      "values": [
+        "human_control"
+      ],
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 76,
+      "human_documents": 540,
+      "human_false_flags": 10,
+      "human_false_flag_rate": 0.018518518518518517,
+      "ai_documents": 0,
+      "ai_detected": 0,
+      "ai_recall": null,
+      "human_characters": 1579546,
+      "highlighted_human_characters": 490,
+      "human_character_false_highlight_fraction": 0.00031021572021327647,
+      "ai_characters": 0,
+      "highlighted_ai_characters": 0,
+      "ai_character_recall": null,
+      "ai_character_precision": 0.0
+    },
+    {
+      "fields": [
+        "copying_status"
+      ],
+      "values": [
+        "no_overlap_flag"
+      ],
+      "documents": 5908,
+      "scored": 4986,
+      "unsupported": 922,
+      "groups": 76,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 4986,
+      "ai_detected": 4250,
+      "ai_recall": 0.8523866827115925,
+      "human_characters": 5470760,
+      "highlighted_human_characters": 2213,
+      "human_character_false_highlight_fraction": 0.00040451418084507456,
+      "ai_characters": 6544480,
+      "highlighted_ai_characters": 2664082,
+      "ai_character_recall": 0.40707313644475956,
+      "ai_character_precision": 0.999170009320049
+    },
+    {
+      "fields": [
+        "copying_status"
+      ],
+      "values": [
+        "original_frozen"
+      ],
+      "documents": 1985,
+      "scored": 1970,
+      "unsupported": 15,
+      "groups": 556,
+      "human_documents": 294,
+      "human_false_flags": 4,
+      "human_false_flag_rate": 0.013605442176870748,
+      "ai_documents": 1676,
+      "ai_detected": 1675,
+      "ai_recall": 0.9994033412887828,
+      "human_characters": 377509,
+      "highlighted_human_characters": 126,
+      "human_character_false_highlight_fraction": 0.0003337668770810762,
+      "ai_characters": 2173746,
+      "highlighted_ai_characters": 1667119,
+      "ai_character_recall": 0.7669336711832937,
+      "ai_character_precision": 0.9999244262241003
+    },
+    {
+      "fields": [
+        "copying_status"
+      ],
+      "values": [
+        "unresolved_overlap_or_unassessable"
+      ],
+      "documents": 572,
+      "scored": 508,
+      "unsupported": 64,
+      "groups": 67,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 508,
+      "ai_detected": 304,
+      "ai_recall": 0.5984251968503937,
+      "human_characters": 423910,
+      "highlighted_human_characters": 115,
+      "human_character_false_highlight_fraction": 0.0002712839989620438,
+      "ai_characters": 549426,
+      "highlighted_ai_characters": 139830,
+      "ai_character_recall": 0.2545019711480709,
+      "ai_character_precision": 0.9991782485976634
+    },
+    {
+      "fields": [
+        "ai_span_band"
+      ],
+      "values": [
+        "0-24"
+      ],
+      "documents": 968,
+      "scored": 932,
+      "unsupported": 36,
+      "groups": 247,
+      "human_documents": 834,
+      "human_false_flags": 14,
+      "human_false_flag_rate": 0.016786570743405275,
+      "ai_documents": 98,
+      "ai_detected": 29,
+      "ai_recall": 0.29591836734693877,
+      "human_characters": 2037650,
+      "highlighted_human_characters": 888,
+      "human_character_false_highlight_fraction": 0.0004357961377076534,
+      "ai_characters": 12412,
+      "highlighted_ai_characters": 1065,
+      "ai_character_recall": 0.08580406058652916,
+      "ai_character_precision": 0.5453149001536098
+    },
+    {
+      "fields": [
+        "ai_span_band"
+      ],
+      "values": [
+        "100-199"
+      ],
+      "documents": 2768,
+      "scored": 2207,
+      "unsupported": 561,
+      "groups": 388,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 2207,
+      "ai_detected": 1986,
+      "ai_recall": 0.8998640688717716,
+      "human_characters": 1707639,
+      "highlighted_human_characters": 719,
+      "human_character_false_highlight_fraction": 0.00042104917959826405,
+      "ai_characters": 2432813,
+      "highlighted_ai_characters": 1083872,
+      "ai_character_recall": 0.4455221178117677,
+      "ai_character_precision": 0.9993370772945747
+    },
+    {
+      "fields": [
+        "ai_span_band"
+      ],
+      "values": [
+        "200-499"
+      ],
+      "documents": 3042,
+      "scored": 3042,
+      "unsupported": 0,
+      "groups": 407,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 3042,
+      "ai_detected": 2950,
+      "ai_recall": 0.9697567389875082,
+      "human_characters": 2530040,
+      "highlighted_human_characters": 731,
+      "human_character_false_highlight_fraction": 0.0002889282382887227,
+      "ai_characters": 4810978,
+      "highlighted_ai_characters": 2634470,
+      "ai_character_recall": 0.5475955200792854,
+      "ai_character_precision": 0.9997226018053272
+    },
+    {
+      "fields": [
+        "ai_span_band"
+      ],
+      "values": [
+        "25-49"
+      ],
+      "documents": 553,
+      "scored": 480,
+      "unsupported": 73,
+      "groups": 52,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 480,
+      "ai_detected": 237,
+      "ai_recall": 0.49375,
+      "human_characters": 259468,
+      "highlighted_human_characters": 315,
+      "human_character_false_highlight_fraction": 0.001214022538424777,
+      "ai_characters": 120540,
+      "highlighted_ai_characters": 22056,
+      "ai_character_recall": 0.18297660527625684,
+      "ai_character_precision": 0.9859192704841089
+    },
+    {
+      "fields": [
+        "ai_span_band"
+      ],
+      "values": [
+        "50-99"
+      ],
+      "documents": 1282,
+      "scored": 951,
+      "unsupported": 331,
+      "groups": 88,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 951,
+      "ai_detected": 641,
+      "ai_recall": 0.6740273396424816,
+      "human_characters": 908738,
+      "highlighted_human_characters": 190,
+      "human_character_false_highlight_fraction": 0.00020908116530837272,
+      "ai_characters": 529854,
+      "highlighted_ai_characters": 110816,
+      "ai_character_recall": 0.2091444058174516,
+      "ai_character_precision": 0.9982883808082446
+    },
+    {
+      "fields": [
+        "ai_span_band"
+      ],
+      "values": [
+        ">=500"
+      ],
+      "documents": 392,
+      "scored": 392,
+      "unsupported": 0,
+      "groups": 94,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 392,
+      "ai_detected": 386,
+      "ai_recall": 0.9846938775510204,
+      "human_characters": 408190,
+      "highlighted_human_characters": 101,
+      "human_character_false_highlight_fraction": 0.00024743379308655284,
+      "ai_characters": 1361055,
+      "highlighted_ai_characters": 618752,
+      "ai_character_recall": 0.4546120472721529,
+      "ai_character_precision": 0.9998367948446562
+    }
+  ],
+  "localization_by_genre": {
+    "correspondence": {
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 7,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 390,
+      "ai_recall": 0.7222222222222222,
+      "human_characters": 465186,
+      "highlighted_human_characters": 288,
+      "human_character_false_highlight_fraction": 0.0006191071958313449,
+      "ai_characters": 459520,
+      "highlighted_ai_characters": 159195,
+      "ai_character_recall": 0.3464375870473538,
+      "ai_character_precision": 0.998194164895318,
+      "ai_character_f05": 0.7252936802702988,
+      "true_boundaries": 720,
+      "predicted_boundaries": 9294,
+      "true_boundaries_found": 119,
+      "predicted_boundaries_matched": 443,
+      "boundary_distance_sum_words": 20169,
+      "boundaries_with_prediction": 472,
+      "boundary_recall_20_words": 0.16527777777777777,
+      "boundary_precision_20_words": 0.04766516031848504,
+      "conditional_boundary_mae_words": 42.730932203389834
+    },
+    "essays_reviews_memoir_personal_narrative": {
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 19,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 437,
+      "ai_recall": 0.8092592592592592,
+      "human_characters": 1182924,
+      "highlighted_human_characters": 0,
+      "human_character_false_highlight_fraction": 0.0,
+      "ai_characters": 592973,
+      "highlighted_ai_characters": 260615,
+      "ai_character_recall": 0.43950567732426266,
+      "ai_character_precision": 1.0,
+      "ai_character_f05": 0.7967767557582609,
+      "true_boundaries": 720,
+      "predicted_boundaries": 11350,
+      "true_boundaries_found": 195,
+      "predicted_boundaries_matched": 737,
+      "boundary_distance_sum_words": 22015,
+      "boundaries_with_prediction": 563,
+      "boundary_recall_20_words": 0.2708333333333333,
+      "boundary_precision_20_words": 0.06493392070484581,
+      "conditional_boundary_mae_words": 39.10301953818828
+    },
+    "expository": {
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 16,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 465,
+      "ai_recall": 0.8611111111111112,
+      "human_characters": 1312962,
+      "highlighted_human_characters": 626,
+      "human_character_false_highlight_fraction": 0.00047678455278979897,
+      "ai_characters": 771849,
+      "highlighted_ai_characters": 318786,
+      "ai_character_recall": 0.4130160173816381,
+      "ai_character_precision": 0.9980401487733711,
+      "ai_character_f05": 0.7777176546245249,
+      "true_boundaries": 720,
+      "predicted_boundaries": 15419,
+      "true_boundaries_found": 210,
+      "predicted_boundaries_matched": 796,
+      "boundary_distance_sum_words": 25294,
+      "boundaries_with_prediction": 588,
+      "boundary_recall_20_words": 0.2916666666666667,
+      "boundary_precision_20_words": 0.05162461897658733,
+      "conditional_boundary_mae_words": 43.01700680272109
+    },
+    "fiction": {
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 15,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 476,
+      "ai_recall": 0.8814814814814815,
+      "human_characters": 1211580,
+      "highlighted_human_characters": 66,
+      "human_character_false_highlight_fraction": 5.4474322785123554e-05,
+      "ai_characters": 845967,
+      "highlighted_ai_characters": 318592,
+      "ai_character_recall": 0.37660097852516705,
+      "ai_character_precision": 0.9997928813963559,
+      "ai_character_f05": 0.751183981507112,
+      "true_boundaries": 720,
+      "predicted_boundaries": 14694,
+      "true_boundaries_found": 128,
+      "predicted_boundaries_matched": 436,
+      "boundary_distance_sum_words": 34881,
+      "boundaries_with_prediction": 608,
+      "boundary_recall_20_words": 0.17777777777777778,
+      "boundary_precision_20_words": 0.029671974955764256,
+      "conditional_boundary_mae_words": 57.370065789473685
+    },
+    "journalism_reportage": {
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 13,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 444,
+      "ai_recall": 0.8222222222222222,
+      "human_characters": 1273194,
+      "highlighted_human_characters": 541,
+      "human_character_false_highlight_fraction": 0.0004249156059485043,
+      "ai_characters": 588361,
+      "highlighted_ai_characters": 268592,
+      "ai_character_recall": 0.4565088440600244,
+      "ai_character_precision": 0.9979898414538537,
+      "ai_character_f05": 0.8066344203501367,
+      "true_boundaries": 720,
+      "predicted_boundaries": 11220,
+      "true_boundaries_found": 232,
+      "predicted_boundaries_matched": 874,
+      "boundary_distance_sum_words": 19082,
+      "boundaries_with_prediction": 564,
+      "boundary_recall_20_words": 0.32222222222222224,
+      "boundary_precision_20_words": 0.07789661319073084,
+      "conditional_boundary_mae_words": 33.833333333333336
+    },
+    "poetry": {
+      "documents": 540,
+      "scored": 540,
+      "unsupported": 0,
+      "groups": 6,
+      "human_documents": 0,
+      "human_false_flags": 0,
+      "human_false_flag_rate": null,
+      "ai_documents": 540,
+      "ai_detected": 301,
+      "ai_recall": 0.5574074074074075,
+      "human_characters": 448824,
+      "highlighted_human_characters": 807,
+      "human_character_false_highlight_fraction": 0.0017980321907919363,
+      "ai_characters": 288283,
+      "highlighted_ai_characters": 52798,
+      "ai_character_recall": 0.18314642209218027,
+      "ai_character_precision": 0.9849454341945714,
+      "ai_character_f05": 0.5251410872821527,
+      "true_boundaries": 720,
+      "predicted_boundaries": 4119,
+      "true_boundaries_found": 119,
+      "predicted_boundaries_matched": 447,
+      "boundary_distance_sum_words": 14488,
+      "boundaries_with_prediction": 335,
+      "boundary_recall_20_words": 0.16527777777777777,
+      "boundary_precision_20_words": 0.10852148579752367,
+      "conditional_boundary_mae_words": 43.24776119402985
+    }
+  },
+  "primary_human": {
+    "documents": 705,
+    "scored": 699,
+    "unsupported": 6,
+    "groups": 232,
+    "human_documents": 699,
+    "human_false_flags": 8,
+    "human_false_flag_rate": 0.011444921316165951,
+    "ai_documents": 0,
+    "ai_detected": 0,
+    "ai_recall": null,
+    "human_characters": 1782921,
+    "highlighted_human_characters": 320,
+    "human_character_false_highlight_fraction": 0.00017948075096989714,
+    "ai_characters": 0,
+    "highlighted_ai_characters": 0,
+    "ai_character_recall": null,
+    "ai_character_precision": 0.0,
+    "ai_character_f05": 0,
+    "true_boundaries": 0,
+    "predicted_boundaries": 0,
+    "true_boundaries_found": 0,
+    "predicted_boundaries_matched": 0,
+    "boundary_distance_sum_words": 0,
+    "boundaries_with_prediction": 0,
+    "boundary_recall_20_words": null,
+    "boundary_precision_20_words": null,
+    "conditional_boundary_mae_words": null
+  },
+  "primary_mixed": {
+    "documents": 2509,
+    "scored": 2509,
+    "unsupported": 0,
+    "groups": 70,
+    "human_documents": 0,
+    "human_false_flags": 0,
+    "human_false_flag_rate": null,
+    "ai_documents": 2509,
+    "ai_detected": 2075,
+    "ai_recall": 0.8270227182144281,
+    "human_characters": 5118591,
+    "highlighted_human_characters": 1478,
+    "human_character_false_highlight_fraction": 0.00028875133801469974,
+    "ai_characters": 3040031,
+    "highlighted_ai_characters": 1258509,
+    "ai_character_recall": 0.41397900218780664,
+    "ai_character_precision": 0.9988269720243146,
+    "ai_character_f05": 0.7787823458452058,
+    "true_boundaries": 3324,
+    "predicted_boundaries": 58574,
+    "true_boundaries_found": 852,
+    "predicted_boundaries_matched": 3169,
+    "boundary_distance_sum_words": 110420,
+    "boundaries_with_prediction": 2617,
+    "boundary_recall_20_words": 0.2563176895306859,
+    "boundary_precision_20_words": 0.0541025028169495,
+    "conditional_boundary_mae_words": 42.19335116545663
+  },
+  "diagnostic_only": true,
+  "grouped_intervals": {
+    "conditional_isolated": {
+      "groups": 76,
+      "replicates": 2000,
+      "method": "source/brief group bootstrap; repeated windows/documents remain in group",
+      "human_false_flag_rate_95_interval": null,
+      "ai_recall_95_interval": [
+        0.8647376353908391,
+        0.9451954017504518
+      ]
+    },
+    "human_control": {
+      "groups": 76,
+      "replicates": 2000,
+      "method": "source/brief group bootstrap; repeated windows/documents remain in group",
+      "human_false_flag_rate_95_interval": [
+        0.0038980688154494764,
+        0.037037037037037035
+      ],
+      "ai_recall_95_interval": null
+    },
+    "mixed": {
+      "groups": 76,
+      "replicates": 2000,
+      "method": "source/brief group bootstrap; repeated windows/documents remain in group",
+      "human_false_flag_rate_95_interval": null,
+      "ai_recall_95_interval": [
+        0.728359407970097,
+        0.8236278447121821
+      ]
+    },
+    "original": {
+      "groups": 550,
+      "replicates": 2000,
+      "method": "source/brief group bootstrap; repeated windows/documents remain in group",
+      "human_false_flag_rate_95_interval": [
+        0.0031545741324921135,
+        0.026938301938301924
+      ],
+      "ai_recall_95_interval": [
+        0.9981296466413505,
+        1.0
+      ]
+    }
+  }
+}

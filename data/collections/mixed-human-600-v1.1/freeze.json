@@ -1,0 +1,12 @@
+{
+  "collection_id": "mixed-human-600-v1.1",
+  "status": "frozen",
+  "units": 600,
+  "frozen_at": "2026-12-06T22:01:18.489524+00:00",
+  "private_anchors_sha256": "2d6166c3f86964f84520f5d6637520c221e2f2860d99de3705dd4ae74c0a8a79",
+  "index_sha256": "cdce748d04b2d405f4cc4d65e29b352d8265ffd56ef239eb2727e649e3df35e2",
+  "validation_sha256": "40346f38c23b4896ed747025b38f778a622e105763a58d20749364ab84f5f5bd",
+  "original_freeze_intact": true,
+  "human_text_publication": false,
+  "used_for_training": false
+}

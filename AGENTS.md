@@ -1,0 +1,125 @@
+# Working on Telltale (prose-detector)
+
+Read README.md, docs/SOURCE-MAP.md, docs/DATA-PROVENANCE.md and
+docs/REPRODUCING.md first. docs/RELEASE-REVIEW.md records publication preparation.
+Use `python -m prose_detector GROUP COMMAND`; new code belongs in the package,
+not root-level one-off scripts. Historical instructions are preserved in
+docs/history/release-preparation-2026-12-07/AGENTS.md and the work record.
+They describe past authorizations/states and do not override this current guide.
+
+## Brand
+
+The project and user-facing app are Telltale. Use assets/brand/telltale/ SVGs,
+with all four paragraph lines aligned on the left. Serving copies live in
+prose_detector/backend/web/. New reports and current guidance use Telltale.
+Keep prose_detector package/CLI, prose-detector machine paths, schema IDs and
+versioned historical experiment/collection names for compatibility. User authorized
+app/site branding and deployment; no route/auth/model change is implied.
+
+## Current state and authority
+
+- Original controls, Ettin A/B/C and Gemma comparisons are complete. Current app
+  checkpoint is encoder-ettin-mixed-v3-c-epoch-1, cutoff 0.999836535297546.
+  docs/ETTIN-C-EXECUTION.md and data/experiments/ettin-mixed-v3-c/ define C;
+  docs/DEPLOYMENT.md and configs/detector_frontend_registry.json define serving.
+- The user authorized repository review, cleanup and reproducibility preparation,
+  including clean public copies of source-bearing reports. Keep commits local.
+  No remote, publication, upload, new paid collection, training or model promotion
+  follows from release preparation. Do not change the live app for documentation.
+- Preserve frozen source/config/code hashes and retained checkpoints. Do not
+  rewrite old registries or repin them to modern adapters. New behavior needs
+  separate versioned evidence. Keep unrelated dirty/background-run metadata intact.
+- No model inference precision/padding changes, new calibration, sentence smoothing,
+  ensemble, mechanistic interpretation or short-text verdict policy are authorized.
+  The backend audit established batch-sensitive scores/highlights, not a remedy.
+  Scores are uncalibrated; coverage is not authorship probability.
+- Use routine reversible authority within the requested task. Do not ask again
+  for already authorized work. Do not watch detached jobs for hours or duplicate
+  their workers. Consult Infra Manager for machine administration/capacity work;
+  local product work does not confer remote administration authority.
+
+## Data and experiment constraints
+
+- fixed-human-1000-v1 and mixed-human-600-v1.1 are immutable. Do not resample,
+  replace, append or reassign their partitions. Record defects against the version.
+  Verify retained artifacts read-only. Report actual records, not a new account
+  of prior chat; open the repository record in the document panel when requested.
+- Upstream discovery expands the saved local library; all training/dev/test
+  extracts come from that library. Keep original files, source coordinates,
+  hashes, transforms, author/work/leakage groups and inherited splits.
+- All length views/counterparts/anchor siblings stay with their parent split.
+  Planned membership is not proof of training use. Experiment manifests record use.
+- Majority postwar; pre-1945 is allowed. No new genre/source/diversity quotas ad hoc.
+  Gutenberg spans multiple genres. Toast/unresolved rights, Internet Archive OCR
+  intake/repair and CoAuthor remain excluded; do not reopen them unprompted.
+- Six current generators: gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna,
+  claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5. Historical cohorts remain
+  diagnostics only, even though the original generated freeze contains nine models.
+  Astra/Fable are excluded. Do not reopen model selection during release prep.
+- Independent complete-work briefs request no word/token/paragraph counts and no
+  AI style; no continuations or fidelity/style rerolls. Existing 800-brief bank
+  and supplements are frozen. Current records, templates, limits and provenance
+  are in docs/GENERATION-RECORD.md, docs/MIXED-COLLECTION-PLAN.md and configs/.
+- Preserve every return/attempt. Mixed length retries were capped at three total
+  attempts/case, with later no-more-generation closeout for poetry/correspondence.
+  Never reroll copying, fidelity or detector scores. Preserve cancellation and
+  ambiguous-start reconciliation before any fallback, without duplicate spending.
+- Unresolved copying candidates stay quarantined from hard AI labels and release.
+  Training preflight excluded 504 cases. A diagnostic score is not copying clearance.
+- Any local-model task requires explicit agreement on that specific task. Do not
+  revive the retired Qwen9B helper. Jev handled bulk form review; no general-purpose
+  full-corpus LLM review follows from this task. Keep fidelity diagnostic only.
+
+## Private storage and publication
+
+Human originals/excerpts, source-bearing prompts/reports, raw provider logs,
+research PDFs (including arXiv), feature/word-score caches, token labels and model
+weights stay outside Git: ignored local-data/ or the established external study.
+Do not move installed runtimes/models or the retained read-only source library.
+Keep existing storage reserves (26GiB study / 2GiB corpus / 200GiB free).
+Read/write saved text as UTF-8 explicitly; never repair provider text silently.
+Never display credentials. Existing credential resolution uses process env,
+Windows user env, then .env fallback; no key changes under release preparation.
+
+Publication can include code, methods, source references and reviewed synthetic
+outputs/models. Never publish human text or full mixed/source-bearing prompts.
+Use fresh clean reports from metrics rather than redacting or shipping private
+reports. AI spans need a copying review even if generated by a provider. Publish
+human source references, exact coordinates/hashes and reconstruction scripts.
+Exact requested model ID plus saved request/response is sufficient provenance;
+returned IDs are optional. Preserve unknown settings; never invent backend identity.
+Legacy incomplete-provenance data stays private and outside primary/release sets.
+
+Release tools stage locally and do not publish. Review a clean allowlisted tree;
+never mirror this local Git history or bulk-export data/docs. User selected MIT for Telltale original code and model contributions on 7 December 2026.
+Preserve upstream notices; human sources/papers are not relicensed. Dataset publication
+remains separate.
+Reality Check may inspect synthetic fixtures and metadata only; automatic review
+previously declined exposing the private corpus to its additional Codex verifier.
+Do not bypass that boundary. Keep its screenshots and source-bearing reports private.
+
+User authorized local Hugging Face model-card/weights preparation and bounded
+synthetic parity. No Hub repository creation/upload, new training, corpus inference
+or live-app checkpoint change is authorized by that preparation. Never display token values. Private operator details belong only in ignored
+local-data/private-operations/, not in publication materials.
+
+Publication privacy: exclude personal host names, internal network domains/IPs,
+user home/workspace paths, authentication state and private service inventories.
+Hardware may be described as NVIDIA DGX Spark/GB10 with 128GB unified memory and
+qualified software versions. Model cards describe the completed artifact, with
+stable repository links and bundled PNG/SVG assets; keep release-status scratch
+notes private. Scan exports with provenance publication-privacy and private deny
+rules kept outside Git. Never publish this working repository's raw history.
+
+For local operator maintenance, read ignored local-data/private-operations/README.md
+when present. Never copy that directory or private deny rules into a publication.
+
+The user subsequently explicitly authorized private Hub upload and download/inference
+verification. Model repository robotdad/telltale-ettin-400m-v1 is private, verified
+at revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f. Public visibility remains
+unauthorized. Do not recreate or overwrite the repository or infer public-release
+authority from the completed private upload.
+
+The user subsequently authorized a private GitHub source repository for owner review.
+Use a new allowlisted source tree and clean history; never push this working history.
+Keep the GitHub source and Hub model private until explicit public-release authority.

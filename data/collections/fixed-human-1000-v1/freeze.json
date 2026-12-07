@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "collection_id": "fixed-human-1000-v1",
+  "status": "frozen",
+  "frozen_at_utc": "2026-12-05T22:23:37.381199+00:00",
+  "human_count": 1000,
+  "human_collection_closed": true,
+  "training_started": false,
+  "training_ready": false,
+  "training-host_setup_authorized": false,
+  "human_text_publication": false,
+  "source_validation_passed": 1000,
+  "model_screen_count": 1000,
+  "retained_adjudication_count": 32,
+  "model_review_versions": {
+    "fixed-collection-structure-v1": 841,
+    "fixed-collection-structure-v2": 159
+  },
+  "review_model_identity": {
+    "actual_file_content_hash_verified": true,
+    "method": "structural review only, no training",
+    "model": "Existing local Llama 3.1 GGUF",
+    "runtime": "existing owned loopback llama.cpp server",
+    "sha256": "8eeb52dfb3bb9aefdf9d1ef24b3bdbcfbe82238798c4b918278320b6fcef18fe"
+  },
+  "exact_legacy_long_view_units": 361,
+  "new_source_downloads": 0,
+  "allocation_changes": [],
+  "grouped_split_rounding": false,
+  "cohort_validation": {
+    "passed": true,
+    "errors": [],
+    "near_duplicate_pairs": [],
+    "human_count": 1000,
+    "genre_counts": {
+      "poetry": 100,
+      "correspondence": 100,
+      "fiction": 250,
+      "essays_reviews_memoir_personal_narrative": 250,
+      "journalism_reportage": 200,
+      "expository": 100
+    },
+    "source_cell_counts": {
+      "gutenberg-historical": 175,
+      "hosted-novels": 4,
+      "bnc": 386,
+      "pdr": 59,
+      "gutenberg-shoghi-letters": 5,
+      "oanc-icic": 20,
+      "blog-authorship": 84,
+      "gutenberg-postwar": 20,
+      "bnc-today": 12,
+      "oanc-slate": 168,
+      "oanc-expository": 67
+    },
+    "period_counts": {
+      "prewar": 175,
+      "postwar": 825
+    },
+    "partition_counts": {
+      "source_challenge": 150,
+      "internal_test": 150,
+      "train": 500,
+      "calibration": 100,
+      "development": 100
+    },
+    "known_author_identity_groups": 840,
+    "leakage_groups": 590,
+    "maximum_units_per_known_author": 5,
+    "maximum_long_units_per_known_author": 4,
+    "maximum_long_units_per_work": 2,
+    "maximum_anonymous_bnc_donor_units": 5,
+    "prior_pilot_overlap_units_reserved_from_final_tests": 20
+  },
+  "private_humans": "private://excerpts/fixed-human-1000-v1/humans.jsonl",
+  "private_humans_sha256": "69c5d733589886ed1df99cdf83fca0a02c6f90a65221da00f83f98842e4c597f",
+  "private_review_sha256": "5fdc1140d0e3ebc3a28f9937c75e805c72376a743a9b83ca9d945c4dfee95f7a",
+  "private_adjudications_sha256": "958ff8b312879ffdf634e403087eae6ad8c48d86bd58e9f05fa07a20106df9c2",
+  "selection_input_pool_sha256": "cb86e37d1982598646cfad201096ae4264e21749bea6488f92d9b349881f42ba",
+  "private_selection_pool": "private://excerpts/fixed-human-1000-v1/candidate-pool.private.jsonl",
+  "implementation_sha256": {
+    "prose_detector/corpus/freeze_fixed_collection.py": "e54862d1a93d7757d2a1e691bd73f25395dc3d544825ab963da9e00820cf50ea",
+    "prose_detector/corpus/collect_fixed_plan.py": "b833af8c0f88e42703c90a2220f0fb63acbefb04bfd0f88a7d147dafc470a4cd",
+    "prose_detector/corpus/select_fixed_collection.py": "3756ef4b175ff0f59c508aadafbb0707a9ae6649523489a9f38a4fd308506b9e",
+    "prose_detector/corpus/review_fixed_collection.py": "c9fcde95cd72109b44c0bab2e919229efef859d2ed7f9463a6c10337cab274c7",
+    "prose_detector/corpus/validate_fixed_collection.py": "0bfcbaf0e95f0c8fc18b380d013803a92cba18473bc09e0783a1ed32e98aa44a",
+    "prose_detector/corpus/verify_frozen_collection.py": "fd7d3574e34822882a0a61cd978052e55dfd5b2ca6ea6c2dfcf0db98a1b58761",
+    "configs/collection_work_decisions.json": "c128a75385f41ff714b149abcc4aa158effacaf2d5c6eff66e4d8f1eea8de647",
+    "configs/author_aliases.json": "4f3f8702cfd63d75bc31a81f6c9c0a315060666c82d9b24575db230d6e852291",
+    "prose_detector/common/author_identity.py": "370197d783a8c67d72874a67c863c2a9c08cc5ce41e44225324b5025d1043c01",
+    "prose_detector/common/passage_boundaries.py": "40d1de0ba4332fe494e49cf049f1d6660f765a594a578e491edfb6826a828324",
+    "prose_detector/corpus/select_bnc_passages.py": "e74f7365be18071482cd13bbcd7fd468926c9c6b692c7723229c316deaa954dc",
+    "prose_detector/corpus/prepare_essay_length_candidates.py": "0be265940713965d18a8630f4ff7ffc8dbe27043f2b69e6a53deefde7a992639",
+    "prose_detector/corpus/build_corpus_v3.py": "f6216fc20b11fe821b9c654e9227344035a4ac2cffd3dceee7a36cc9e6680e17",
+    "prose_detector/models/local_llama_server.py": "aeede89c476779d5b130230d66d4bcdf1f7db07dc259a7b9adb021746ecf034c"
+  },
+  "files": {
+    "human-index.jsonl": "4d5e3b8b06007032e168cd70bd5a53f30383df2b9042f01588d6360b1abb5d98",
+    "review-ledger.jsonl": "96efa3482554cf61dcc0108fe7f43053db313f3a7e5e3e4df4ec3e835e5a87a7",
+    "selection-events.jsonl": "614f3df6c375a518ac62ccf700ee3f3a64914308fd6886d0a2befdf961b564dc",
+    "source-validation.jsonl": "265bc5cc884bcfbc3821059e0fee121a842496f96ca7c505b48ff3699bdcb97d",
+    "validation.json": "19ed27df8c332cbaabe7cfe03572f75f25d159556a3f182ca562ccd4ed065440"
+  },
+  "record": "docs/HUMAN-COLLECTION-RECORD.md",
+  "review_scope": "Source reconstruction; all-text local model-assisted structural screen; bounded assistant adjudication of retained flags, not exhaustive manual reading.",
+  "immutability": "Do not overwrite this version; a successor requires a new collection ID."
+}

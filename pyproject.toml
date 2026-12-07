@@ -1,0 +1,31 @@
+[project]
+name = "prose-detector"
+version = "0.1.0"
+description = "Telltale: tools for studying human and AI writing"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+baseline = ["scikit-learn>=1.6,<2", "joblib>=1.4,<2"]
+encoder = ["torch>=2.6,<3", "transformers>=4.48,<5", "huggingface-hub>=0.28,<1", "safetensors>=0.4"]
+
+[project.scripts]
+prose-detector = "prose_detector.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["prose_detector*"]
+
+[tool.setuptools.package-data]
+prose_detector = ["commands.json"]
+"prose_detector.backend" = ["web/*.html", "web/*.css", "web/*.js", "web/*.svg"]
+
+[tool.setuptools.data-files]
+"share/prose-detector/configs" = ["configs/*.json"]
+
+[tool.uv]
+package = true

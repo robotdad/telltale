@@ -1,0 +1,10 @@
+{
+  "previous_version": "mixed-human-600-v1",
+  "replacement_version": "mixed-human-600-v1.1",
+  "reason": "Final full-text boundary check found an Asa Gray letter followed by a second letter; stop at the first A. GRAY. signature.",
+  "original_unit_id": "new-human-4b400a6481cb6a90d47f",
+  "corrected_unit_id": "new-human-4b400a6481cb6a90d47f-a1",
+  "preserved_old_freeze": true,
+  "original_human_1000_unchanged": true,
+  "model_use_before_correction": false
+}

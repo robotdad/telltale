@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "Edith Pargeter",
+    "Ellis Peters"
+  ],
+  "units": [
+    "new-human-7138fd50b21fa1db0f35",
+    "new-human-add711660a3dd928b85a",
+    "new-human-cb85863327406df514e5",
+    "new-human-f01b8d8180aea70d5eb9"
+  ],
+  "group": "new-component:b69149269b374507181680cb",
+  "all_already_training_partition": true,
+  "evidence": "https://www.hachette.co.uk/contributor/ellis-peters-4/",
+  "source_text_unchanged": true
+}

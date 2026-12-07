@@ -1,0 +1,35 @@
+{
+  "repo_id": "robotdad/telltale-ettin-400m-v1",
+  "revision": "92a91f789a1fc8a5aaab340b28bbbc4472d4a29f",
+  "private_verified": true,
+  "anonymous_api_status": 401,
+  "manifest_sha256": "0884e8d7993fc3a047cb683424a9d99029ca73c2cdad68f842dfcb05b3102803",
+  "file_checks": {
+    "verified": true,
+    "files": 25,
+    "bytes": 1582953146
+  },
+  "weights_sha256": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+  "server_added_metadata": {
+    ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+  },
+  "card_license": "mit",
+  "wordmark_pixels": [
+    240,
+    64
+  ],
+  "downloaded_revision_loaded_offline": true,
+  "inference": {
+    "synthetic_words": 200,
+    "status": "scored",
+    "document_score": 0.9999904837483059,
+    "flagged": true,
+    "cutoff": 0.999836535297546,
+    "probability_ai": null,
+    "matches_original_reference": true
+  },
+  "model_accuracy_not_reassessed": true,
+  "private_corpus_used": false,
+  "credentials_in_child": false,
+  "elapsed_seconds": 37.448
+}

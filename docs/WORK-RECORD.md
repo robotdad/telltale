@@ -1,0 +1,53 @@
+# Telltale work record
+
+This public-facing record summarizes the scientific and product state. Detailed
+private operation history, host configuration and credentials are retained separately.
+Historical frozen manifests remain evidence of their original experiments; public
+copies do not republish machine configuration or source-bearing reports.
+
+| Stage | Recorded outcome |
+| --- | --- |
+| Human collection | fixed-human-1000-v1 frozen; mixed-human-600-v1.1 separately frozen; original membership unchanged |
+| Generated collection | Independent complete works and human-context append/prepend/infill material retained with exact requested-model provenance |
+| Baselines | CPU controls, original Ettin and Gemma comparisons completed |
+| Mixed training | A/B/C completed; C epoch 1 selected using development-only rules |
+| Current operating point | encoder-ettin-mixed-v3-c-epoch-1, cutoff 0.999836535297546; uncalibrated evidence |
+| App/backend | Versioned independent model adapters, document scoring, exact highlights, SVG identity and branded exports |
+| Backend audit | 492 private documents checked; batch/padding-sensitive scores/highlights identified without headline changes |
+| Reproduction tooling | 1,000 original human units, 600 expansion anchors and 9,000 generated units/21, 600 views reconstructed against retained hashes |
+| Model export | 394,783,746-parameter FP32 safetensors with 172 identical tensors; tokenizer/logit/word/document/highlight parity and fresh offline load verified |
+| License | MIT selected for Telltale contributions; upstream MIT notice preserved; source-corpus/library terms remain separate |
+| Publication privacy | Personal infrastructure stays private; cards use generic DGX Spark hardware characteristics, repository links and bundled images |
+
+The current [model card](../release/huggingface/README.md),
+[clean results](public/C-RESULTS.md), [reproduction guide](REPRODUCING.md) and
+[publication boundaries](PUBLICATION-PRIVACY.md) describe the result. Source-bearing
+reports are not public artifacts; clean reports are generated from metrics and IDs.
+No new training, calibration or model promotion follows from release preparation.
+
+## Publication-material cleanup
+
+The model card uses completed-artifact wording, canonical model/code links and a
+240px PNG wordmark with its SVG master. Only generic DGX Spark hardware/software
+characteristics appear. Current publication-facing guides and reports pass the
+privacy check; original detailed operations remain private. The upload planner
+also rejects infrastructure references, missing images and prospective card text.
+A presentation-only bundle refresh preserves every inference/weight/tokenizer file
+and numerical policy; existing parity remains bound to those exact hashes. The
+[verification record](../data/releases/telltale-ettin-400m-v1-rc3/verification.json)
+contains no operator identity or location. Full historical source/history is not
+approved for publication. Consumer hardware estimates are labeled unvalidated.
+
+## Private model delivery verification
+
+The reviewed model artifact was uploaded to robotdad/telltale-ettin-400m-v1 at
+revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f. Private visibility was verified
+before and after a fresh pinned download; anonymous metadata access returned 401.
+All 25 payload-file hashes plus the manifest match the reviewed local artifact.
+The Hub-generated .gitattributes is separately identified. The downloaded bundle
+loads with an empty offline inference cache and no credential in the inference
+process, and reproduces the original 200-word synthetic document score and flag.
+No private corpus, infrastructure details or credentials were uploaded. These are
+delivery/integrity checks, not a fresh model-accuracy experiment. Public visibility
+is a separate user decision. The [metadata-only receipt](../data/releases/telltale-ettin-400m-v1-rc3/hub-download-verification.json)
+records the checks without operator locations or token information.

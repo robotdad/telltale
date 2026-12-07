@@ -1,0 +1,6 @@
+{
+  "private_payload_required": true,
+  "private_locator": "local-data://configs/collection_review_decisions.json",
+  "private_payload_sha256": "281068102bdfb473642c6f928489bee05d7e0e25e9bf98952115406c59b005e1",
+  "reason": "Exact human-source correction strings stay private; see docs/DATA-PROVENANCE.md"
+}

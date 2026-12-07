@@ -134,3 +134,10 @@ are required for first-use Triton compilation. See docs/public/FRESH-DEPLOYMENT.
 The quickstart pins the original verified inference revision. Documentation-only
 model-card updates preserve all inference, weight and tokenizer bytes. The existing
 private application is not replaced by publishing source, weights or a static site.
+
+Public release completed: https://robotdad.github.io/telltale/ introduces the project;
+robotdad/telltale and robotdad/telltale-ettin-400m-v1 are public. Anonymous source,
+model metadata and pinned-weight access passed. Keep the reviewed public boundary
+and use docs/PAGES.md for static updates. data/releases/telltale-public-v1/ records
+release checks. Model inference is unchanged; private corpora, operator data and
+the existing detector service were not made public by this release.

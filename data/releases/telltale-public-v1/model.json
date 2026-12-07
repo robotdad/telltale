@@ -1,0 +1,13 @@
+{
+  "model_revision": "1277091b95fb18f0dabdd11662f986f451a5f887",
+  "source_commit": "64a71efc2816590da05b9acdc87e7b8dd3c00380",
+  "website": "https://robotdad.github.io/telltale/",
+  "inference_and_weights_unchanged": true,
+  "ready_for_user_authorized_public_release": true,
+  "model_public": true,
+  "anonymous_model_metadata_access": true,
+  "anonymous_pinned_weight_access": true,
+  "weights_sha256": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+  "weights_bytes": 1579153424,
+  "public_release_authorized": true
+}

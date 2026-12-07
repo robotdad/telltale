@@ -137,3 +137,21 @@ layout had no page-width overflow. JavaScript syntax and local links/anchors pas
 Pages deployment uses only site/ on gh-pages with no additional credential scope.
 Current docs no longer require authentication for the intended public downloads.
 The existing private detector app and frozen scientific evidence remain unchanged.
+
+## Public release completed
+
+On 7 December 2026 the user-authorized coordinated release made robotdad/telltale
+and robotdad/telltale-ettin-400m-v1 public and deployed
+https://robotdad.github.io/telltale/ from the static-only gh-pages branch.
+The public model-card revision is 1277091b95fb18f0dabdd11662f986f451a5f887;
+all inference and weight bytes are unchanged. Anonymous metadata and original
+pinned-weight HEAD access passed with the retained weight SHA256.
+
+The clean source main history was scanned before publication: no private findings,
+with two reviewed matches belonging to a public dependency version in an old
+installation receipt. Original working history was never pushed. The live Pages
+HTML, CSS, JavaScript and both SVGs match reviewed source byte-for-byte. Public
+browser rendering and console checks passed; user/agent guides, results and license
+are anonymously accessible. data/releases/telltale-public-v1/ records delivery and
+site checks. Temporary local previews were stopped; no private corpus, operational
+configuration or detector service was exposed, and no training/generation occurred.

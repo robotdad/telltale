@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "af5b4e6c3c36111afecd68a5b5a8b5993fb11b33",
+  "source_commit": "d194e81a913a99a7188e73c08762ed4f1d21f723",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
@@ -24,9 +24,9 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 9386,
-      "original_sha256": "fea52253554412ec94bde7e384e91b2b22708e8814db9db45cbaf0e969e561de",
-      "sha256": "fea52253554412ec94bde7e384e91b2b22708e8814db9db45cbaf0e969e561de",
+      "bytes": 9880,
+      "original_sha256": "d1be8894510bf7c9add4413549c7f1099dff77d684af557c739396006eda7144",
+      "sha256": "d1be8894510bf7c9add4413549c7f1099dff77d684af557c739396006eda7144",
       "publication_view": false
     },
     {
@@ -779,6 +779,27 @@
       "publication_view": false
     },
     {
+      "path": "data/releases/telltale-public-v1/model.json",
+      "bytes": 542,
+      "original_sha256": "37f7fc6fcc7a47476400cb9f486e4d3b0f43f1d6c1f6ffa9db504da21616752a",
+      "sha256": "37f7fc6fcc7a47476400cb9f486e4d3b0f43f1d6c1f6ffa9db504da21616752a",
+      "publication_view": false
+    },
+    {
+      "path": "data/releases/telltale-public-v1/site.json",
+      "bytes": 1600,
+      "original_sha256": "ceb31f98d18eac25d3e57ed7c6aab84de79131fbc7481a72c046da1a426614a1",
+      "sha256": "ceb31f98d18eac25d3e57ed7c6aab84de79131fbc7481a72c046da1a426614a1",
+      "publication_view": false
+    },
+    {
+      "path": "data/releases/telltale-public-v1/source-history-scan.json",
+      "bytes": 289,
+      "original_sha256": "60f25f473529d75e5da210480571a058dd66d78ec153691f933ab121f70db08e",
+      "sha256": "60f25f473529d75e5da210480571a058dd66d78ec153691f933ab121f70db08e",
+      "publication_view": false
+    },
+    {
       "path": "data/releases/telltale-research-use-v1/hf-card-update.json",
       "bytes": 607,
       "original_sha256": "d4a3caa7ae0ce9b94485c174df6cfb73ddfcecdb7785c3e3a669dcf675ae1895",
@@ -1466,9 +1487,9 @@
     },
     {
       "path": "docs/WORK-RECORD.md",
-      "bytes": 9673,
-      "original_sha256": "bf6b49d7e694a7596a1eb921e130e3ff1aa09dee796ce82cc0d6c1fc6db96a1d",
-      "sha256": "bf6b49d7e694a7596a1eb921e130e3ff1aa09dee796ce82cc0d6c1fc6db96a1d",
+      "bytes": 10809,
+      "original_sha256": "a776de8dd7ae71b7a3eca9aa701342a4d25087c87245fd60ffcfe9cdb78b7d04",
+      "sha256": "a776de8dd7ae71b7a3eca9aa701342a4d25087c87245fd60ffcfe9cdb78b7d04",
       "publication_view": false
     },
     {

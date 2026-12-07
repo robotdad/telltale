@@ -1,0 +1,48 @@
+{
+  "website": "https://robotdad.github.io/telltale/",
+  "anonymous_https_access": true,
+  "live_assets": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "f3077b0be18716c547c373ef030e8b7e5a55f2c4c6cb4c35bb0dd04c59172952",
+      "matches_reviewed_source": true
+    },
+    {
+      "file": "style.css",
+      "status": 200,
+      "sha256": "f591efb1c7e711cd6a68d2b9b058430b739798d8ca147760375f0d3109850fe8",
+      "matches_reviewed_source": true
+    },
+    {
+      "file": "site.js",
+      "status": 200,
+      "sha256": "47bb4fc9377d541664bec1a2b1393c7e8698f9392ae3a19089bf7c8fb9b449a1",
+      "matches_reviewed_source": true
+    },
+    {
+      "file": "assets/telltale.svg",
+      "status": 200,
+      "sha256": "9cae0d7a7ea2448b7f7e93c6309af5a808a25b28039df5c09e474e049d9c5196",
+      "matches_reviewed_source": true
+    },
+    {
+      "file": "assets/mark.svg",
+      "status": 200,
+      "sha256": "2e6e028974a34543716dff146c43e276301946d298c4d05151cad9fa6e38f89b",
+      "matches_reviewed_source": true
+    }
+  ],
+  "pages_branch": "gh-pages",
+  "pages_commit": "ee14e39921e24aa71bc2689a69f5059b2fe28c23",
+  "source_commit": "64a71efc2816590da05b9acdc87e7b8dd3c00380",
+  "desktop_and_mobile_preview_checked": true,
+  "snippet_tabs_keyboard_navigation_checked": true,
+  "copy_feedback_checked": true,
+  "illustration_explicitly_unscored": true,
+  "research_limits_prominent": true,
+  "hosted_inference_or_text_upload": false,
+  "github_and_model_public": true,
+  "live_browser_check": "passed",
+  "live_console_errors": []
+}

@@ -1,0 +1,7 @@
+{
+  "main_text_blobs_scanned": 509,
+  "private_findings": [],
+  "reviewed_historical_dependency_version_matches": 2,
+  "scope": "Clean distribution main history only; original working repository never pushed.",
+  "reviewed_main_commit": "64a71efc2816590da05b9acdc87e7b8dd3c00380"
+}

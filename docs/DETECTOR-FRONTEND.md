@@ -1,5 +1,10 @@
 # Telltale writing laboratory
 
+A research-use notice appears above the input/result panels. Training and evaluation
+used limited data; outputs are not authorship proof or a basis for grading, discipline,
+literary authentication or other formal decisions. The notice changes presentation
+only, without changing scores, cutoffs or highlights.
+
 The completed backend/API/UI audit (retained study record; outside this distribution)
 records the current fixes and evidence. Editing text or settings invalidates prior
 results. Starting work hides the prior judgement and locks controls; failures keep

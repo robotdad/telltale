@@ -1,5 +1,9 @@
 # Agent runbook: install and serve Telltale
 
+Keep the research/education notice visible. Do not present model judgments as
+authorship proof or for grading, discipline, literary authentication or other formal
+decisions. Limited study results are not a production-accuracy guarantee.
+
 Use this runbook when asked to install, run or deploy the app. The default task is
 inference with the published model, not study reproduction. Follow QUICKSTART.md
 and DEPLOYMENT.md. Do not run acquisition, generation, training, calibration or

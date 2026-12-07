@@ -6,3 +6,5 @@
 :root{--ink:#111d30;--muted:#66707c;--paper:#fff9f0;--accent:#203b5c;--white:#fffefa;--line:#deded8}
 .brand-logo{display:block;width:228px;height:60px;object-fit:contain}.brand{gap:0}.brand-sub{margin-left:20px}.primary:hover:not(:disabled){background:#142940}
 @media(max-width:440px){.brand-logo{width:185px;height:49px}.topbar{gap:12px}.environment{white-space:nowrap}}
+
+.research-notice{margin:0 0 24px;padding:16px 20px;border:1px solid var(--line);border-left:3px solid var(--ink);border-radius:8px;background:var(--white);color:var(--ink);font-size:13px;line-height:1.6}.research-notice strong{font-weight:650}

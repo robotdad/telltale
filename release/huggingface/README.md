@@ -22,6 +22,18 @@ model-index:
 
 ![Telltale](telltale.png)
 
+**For research and education only.** This experimental model was trained and
+evaluated on a limited collection of English writing. Results may not generalize
+beyond the authors, genres, generators and writing conditions studied. It can
+falsely flag human writing and miss AI writing. Scores and highlights are research
+signals, not proof of authorship or calibrated probabilities.
+
+Do not use it to grade or discipline students, determine academic misconduct,
+authenticate literary provenance, or make publication, employment or other formal
+decisions about people or their work. Reported results describe this study;
+they are not independently validated production accuracy or a guarantee of reliable
+detection in real-world use.
+
 **Tools for studying human and AI writing.** A fine-tuned Ettin 400M encoder with
 a direct two-class linear token head for provenance-evidence detection in English
 human, generated and mixed passages. This release contains the mixed-training C epoch 1
@@ -252,8 +264,10 @@ into copying-cleared span claims. This release adds no new detector evaluation.
 
 ## Intended use and limits
 
-Research, exploratory writing diagnostics and comparing revisions. Treat this as
-evidence for investigation, not proof of authorship or grounds for penalties.
+Research, education, exploratory writing diagnostics and comparing revisions.
+Do not use the model for formal authorship determinations or decisions about people
+or their work, including grading, discipline, misconduct proceedings, literary
+authentication, publication acceptance or employment assessment.
 The corpus is limited, largely postwar English with historical poetry/letters,
 and genre/source/pretraining overlap may affect results. New models, paraphrases,
 translation, editing and adversarial writing are not comprehensively validated.

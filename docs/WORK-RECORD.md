@@ -99,3 +99,19 @@ all inference, weight and tokenizer bytes remain unchanged. Downloaded card/mani
 hashes and weight identity were checked, and private visibility retained. The
 quickstart deliberately pins the original inference-tested revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f.
 The clean receipt is data/releases/telltale-fresh-deployment-v1/hf-card-update.json.
+
+## Research-use limits and repository navigation
+
+README no longer lists deliberately excluded historical or working directories or
+local-history release instructions. Its project map describes the distributed tree.
+A prominent research/education notice now leads README and the model card, with a
+short version above the app's analysis panels and matching user/agent guidance.
+Training and evaluation used limited English data; judgments may not generalize,
+can falsely flag human writing or miss generated writing, and are not authorship
+proof or a production-accuracy guarantee. Formal grading, discipline, misconduct,
+literary authentication and other decisions about people/work are outside intended use.
+
+Fifteen focused Python checks and five frontend JavaScript checks passed. A local
+browser preview with a test backend verified the notice is visible above both panels.
+No model inference or scientific policy changed. The existing deployed service was
+not changed by this documentation/presentation update.

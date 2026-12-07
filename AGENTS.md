@@ -6,9 +6,13 @@ do not acquire a corpus, generate text or train merely to run the app.
 For research/data changes, read docs/SOURCE-MAP.md, docs/DATA-PROVENANCE.md and
 docs/REPRODUCING.md. docs/RELEASE-REVIEW.md records publication preparation.
 Use `python -m prose_detector GROUP COMMAND`; new code belongs in the package,
-not root-level one-off scripts. Historical instructions are preserved in
-docs/history/release-preparation-2026-12-07/AGENTS.md and the work record.
-They describe past authorizations/states and do not override this current guide.
+not root-level one-off scripts. The work record records completed experiments.
+
+Describe Telltale as an experimental research/education tool trained and evaluated
+on limited data. Keep the research-use notice prominent in README, model card and
+app. Do not promise production-grade accuracy, zero human false flags or reliable
+authorship proof. Do not position judgments for grading/discipline, misconduct,
+literary authentication or other formal decisions about people or their work.
 
 ## Brand
 

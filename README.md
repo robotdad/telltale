@@ -4,7 +4,19 @@
 
 Tools for studying human and AI writing.
 
-Telltale detects AI-writing evidence in human, generated and mixed documents,
+**For research and education only.** Telltale is an experimental model trained
+and evaluated on a limited collection of English writing. Results may not
+generalize beyond the authors, genres, generators and writing conditions studied.
+It can falsely flag human writing and miss AI writing. Scores and highlights are
+research signals, not proof of authorship or calibrated probabilities.
+
+Do not use Telltale to grade or discipline students, determine academic misconduct,
+authenticate literary provenance, or make publication, employment or other formal
+decisions about people or their work. Reported results describe this study;
+they are not independently validated production accuracy or a guarantee of reliable
+detection in real-world use.
+
+Telltale explores AI-writing evidence in human, generated and mixed documents,
 with an overall judgement and text highlights. It runs locally through a web app
 and API using the trained **Ettin C, epoch 1** model.
 
@@ -58,12 +70,9 @@ use the [release maintenance guide](docs/HUGGING-FACE-RELEASE.md).
 | configs/ | Study settings, registries and historical environment records |
 | datasets/generated/briefs/ | Exact independent generation briefs, grouped by genre |
 | data/collections/ | Frozen membership, source coordinates, hashes and split records; no human bodies |
-| data/experiments/ | Recorded metrics, protocols, error IDs and run receipts |
+| data/experiments/ | Selected numeric evaluation results and protocols |
 | docs/public/ | Clean public-facing reports rebuilt without source text |
-| docs/research/, docs/history/ | Private historical evidence; excluded from the source distribution |
 | scripts/windows/ | Copying-check helper and secure local key-entry helper |
-| local-data/ | Ignored human originals/excerpts, mixed documents, private reports, provider captures and caches |
-| release-staging/ | Ignored inventories and reviewed export candidates; never automatically published |
 
 Read the [source map](docs/SOURCE-MAP.md) and [provenance policy](docs/DATA-PROVENANCE.md)
 for rights and collection rules. Membership is fixed by
@@ -76,13 +85,11 @@ actual use is established by subsequent experiment manifests.
 Current generation recipes and exact prompts are in the
 [generation record](docs/GENERATION-RECORD.md) and
 [mixed collection record](docs/MIXED-COLLECTION-PLAN.md).
-The [roadmap](docs/DETECTOR-ROADMAP.md) and [work record](docs/WORK-RECORD.md) retain
-future work and execution history. Older claims that training has not started
-refer to their recorded date, not the current project.
+The [roadmap](docs/DETECTOR-ROADMAP.md) and [work record](docs/WORK-RECORD.md) record
+future work and completed experiments.
 
 Human text is not redistributed. Synthetic material requires complete provenance
 and a copying/publication check. Mixed exports contain only reviewed AI spans,
 human source references/coordinates and reconstruction recipes. Source-bearing
-reports remain private; publish newly generated clean reports instead. MIT is selected for Telltale original code/model contributions; upstream source
-material retains its own terms. This local Git history is not an
-approved public release; publication remains a separate user decision.
+reports are not distributed. MIT covers Telltale original code/model contributions;
+upstream source material retains its own terms.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "9878c82fe06a873d86d3a22fefa4232e2a1a228a",
+  "source_commit": "ab223e3e6425c207f0ca6f1a2fa0bd4f70beba82",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
@@ -24,9 +24,9 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 9926,
-      "original_sha256": "daaf6bf04dcfe4ffdd905828bba2de4753e14c32b61f1f70aa6c274d047c3a01",
-      "sha256": "daaf6bf04dcfe4ffdd905828bba2de4753e14c32b61f1f70aa6c274d047c3a01",
+      "bytes": 10186,
+      "original_sha256": "170f11fe6eb2c045720b3086643225aa5c69d9f0d500071c1fdb3174724ca796",
+      "sha256": "170f11fe6eb2c045720b3086643225aa5c69d9f0d500071c1fdb3174724ca796",
       "publication_view": false
     },
     {
@@ -38,9 +38,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 5206,
-      "original_sha256": "f864974462be8cc6d7e3ed491c11f463dcea070d24f793f7c81e36555f038306",
-      "sha256": "f864974462be8cc6d7e3ed491c11f463dcea070d24f793f7c81e36555f038306",
+      "bytes": 5380,
+      "original_sha256": "a04574cd7e9e04ea25b508246ae9a4acf8f73151d8e39faf4b7f3bab2d492dba",
+      "sha256": "a04574cd7e9e04ea25b508246ae9a4acf8f73151d8e39faf4b7f3bab2d492dba",
       "publication_view": false
     },
     {
@@ -1291,9 +1291,9 @@
     },
     {
       "path": "docs/AGENT-DEPLOYMENT.md",
-      "bytes": 3115,
-      "original_sha256": "f39fe8c6e26499c20a1c6fd5a814a918bf5f602c93d2667b0cd0296ffce05f13",
-      "sha256": "f39fe8c6e26499c20a1c6fd5a814a918bf5f602c93d2667b0cd0296ffce05f13",
+      "bytes": 3400,
+      "original_sha256": "7a91272e41a0fc9faa7874df4a3c8294cfa53221654297709f7661e24715d4ad",
+      "sha256": "7a91272e41a0fc9faa7874df4a3c8294cfa53221654297709f7661e24715d4ad",
       "publication_view": false
     },
     {
@@ -1326,9 +1326,9 @@
     },
     {
       "path": "docs/DETECTOR-FRONTEND.md",
-      "bytes": 6504,
-      "original_sha256": "a4bc0c09ff9b441cb11cb785bc5e9107b60fda48867e38d2690b12685d797937",
-      "sha256": "298d79586f56c6f35bb64a2b16918c47c6311d4d0cb47ec0521b621add5cde65",
+      "bytes": 6924,
+      "original_sha256": "3f546293c5617f011314866df849f0bebf054aa336c5d1534aeab68d29e9d7ab",
+      "sha256": "d5a3b59f26820cee73673c15fb9e4f98830550dad6446149d966702ac4c44f50",
       "publication_view": true
     },
     {
@@ -1417,9 +1417,9 @@
     },
     {
       "path": "docs/QUICKSTART.md",
-      "bytes": 7414,
-      "original_sha256": "39691bc1ff985c9678f8a34eaff7d11a19137243c3a8abcb8761fd4ef1d24499",
-      "sha256": "39691bc1ff985c9678f8a34eaff7d11a19137243c3a8abcb8761fd4ef1d24499",
+      "bytes": 7753,
+      "original_sha256": "803497639e5e8c525efda7a5ba21c94f55778443d6992776904f9ee58be0269c",
+      "sha256": "803497639e5e8c525efda7a5ba21c94f55778443d6992776904f9ee58be0269c",
       "publication_view": false
     },
     {
@@ -1452,9 +1452,9 @@
     },
     {
       "path": "docs/WORK-RECORD.md",
-      "bytes": 7216,
-      "original_sha256": "0307daeb7b81894e21848e5fb251d79378547c34af093eb7324d59a1c25f871e",
-      "sha256": "0307daeb7b81894e21848e5fb251d79378547c34af093eb7324d59a1c25f871e",
+      "bytes": 8250,
+      "original_sha256": "1264accb87559d40b9ff8d5791ca3c44d68330aa204f2699878098f54d5af9a7",
+      "sha256": "1264accb87559d40b9ff8d5791ca3c44d68330aa204f2699878098f54d5af9a7",
       "publication_view": false
     },
     {
@@ -1585,9 +1585,9 @@
     },
     {
       "path": "prose_detector/backend/web/app.css",
-      "bytes": 8343,
-      "original_sha256": "383113d1540c04854f1edf0a53a613f7f2e7e2d83f07f269753236d2b1b4c632",
-      "sha256": "383113d1540c04854f1edf0a53a613f7f2e7e2d83f07f269753236d2b1b4c632",
+      "bytes": 8590,
+      "original_sha256": "7a2b0bac80731238e5b6442572bcbcfe588e5841bbcbbc176db4bc80e517dc27",
+      "sha256": "7a2b0bac80731238e5b6442572bcbcfe588e5841bbcbbc176db4bc80e517dc27",
       "publication_view": false
     },
     {
@@ -1599,9 +1599,9 @@
     },
     {
       "path": "prose_detector/backend/web/index.html",
-      "bytes": 4897,
-      "original_sha256": "87bb88a2a65c3d95d0410e32d4801d59d355919f5da28459d5996426e32c4d4c",
-      "sha256": "87bb88a2a65c3d95d0410e32d4801d59d355919f5da28459d5996426e32c4d4c",
+      "bytes": 5317,
+      "original_sha256": "2987c665e40cf20c46b20e748b44341c1d872c04d8b34469da85dd600538d738",
+      "sha256": "2987c665e40cf20c46b20e748b44341c1d872c04d8b34469da85dd600538d738",
       "publication_view": false
     },
     {
@@ -2810,9 +2810,9 @@
     },
     {
       "path": "release/huggingface/README.md",
-      "bytes": 14923,
-      "original_sha256": "99665bf20fb98ab044ec1549e9fb345ba28c4e697bf19d2970f57a9785e76323",
-      "sha256": "99665bf20fb98ab044ec1549e9fb345ba28c4e697bf19d2970f57a9785e76323",
+      "bytes": 15802,
+      "original_sha256": "0c8cd1ed6ceb4b015cce91153489c6a8a51cd5b5e402534848afd80c1809557e",
+      "sha256": "0c8cd1ed6ceb4b015cce91153489c6a8a51cd5b5e402534848afd80c1809557e",
       "publication_view": false
     },
     {

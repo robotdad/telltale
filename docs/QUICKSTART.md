@@ -1,5 +1,10 @@
 # Use Telltale
 
+**Research and education only.** Training and evaluation used limited data; human
+writing can be falsely flagged and AI writing missed. Do not use judgments for
+grading, discipline, literary authentication or other formal decisions about people
+or their work. See the [research-use limits](../README.md) before interpreting results.
+
 Download the trained [model weights and inference runtime on Hugging Face](https://huggingface.co/robotdad/telltale-ettin-400m-v1),
 install this app, and run it locally. No training corpus, provider API keys, text
 generation or retraining is needed. Text analysis runs on your machine.

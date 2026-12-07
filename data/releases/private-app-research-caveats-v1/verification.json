@@ -1,0 +1,37 @@
+{
+  "http_cases_identical": 10,
+  "uncached_cases_identical": 10,
+  "cold_service_inference_passed": true,
+  "same_checkpoint_sha256": "1a0a5988660f785a0b1cbc5815c56810e69fb491d9ffda107c04d6bd8accc051",
+  "same_cutoff": 0.999836535297546,
+  "all_backend_and_registry_bytes_unchanged": true,
+  "changed_files": {
+    "prose_detector/backend/web/index.html": {
+      "before": "87bb88a2a65c3d95d0410e32d4801d59d355919f5da28459d5996426e32c4d4c",
+      "after": "2987c665e40cf20c46b20e748b44341c1d872c04d8b34469da85dd600538d738"
+    },
+    "prose_detector/backend/web/app.css": {
+      "before": "383113d1540c04854f1edf0a53a613f7f2e7e2d83f07f269753236d2b1b4c632",
+      "after": "7a2b0bac80731238e5b6442572bcbcfe588e5841bbcbbc176db4bc80e517dc27"
+    }
+  },
+  "research_caveat_served": true,
+  "runtime_and_unit_unchanged": true,
+  "original_five_models_retained": true,
+  "score_settings_and_highlights_equal": true,
+  "user_text_published": false,
+  "unchanged_original_files": 198,
+  "administrative_metadata_changed": [
+    "previous-release.txt"
+  ],
+  "administrative_metadata_added": [
+    "PRESENTATION-RELEASE.json"
+  ],
+  "authenticated_browser_caveat_verified": true,
+  "authenticated_browser_input_and_highlights_verified": true,
+  "anonymous_app_and_api_denied": true,
+  "anonymous_status": 401,
+  "presentation_source_commit": "a5081e0bb7aac0112cbf084b92428e9bf6aa798c",
+  "deployment_kind": "presentation_only_composite",
+  "headline_policy_changed": false
+}

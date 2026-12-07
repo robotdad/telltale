@@ -141,3 +141,10 @@ model metadata and pinned-weight access passed. Keep the reviewed public boundar
 and use docs/PAGES.md for static updates. data/releases/telltale-public-v1/ records
 release checks. Model inference is unchanged; private corpora, operator data and
 the existing detector service were not made public by this release.
+
+The user subsequently authorized the private app's research-caveat deployment.
+It is verified as presentation-only: HTML/CSS changed, backend/model/configuration
+and cutoff retained, ten HTTP and ten uncached checks identical, anonymous denial
+preserved. See docs/DEPLOYMENT.md and data/releases/private-app-research-caveats-v1/.
+The sparse-signal headline review is a proposal, not an implemented policy change.
+Do not silently replace the raw any-evidence API flag or retune on that user case.

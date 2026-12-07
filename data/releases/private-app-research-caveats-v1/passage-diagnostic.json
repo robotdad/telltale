@@ -1,0 +1,18 @@
+{
+  "input_sha256": "fb243b8c21098a37facb9d1d156931c463078303759b86bbf46a91ba8bdc24fc",
+  "input_text_published": false,
+  "input_representation": "visible prose; Markdown transport escapes not included",
+  "word_count": 364,
+  "scored_windows": 3,
+  "document_score": 0.9998644792143758,
+  "evidence_cutoff": 0.999836535297546,
+  "any_evidence_flag": true,
+  "marked_characters": 5,
+  "analyzed_characters": 2017,
+  "marked_fraction": 0.002478929102627665,
+  "highlight_spans": 2,
+  "existing_80_90_coverage_label": "Human",
+  "coverage_label_is_authorship_proof": false,
+  "headline_policy_changed": false,
+  "model_training_membership_changed": false
+}

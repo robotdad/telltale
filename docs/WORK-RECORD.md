@@ -155,3 +155,25 @@ browser rendering and console checks passed; user/agent guides, results and lice
 are anonymously accessible. data/releases/telltale-public-v1/ records delivery and
 site checks. Temporary local previews were stopped; no private corpus, operational
 configuration or detector service was exposed, and no training/generation occurred.
+
+## Private app research-caveat deployment and sparse-signal review
+
+The user explicitly authorized updating the private app and checking the supplied
+passage. A presentation-only composite release replaced only the HTML/CSS notice;
+backend, registry, checkpoint, cutoff, runtime, unit and private gateway stayed
+unchanged. Ten pre/post API cases and ten fresh uncached cases matched exactly.
+A new cold-service inference passed. The authenticated browser displayed the caveat
+and the same passage result; anonymous app/API requests returned 401. The previous
+release remains available for rollback. No source text was published or admitted
+into training. Deployment and numeric diagnostics are in
+data/releases/private-app-research-caveats-v1/.
+
+The supplied visible-text input was 364 words over three windows. Five of 2,017
+characters crossed the cutoff, displayed as 0.2%. The any-evidence flag was true;
+the existing optional 80%/90% coverage rule returned Human, which is not authorship
+proof. Both the raw input representations and word-level responses remain private.
+The user challenged the categorical headline. Pangram's current document/segment
+reporting was reviewed from its 4/4.1 model cards and reporting guide; no user text
+was sent there. docs/RESULT-PRESENTATION-REVIEW.md records a proposed low-evidence
+summary and expandable diagnostics. No headline-policy change was included in this
+controlled deployment, and no model recalibration/training occurred.

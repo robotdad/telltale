@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "d194e81a913a99a7188e73c08762ed4f1d21f723",
+  "source_commit": "dda95836f5caf49830782e95ec75fee827117359",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
@@ -24,9 +24,9 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 9880,
-      "original_sha256": "d1be8894510bf7c9add4413549c7f1099dff77d684af557c739396006eda7144",
-      "sha256": "d1be8894510bf7c9add4413549c7f1099dff77d684af557c739396006eda7144",
+      "bytes": 10384,
+      "original_sha256": "4d3dee3fbdf55905ee5ef4ec2fbf3df1956c9da70801be23c667f145fd1b44d0",
+      "sha256": "4d3dee3fbdf55905ee5ef4ec2fbf3df1956c9da70801be23c667f145fd1b44d0",
       "publication_view": false
     },
     {
@@ -709,6 +709,20 @@
       "publication_view": false
     },
     {
+      "path": "data/releases/private-app-research-caveats-v1/passage-diagnostic.json",
+      "bytes": 655,
+      "original_sha256": "2001a09078960a28e7fc5bace657403cbd6b21b9db3c88673a1d8a3a33d002c9",
+      "sha256": "2001a09078960a28e7fc5bace657403cbd6b21b9db3c88673a1d8a3a33d002c9",
+      "publication_view": false
+    },
+    {
+      "path": "data/releases/private-app-research-caveats-v1/verification.json",
+      "bytes": 1468,
+      "original_sha256": "9b8140ce4302c4ee9d1c44973685ae5d16629f2cd5190218a23dadb13c4d1545",
+      "sha256": "9b8140ce4302c4ee9d1c44973685ae5d16629f2cd5190218a23dadb13c4d1545",
+      "publication_view": false
+    },
+    {
       "path": "data/releases/telltale-ettin-400m-v1-rc2/environment.json",
       "bytes": 155,
       "original_sha256": "c2be30fb21880183f9e4e14d196d60f33a08ce09060877818365616a18f191ce",
@@ -1340,9 +1354,9 @@
     },
     {
       "path": "docs/DEPLOYMENT.md",
-      "bytes": 4938,
-      "original_sha256": "105ee2b6835194cc16ff58a6cdeefee95a025ec5a0264dc58d2a988e2ab9f159",
-      "sha256": "105ee2b6835194cc16ff58a6cdeefee95a025ec5a0264dc58d2a988e2ab9f159",
+      "bytes": 6021,
+      "original_sha256": "9a53aea04f98f46c8887125428c448a0db33dad012f8d7170fe20d67884165e4",
+      "sha256": "9a53aea04f98f46c8887125428c448a0db33dad012f8d7170fe20d67884165e4",
       "publication_view": false
     },
     {
@@ -1472,6 +1486,13 @@
       "publication_view": false
     },
     {
+      "path": "docs/RESULT-PRESENTATION-REVIEW.md",
+      "bytes": 3328,
+      "original_sha256": "5e492e93e146f218be95ed3a574d6250bb611e09bbec37549259b04942767eea",
+      "sha256": "5e492e93e146f218be95ed3a574d6250bb611e09bbec37549259b04942767eea",
+      "publication_view": false
+    },
+    {
       "path": "docs/SOURCE-MAP.md",
       "bytes": 9786,
       "original_sha256": "ce0ec546c4a414f31dac63ca31f7e8c20fe510b3965850ca30e781577a7a414c",
@@ -1487,9 +1508,9 @@
     },
     {
       "path": "docs/WORK-RECORD.md",
-      "bytes": 10809,
-      "original_sha256": "a776de8dd7ae71b7a3eca9aa701342a4d25087c87245fd60ffcfe9cdb78b7d04",
-      "sha256": "a776de8dd7ae71b7a3eca9aa701342a4d25087c87245fd60ffcfe9cdb78b7d04",
+      "bytes": 12307,
+      "original_sha256": "cac2e396c7df1a1d29f76b9ba577bd9ea6c15749eb08b37866f90ad1c088699c",
+      "sha256": "cac2e396c7df1a1d29f76b9ba577bd9ea6c15749eb08b37866f90ad1c088699c",
       "publication_view": false
     },
     {

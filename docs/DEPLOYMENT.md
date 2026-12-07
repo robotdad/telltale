@@ -75,6 +75,24 @@ The SVG source and naming rules are in BRAND.md. API/window/highlight semantics 
 in DETECTOR-BACKEND.md. Model distribution and versioning are in HUGGING-FACE-RELEASE.md.
 Private operation history is retained outside publication copies.
 
+## Verified presentation-only update
+
+The private application received the research-use HTML/CSS notice without replacing
+its backend or model. A composite release retained the prior application files,
+service configuration, private registry, checkpoint and numerical policy, and
+recorded the separate source revision for the two presentation files. Its prior
+release remains available for rollback.
+
+Ten API cases matched exactly before and after. The same ten also matched in fresh
+uncached inference, and a new cold-service request loaded and scored successfully.
+Authenticated browser checks verified the notice, text input and highlights.
+Anonymous requests to the app and API were denied. The
+[metadata-only receipt](../data/releases/private-app-research-caveats-v1/verification.json)
+records component hashes and verification, without operational paths or input text.
+The current any-evidence headline was preserved; the
+[reporting review](RESULT-PRESENTATION-REVIEW.md) describes its sparse-signal problem
+and a proposed summary/details split, which is not yet implemented.
+
 ## Python development headers on a shared host
 
 The initial PyTorch/Triton kernel compilation needs a C compiler and matching

@@ -142,6 +142,6 @@ Consumer deployment now uses docs/QUICKSTART.md and docs/AGENT-DEPLOYMENT.md wit
 backend api --model-dir, preserving the bundled scoring policy. A fresh DGX Spark
 install and real GPU/browser check passed; matching Python development headers
 are required for first-use Triton compilation. See docs/public/FRESH-DEPLOYMENT.md.
-The latest private HF documentation revision is 9efc906ac4d637a16848942b17f900e7de9cfd09;
+The latest private HF documentation revision is e8fb5ed81dc4077084e7742dfd780ea93542e1f0;
 weights/inference are unchanged and the quickstart keeps the tested revision 92a91f7.
 Public visibility remains unauthorized. The existing application was not replaced.

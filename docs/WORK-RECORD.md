@@ -115,3 +115,9 @@ Fifteen focused Python checks and five frontend JavaScript checks passed. A loca
 browser preview with a test backend verified the notice is visible above both panels.
 No model inference or scientific policy changed. The existing deployed service was
 not changed by this documentation/presentation update.
+
+HF card revision e8fb5ed81dc4077084e7742dfd780ea93542e1f0 now leads with the
+limited-data research/education notice. Only README.md and its integrity manifest
+changed; all inference and weight bytes are retained. Downloaded metadata hashes,
+weight identity and private visibility were verified. The receipt is
+data/releases/telltale-research-use-v1/hf-card-update.json.

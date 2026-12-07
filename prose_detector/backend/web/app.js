@@ -15,11 +15,28 @@ function analysisScope(result,nominal) {
   return `${nominal}-word windows · ${result.windows.length} windows · ${result.scored_words} words scored`;
 }
 
+function coveragePercent(value) {
+  if (value == null || !Number.isFinite(value)) return '—';
+  const pct=100*value;
+  if (pct>0 && pct<.01) return '<0.01%';
+  return `${Number(pct.toFixed(2))}%`;
+}
+
 function evidenceHeadline(result) {
-  if (result.status !== 'scored' || result.flagged == null) return {label:'Not scored',detail:'There is not enough supported text for a detector judgement.',kind:'unscored'};
-  if (result.flagged) return {label:'AI detected',detail:'AI evidence crossed the detector cutoff. The highlights below show where; their coverage is not the probability that this text is AI.',kind:'ai'};
-  if (!result.document_classification?.complete) return {label:'Incomplete analysis',detail:'The detector did not cover the entire text. No whole-document judgement is available.',kind:'unscored'};
-  return {label:'No AI detected',detail:'No AI evidence crossed the detector cutoff. This does not establish human authorship.',kind:'no-ai'};
+  if (result.status !== 'scored' || result.flagged == null) return {label:'Not scored',detail:'There is not enough supported text for a document summary.',kind:'unscored'};
+  const summary=result.document_classification;
+  if (!summary?.complete) return {label:'Incomplete analysis',detail:'The detector did not cover the entire text. No whole-document summary is available.',kind:'unscored'};
+  const fraction=summary.ai_highlight_fraction;
+  if (!Number.isFinite(fraction) || fraction<0 || fraction>1) return {label:'Summary unavailable',detail:'Valid highlighted coverage was not returned.',kind:'unscored'};
+  const policy=summary.policy || {ai_minimum_fraction:.8,human_minimum_unhighlighted_fraction:.9};
+  const total=summary.analyzed_characters || 1;
+  const marked=summary.highlighted_characters ?? fraction*total;
+  let label,kind;
+  if (marked===0) {label='No AI-like evidence';kind='no-ai';}
+  else if (marked>=policy.ai_minimum_fraction*total) {label='Widespread AI-like evidence';kind='widespread';}
+  else if (total-marked>=policy.human_minimum_unhighlighted_fraction*total) {label='Low AI-like evidence';kind='low';}
+  else {label='Some AI-like evidence';kind='some';}
+  return {label,kind,detail:`${coveragePercent(fraction)} of analyzed text marked. This measures detector evidence, not authorship probability.`};
 }
 
 function highlightChunks(text, highlights) {
@@ -45,7 +62,7 @@ function highlightChunks(text, highlights) {
   return chunks;
 }
 
-if (typeof module !== 'undefined') module.exports={wordCount,highlightChunks,evidenceHeadline,apiError,analysisScope};
+if (typeof module !== 'undefined') module.exports={wordCount,highlightChunks,evidenceHeadline,coveragePercent,apiError,analysisScope};
 
 if (typeof document !== 'undefined') {
   const $ = id => document.getElementById(id);
@@ -83,31 +100,38 @@ if (typeof document !== 'undefined') {
     for (const tab of $('result-tabs').children) { const active=tab.dataset.key===key;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1; }
     container.setAttribute('role','tabpanel');container.setAttribute('aria-labelledby',`tab-${key}`);
     const body=node('div',undefined,'result-content');
-    body.append(node('p',key,'model-id'));
     const headline=evidenceHeadline(result),judgement=node('div',undefined,`judgement judgement-${headline.kind}`);
-    judgement.append(node('p','DETECTOR JUDGEMENT','judgement-label'),node('h3',headline.label),node('p',headline.detail,'judgement-detail'));
+    judgement.append(node('p','DOCUMENT SUMMARY','judgement-label'),node('h3',headline.label),node('p',headline.detail,'judgement-detail'));
     body.append(judgement);
-    const summary=result.document_classification, stats=node('div',undefined,'stats');
-    const stat=(value,label)=>{ const el=node('div',undefined,'stat');el.append(node('strong',value),node('span',label));stats.append(el); };
-    stat(percent(summary.ai_highlight_fraction),'characters highlighted');
-    stat(percent(summary.analyzed_character_fraction),'analyzed coverage');
-    stat(String(result.highlights.length),'highlighted passages');body.append(stats);
-    let note;
-    if (result.status !== 'scored') note='This text is too short for the selected window. Use a longer passage, or explicitly enable exploratory short-text analysis.';
-    else if (!summary.complete) note='Analysis is incomplete. Unscored text is not evidence of human authorship.';
-    else if (result.flagged) note='Evidence crossed the cutoff. Highlights show where the model picked up a signal; they do not establish authorship.';
-    else note='No evidence crossed the cutoff. This does not establish human authorship.';
-    body.append(node('p',note,'result-note'));
-    if (summary.label) {
-      const label=node('p',undefined,'result-note');label.append(node('span',`Coverage category · ${summary.label}`,'label-tag'),document.createTextNode('Separate from the detection judgement. Unhighlighted text is not established human.'));body.append(label);
-    }
-    const legend=node('p',undefined,'result-note');legend.append(node('span','', 'swatch'),document.createTextNode(` Evidence ≥ ${result.threshold} · ${analysisScope(result,state.result.window_words)}`));body.append(legend);
+    body.append(node('p','An experimental research signal. It can falsely flag human writing and miss AI writing. Highlights locate model evidence; they do not explain its cause.','result-note'));
+    const details=node('details',undefined,'result-details');
+    details.append(node('summary','Details'));
+    const summary=result.document_classification;
+    const diagnostics=node('dl',undefined,'diagnostics');
+    const diagnostic=(label,value)=>diagnostics.append(node('dt',label),node('dd',String(value ?? 'Unavailable')));
+    diagnostic('Model / version',key);
+    diagnostic('Raw maximum evidence score',result.document_score);
+    diagnostic('Evidence cutoff',result.threshold);
+    diagnostic('Raw any-evidence flag',result.flagged);
+    diagnostic('Marked characters',`${summary.highlighted_characters} / ${summary.analyzed_characters} analyzed (${coveragePercent(summary.ai_highlight_fraction)})`);
+    diagnostic('Analyzed coverage',percent(summary.analyzed_character_fraction));
+    diagnostic('Highlighted passages',result.highlights.length);
+    diagnostic('Analysis scope',analysisScope(result,state.result.window_words));
+    const policy=summary.policy || {ai_minimum_fraction:.8,human_minimum_unhighlighted_fraction:.9};
+    diagnostic('Summary boundaries',`Widespread ≥ ${coveragePercent(policy.ai_minimum_fraction)} marked; low ≥ ${coveragePercent(policy.human_minimum_unhighlighted_fraction)} unmarked`);
+    if (summary.label) diagnostic('API coverage category',summary.label);
+    details.append(diagnostics,node('p','Raw scores are uncalibrated, not probabilities. The any-evidence flag can be true for a tiny marked span. Unmarked text is not established human.','result-note'));
+    body.append(details);
+    if (result.highlights.length) {
+    body.append(node('h4','Text with evidence highlights'));
     const reading=node('div',undefined,'reading');reading.setAttribute('aria-label','Submitted text with detector evidence highlighted');
     for (const chunk of highlightChunks(state.text,result.highlights)) {
       if (chunk.highlighted) { const mark=node('mark',chunk.text);mark.tabIndex=0;mark.title=`Uncalibrated evidence: ${chunk.score}`;reading.append(mark); }
       else reading.append(document.createTextNode(chunk.text));
     }
-    body.append(reading);container.append(body);
+    body.append(reading);
+    }
+    container.append(body);
   }
   function renderResults() {
     $('empty').hidden=true;$('results').hidden=false;$('result-tabs').replaceChildren();

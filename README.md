@@ -53,9 +53,10 @@ from your own browser.
 | Reconstruct data or rerun experiments | [Reproducing the study](docs/REPRODUCING.md) |
 | Inspect results and release scope | [Clean numeric results](docs/public/C-RESULTS.md), [source scope](docs/SOURCE-RELEASE.md) |
 
-An **AI detected** headline means evidence exceeded the selected checkpoint's
-cutoff. Scores are uncalibrated: they are not percent likelihood of AI. Highlighted
-coverage is the fraction of characters highlighted, not the true fraction written
+The app summarizes **AI-like evidence** by marked coverage, with raw scores,
+cutoff and the any-evidence flag under **Details**. Scores are uncalibrated: they
+are not percent likelihood of AI. Highlighted coverage is the fraction of characters
+highlighted, not the true fraction written
 by AI. Short inputs can be unsupported; batch/padding affects some BF16 scores
 and highlight boundaries. The retained C cutoff is `0.999836535297546`.
 

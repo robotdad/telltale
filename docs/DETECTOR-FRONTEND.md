@@ -26,8 +26,15 @@ at their recorded prose-focused operating points, plus the original Ettin/Gemma
 200-word heads at their original 0.5 cutoffs. These are independent experiments,
 not an ensemble or a changed global detector default. Exact IDs remain visible.
 
-The main readout is highlighted-character coverage, analyzed-character coverage
-and the original text with exact highlights. Unicode/UTF-16 offsets preserve emoji,
+The main readout summarizes highlighted-character coverage as no, low, some or
+widespread AI-like evidence. With default boundaries, low means at least 90%
+unmarked and widespread means at least 80% marked. These are coverage summaries,
+not authorship probabilities. Optional custom document-policy boundaries also
+control the summary. Unsupported or incomplete analysis receives no document verdict.
+
+Collapsed Details contains model/version, raw maximum score, cutoff, raw
+any-evidence flag, coverage and scope. Text with exact highlights is visible below
+Details by default when highlights exist; the text panel is omitted otherwise. Unicode/UTF-16 offsets preserve emoji,
 combining marks and text layout. Source text is inserted as text nodes, never
 interpreted as HTML or Markdown. The response is associated with its submitted
 text snapshot; editing the input marks previous results stale.

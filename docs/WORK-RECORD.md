@@ -174,6 +174,21 @@ the existing optional 80%/90% coverage rule returned Human, which is not authors
 proof. Both the raw input representations and word-level responses remain private.
 The user challenged the categorical headline. Pangram's current document/segment
 reporting was reviewed from its 4/4.1 model cards and reporting guide; no user text
-was sent there. docs/RESULT-PRESENTATION-REVIEW.md records a proposed low-evidence
-summary and expandable diagnostics. No headline-policy change was included in this
-controlled deployment, and no model recalibration/training occurred.
+was sent there. No headline-policy change was included in this controlled
+deployment, and no model recalibration/training occurred.
+
+## Coverage summary and expandable diagnostics
+
+The app summarizes marked coverage as no, low, some or widespread AI-like evidence,
+using the existing 80%/90% boundaries or explicit custom policy. Collapsed Details
+contains raw scores, cutoff, any-evidence flag, coverage and scope. Highlighted text
+is visible below Details when highlights exist; the text panel is omitted otherwise.
+Unsupported or incomplete analysis receives no whole-document summary.
+
+Detector code, checkpoint, cutoff, registry and input handling are unchanged.
+Sixteen before/after API cases, including two retained human, two AI and two mixed
+fixtures, matched exactly apart from timing/cache counters. Fresh inference passed;
+anonymous page/API access remained denied. Browser checks verified sparse and zero
+highlight cases, collapsed/expanded diagnostics, stale-result invalidation and
+unsupported input. Eleven Python and five Node tests passed. The superseded review
+document was removed. Private fixtures and operational receipts remain outside Git.

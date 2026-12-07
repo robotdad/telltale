@@ -89,9 +89,7 @@ Authenticated browser checks verified the notice, text input and highlights.
 Anonymous requests to the app and API were denied. The
 [metadata-only receipt](../data/releases/private-app-research-caveats-v1/verification.json)
 records component hashes and verification, without operational paths or input text.
-The current any-evidence headline was preserved; the
-[reporting review](RESULT-PRESENTATION-REVIEW.md) describes its sparse-signal problem
-and a proposed summary/details split, which is not yet implemented.
+The any-evidence headline was preserved in that deployment.
 
 ## Python development headers on a shared host
 

@@ -146,5 +146,8 @@ The user subsequently authorized the private app's research-caveat deployment.
 It is verified as presentation-only: HTML/CSS changed, backend/model/configuration
 and cutoff retained, ten HTTP and ten uncached checks identical, anonymous denial
 preserved. See docs/DEPLOYMENT.md and data/releases/private-app-research-caveats-v1/.
-The sparse-signal headline review is a proposal, not an implemented policy change.
-Do not silently replace the raw any-evidence API flag or retune on that user case.
+The user authorized a coverage-based result summary and expandable Details in the
+private app. Preserve raw API flags, detector, cutoff and inputs. Work locally while
+changes are in progress. Do not push or publish interim discussion, notes or changes.
+Push completed changes only when the work is finished and ready for release. Keep
+working notes in ignored local storage; do not create replacement review documents.

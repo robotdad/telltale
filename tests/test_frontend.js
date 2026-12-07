@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {highlightChunks,wordCount,evidenceHeadline,apiError,analysisScope}=require('../prose_detector/backend/web/app.js');
+const {highlightChunks,wordCount,evidenceHeadline,coveragePercent,apiError,analysisScope}=require('../prose_detector/backend/web/app.js');
 
 test('short-text scope is explicit and auth/busy errors are actionable',()=>{
   assert.match(analysisScope({status:'scored',scored_words:6,windows:[{kind:'whole_short'}]},200),/Exploratory short-text.*6 words/);
@@ -9,14 +9,22 @@ test('short-text scope is explicit and auth/busy errors are actionable',()=>{
   assert.match(apiError(503),/busy/);
 });
 
-test('AI headline uses presence flag independently of highlight fraction and coverage category',()=>{
-  const result={status:'scored',flagged:true,document_classification:{complete:true,ai_highlight_fraction:.112,label:'Mixed'}};
-  assert.equal(evidenceHeadline(result).label,'AI detected');
-  result.document_classification.ai_highlight_fraction=.01;result.document_classification.label='Human';
-  assert.equal(evidenceHeadline(result).label,'AI detected');
-  result.flagged=false;assert.equal(evidenceHeadline(result).label,'No AI detected');
-  result.document_classification.complete=false;assert.equal(evidenceHeadline(result).label,'Incomplete analysis');
+test('document summary uses coverage without changing the raw flag',()=>{
+  const result={status:'scored',flagged:true,document_classification:{complete:true,ai_highlight_fraction:5/2017,highlighted_characters:5,analyzed_characters:2017}};
+  assert.equal(evidenceHeadline(result).label,'Low AI-like evidence');
+  assert.match(evidenceHeadline(result).detail,/0.25% of analyzed text marked/);
+  assert.equal(result.flagged,true);
+  const d=result.document_classification;
+  for (const [marked,label] of [[0,'No'],[10,'Low'],[11,'Some'],[79,'Some'],[80,'Widespread'],[100,'Widespread']]) {
+    d.highlighted_characters=marked;d.analyzed_characters=100;d.ai_highlight_fraction=marked/100;
+    assert.ok(evidenceHeadline(result).label.startsWith(label));
+  }
+  d.policy={ai_minimum_fraction:.95,human_minimum_unhighlighted_fraction:.98};
+  d.highlighted_characters=90;d.ai_highlight_fraction=.9;
+  assert.equal(evidenceHeadline(result).kind,'some');
+  d.complete=false;assert.equal(evidenceHeadline(result).label,'Incomplete analysis');
   result.status='unsupported_length';result.flagged=null;assert.equal(evidenceHeadline(result).label,'Not scored');
+  assert.equal(coveragePercent(.000001),'<0.01%');
 });
 
 test('original text survives Unicode highlights, including browser UTF-16 offsets',()=>{

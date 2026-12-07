@@ -1,0 +1,16 @@
+{
+  "repository": "https://huggingface.co/robotdad/telltale-ettin-400m-v1",
+  "revision": "9efc906ac4d637a16848942b17f900e7de9cfd09",
+  "private": true,
+  "parent_revision": "92a91f789a1fc8a5aaab340b28bbbc4472d4a29f",
+  "updated_files": [
+    "README.md",
+    "export-manifest.json"
+  ],
+  "downloaded_metadata_hashes_verified": true,
+  "weights_sha256": "2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6",
+  "weights_unchanged": true,
+  "inference_files_unchanged": true,
+  "source_commit": "336f067904e893f3150c6fa1124fa07e99cda7e7",
+  "original_inference_revision_retained_in_quickstart": "92a91f789a1fc8a5aaab340b28bbbc4472d4a29f"
+}

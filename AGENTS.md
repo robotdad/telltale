@@ -133,3 +133,11 @@ data/releases/telltale-source-private-v1/verification.json. The source checkout
 is an allowlisted distribution with independent history, not a remote of this
 working repository. Future updates must preserve that boundary. Both source and
 model remain private; the user intends to review before a coordinated public release.
+
+Consumer deployment now uses docs/QUICKSTART.md and docs/AGENT-DEPLOYMENT.md with
+backend api --model-dir, preserving the bundled scoring policy. A fresh DGX Spark
+install and real GPU/browser check passed; matching Python development headers
+are required for first-use Triton compilation. See docs/public/FRESH-DEPLOYMENT.md.
+The latest private HF documentation revision is 9efc906ac4d637a16848942b17f900e7de9cfd09;
+weights/inference are unchanged and the quickstart keeps the tested revision 92a91f7.
+Public visibility remains unauthorized. The existing application was not replaced.

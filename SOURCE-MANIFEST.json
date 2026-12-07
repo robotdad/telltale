@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "0ffef0429ed838ab64b2a3daceac058763e734dc",
+  "source_commit": "9878c82fe06a873d86d3a22fefa4232e2a1a228a",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
@@ -24,9 +24,9 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 9331,
-      "original_sha256": "4241041e953bb555a24dccd39cb5c2ec67567c651b6c3a6c970ccbb725b144c3",
-      "sha256": "4241041e953bb555a24dccd39cb5c2ec67567c651b6c3a6c970ccbb725b144c3",
+      "bytes": 9926,
+      "original_sha256": "daaf6bf04dcfe4ffdd905828bba2de4753e14c32b61f1f70aa6c274d047c3a01",
+      "sha256": "daaf6bf04dcfe4ffdd905828bba2de4753e14c32b61f1f70aa6c274d047c3a01",
       "publication_view": false
     },
     {
@@ -765,6 +765,13 @@
       "publication_view": false
     },
     {
+      "path": "data/releases/telltale-fresh-deployment-v1/hf-card-update.json",
+      "bytes": 652,
+      "original_sha256": "9d91209650fb190cf48ebef30f5beb88efcbe00a43feee80d22def3860e5fd26",
+      "sha256": "9d91209650fb190cf48ebef30f5beb88efcbe00a43feee80d22def3860e5fd26",
+      "publication_view": false
+    },
+    {
       "path": "data/releases/telltale-fresh-deployment-v1/verification.json",
       "bytes": 1833,
       "original_sha256": "827f4384fe7d361185f1c987f628e6f5edcd5222bf666568a14bc25bb43ab06d",
@@ -1445,9 +1452,9 @@
     },
     {
       "path": "docs/WORK-RECORD.md",
-      "bytes": 6628,
-      "original_sha256": "b419e95b98f5ddac4d7f63362888f5f6ae6522298d14ae6a89e5fdec41c9c08b",
-      "sha256": "b419e95b98f5ddac4d7f63362888f5f6ae6522298d14ae6a89e5fdec41c9c08b",
+      "bytes": 7216,
+      "original_sha256": "0307daeb7b81894e21848e5fb251d79378547c34af093eb7324d59a1c25f871e",
+      "sha256": "0307daeb7b81894e21848e5fb251d79378547c34af093eb7324d59a1c25f871e",
       "publication_view": false
     },
     {

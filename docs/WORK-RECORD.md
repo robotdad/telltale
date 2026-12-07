@@ -91,3 +91,11 @@ score was reproduced exactly, short prose stayed unscored, browser highlights wo
 and the existing service process stayed healthy. Only the temporary server/tunnel
 were stopped. docs/public/FRESH-DEPLOYMENT.md and the metadata-only verification
 receipt record results; operational logs and machine paths stay private.
+
+The private Hugging Face card now links directly to the app quickstart, source
+repository and agent runbook. Documentation-only revision
+9efc906ac4d637a16848942b17f900e7de9cfd09 updated README.md and its export manifest;
+all inference, weight and tokenizer bytes remain unchanged. Downloaded card/manifest
+hashes and weight identity were checked, and private visibility retained. The
+quickstart deliberately pins the original inference-tested revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f.
+The clean receipt is data/releases/telltale-fresh-deployment-v1/hf-card-update.json.

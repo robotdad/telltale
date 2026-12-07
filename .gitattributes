@@ -71,3 +71,6 @@
 /prose_detector/training/token_c_common.py -text
 /prose_detector/training/token_c_runtime.py -text
 /deployment/** text eol=lf
+
+# Preserve every distributed file byte on all checkout platforms.
+* -text

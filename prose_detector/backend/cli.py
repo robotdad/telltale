@@ -11,16 +11,25 @@ from .service import DetectorBackend
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('action',choices=['models','analyze','serve'])
-    p.add_argument('--registry',type=Path,required=True)
+    source=p.add_mutually_exclusive_group(required=True)
+    source.add_argument('--registry',type=Path,help='Experiment registry for retained checkpoints')
+    source.add_argument('--model-dir',type=Path,help='Downloaded Telltale model bundle, including its standalone runtime')
     p.add_argument('--cache',type=Path)
     p.add_argument('--input',type=Path);p.add_argument('--output',type=Path)
     p.add_argument('--host',default='127.0.0.1');p.add_argument('--port',type=int,default=8087)
     p.add_argument('--allowed-origin',action='append',default=[],help='Exact authorized browser origin for a reverse proxy; repeat for multiple origins')
-    args=p.parse_args();registry=Registry.read(args.registry)
-    if args.action=='models':print(json.dumps([registry.public(k) for k in registry.models],indent=2));return
-    if args.cache:args.cache.parent.mkdir(parents=True,exist_ok=True)
-    backend=DetectorBackend(registry,args.cache)
+    args=p.parse_args()
+    if args.model_dir:
+        if args.cache:p.error('--cache is only supported with --registry; downloaded bundles use the retained cache-free runtime')
+        from .bundle import load_download
+        backend=load_download(args.model_dir)
+    else:
+        registry=Registry.read(args.registry)
+        if args.cache:args.cache.parent.mkdir(parents=True,exist_ok=True)
+        backend=DetectorBackend(registry,args.cache)
     try:
+        if args.action=='models':
+            print(json.dumps([backend.registry.public(k) for k in backend.registry.models],indent=2));return
         if args.action=='serve':
             from .http_api import serve
             serve(backend,args.host,args.port,args.allowed_origin);return

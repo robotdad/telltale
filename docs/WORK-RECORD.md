@@ -51,3 +51,25 @@ No private corpus, infrastructure details or credentials were uploaded. These ar
 delivery/integrity checks, not a fresh model-accuracy experiment. Public visibility
 is a separate user decision. The [metadata-only receipt](../data/releases/telltale-ettin-400m-v1-rc3/hub-download-verification.json)
 records the checks without operator locations or token information.
+
+## Private source delivery verification
+
+The clean source distribution is privately hosted at https://github.com/robotdad/telltale,
+verified at commit 4017613f6dee1e597f098139a8c07ca8fc057c5d. Its independent history
+contains two clean commits and none of the working repository's old history.
+A fresh ordinary clone verified all 456 tracked files against the distribution
+manifest and passed the infrastructure/credential scan. Frozen brief documents
+remain byte-identical. Human text, mixed human context, provider response bodies,
+private operations and papers were excluded.
+
+The exported tree ran 247 Python checks: 234 passed and 13 were explicitly skipped
+for unavailable historical records or optional dependencies. All five frontend
+checks passed. Wheel build, isolated installation/CLI and frozen human metadata
+verification passed. Windows credential tests now mock the environment mapping
+without clearing the native process environment. Distribution checkout attributes
+preserve file bytes on Windows and Unix. The model, cutoff and inference policy
+were not changed. Reproduction/data-release limits remain in SOURCE-RELEASE.md.
+
+The metadata-only receipt is data/releases/telltale-source-private-v1/verification.json.
+The source and model repositories remain private pending the owner's review and
+separate authorization to make both public.

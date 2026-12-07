@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/robotdad/telltale",
+  "visibility": "private",
+  "branch": "main",
+  "commit": "4017613f6dee1e597f098139a8c07ca8fc057c5d",
+  "source_commit": "6b698222df9f4071390213e29e536ba5c90fe08a",
+  "clean_history_commits": 2,
+  "original_working_history_included": false,
+  "remote_file_count": 456,
+  "fresh_clone_payload_hashes_verified": true,
+  "privacy_scan_passed": true,
+  "human_text_included": false,
+  "synthetic_response_release_included": false,
+  "frozen_brief_documents_byte_identical": true,
+  "python_tests": {
+    "run": 247,
+    "passed": 234,
+    "skipped": 13,
+    "failed": 0
+  },
+  "frontend_tests": {
+    "run": 5,
+    "passed": 5
+  },
+  "wheel_build_and_isolated_install": true,
+  "cli_from_isolated_install": true,
+  "frozen_human_record_verification": true,
+  "public_release_authorized": false,
+  "model_repository_visibility_unchanged": "private",
+  "limitations_record": "docs/SOURCE-RELEASE.md"
+}

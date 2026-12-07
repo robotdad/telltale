@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "source_commit": "6b698222df9f4071390213e29e536ba5c90fe08a",
+  "source_commit": "c476db4c6a41b11b3df6bed45cf1bd864b9eb1ee",
   "history_included": false,
   "human_text_included": false,
   "synthetic_responses_included": false,
   "site_paths": "Generic /local/telltale paths are operator-configured examples, not qualified deployment profiles.",
   "frozen_evidence": "Original hashes are retained. Modified files are explicitly marked publication views, not original byte-identical receipts.",
-  "omitted_historical_links_rendered_as_plain_citations": 63,
+  "omitted_historical_links_rendered_as_plain_citations": 62,
   "files": [
     {
       "path": ".gitattributes",
@@ -24,9 +24,9 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 8504,
-      "original_sha256": "163b5daf626536c1bd729988a77a25547915af2f40339da6c0ae5cf550c9e75d",
-      "sha256": "163b5daf626536c1bd729988a77a25547915af2f40339da6c0ae5cf550c9e75d",
+      "bytes": 9331,
+      "original_sha256": "4241041e953bb555a24dccd39cb5c2ec67567c651b6c3a6c970ccbb725b144c3",
+      "sha256": "4241041e953bb555a24dccd39cb5c2ec67567c651b6c3a6c970ccbb725b144c3",
       "publication_view": false
     },
     {
@@ -38,10 +38,10 @@
     },
     {
       "path": "README.md",
-      "bytes": 4702,
-      "original_sha256": "d69e3f494272d80162b998c2940a1c91a8a86a2e39e19c96b0d5ae7b1c1e9fd4",
-      "sha256": "05ab43e776b7cf62031f24752acee402d6c86bb1e89daefb2348aaeaa258c0e9",
-      "publication_view": true
+      "bytes": 5071,
+      "original_sha256": "3f7a952ba605f5e6d49603d34ac9feb6f97bd962bf88067455acd7cb142b1a3d",
+      "sha256": "3f7a952ba605f5e6d49603d34ac9feb6f97bd962bf88067455acd7cb142b1a3d",
+      "publication_view": false
     },
     {
       "path": "assets/brand/telltale/telltale-horizontal.svg",
@@ -765,6 +765,13 @@
       "publication_view": false
     },
     {
+      "path": "data/releases/telltale-source-private-v1/verification.json",
+      "bytes": 1010,
+      "original_sha256": "31404c97d34251d3167e87379a3b1a8e22d2b7125c78aaf610f004c9267c6999",
+      "sha256": "31404c97d34251d3167e87379a3b1a8e22d2b7125c78aaf610f004c9267c6999",
+      "publication_view": false
+    },
+    {
       "path": "datasets/generated/README.md",
       "bytes": 2295,
       "original_sha256": "daaae6fc4511a90016d6313acb0a84f79da1ebadc1c88d3cf11bf0663d243b2f",
@@ -1269,6 +1276,13 @@
       "publication_view": false
     },
     {
+      "path": "docs/AGENT-DEPLOYMENT.md",
+      "bytes": 3068,
+      "original_sha256": "c4015122d0140a55c28c7e6b0682d9fd758f4a478c1c99ecb6e16272ba4d4fe1",
+      "sha256": "c4015122d0140a55c28c7e6b0682d9fd758f4a478c1c99ecb6e16272ba4d4fe1",
+      "publication_view": false
+    },
+    {
       "path": "docs/BRAND.md",
       "bytes": 1725,
       "original_sha256": "37cf48221bdeae149992a1adb78b3e7565e29dac134b7db01774e47ab4219baf",
@@ -1284,9 +1298,9 @@
     },
     {
       "path": "docs/DEPLOYMENT.md",
-      "bytes": 2474,
-      "original_sha256": "098848881f36539c847e0b2c55e718f08a00f1894fda5e65c9f0f8d12fa38759",
-      "sha256": "098848881f36539c847e0b2c55e718f08a00f1894fda5e65c9f0f8d12fa38759",
+      "bytes": 3625,
+      "original_sha256": "753973f78317cc91dc9c0f1e94feab695841e365f8124f0ff799042048167a45",
+      "sha256": "753973f78317cc91dc9c0f1e94feab695841e365f8124f0ff799042048167a45",
       "publication_view": false
     },
     {
@@ -1347,9 +1361,9 @@
     },
     {
       "path": "docs/HUGGING-FACE-RELEASE.md",
-      "bytes": 4272,
-      "original_sha256": "bf08e29e27739e72bf46bb15ce6e5bbe32e0e4a88c199166eb762883a1a9f07f",
-      "sha256": "bf08e29e27739e72bf46bb15ce6e5bbe32e0e4a88c199166eb762883a1a9f07f",
+      "bytes": 4435,
+      "original_sha256": "63ac4fbaabd58c2104eb309c341357c74b21aa37dd083e2321d331f53801012d",
+      "sha256": "63ac4fbaabd58c2104eb309c341357c74b21aa37dd083e2321d331f53801012d",
       "publication_view": false
     },
     {
@@ -1388,6 +1402,13 @@
       "publication_view": false
     },
     {
+      "path": "docs/QUICKSTART.md",
+      "bytes": 6716,
+      "original_sha256": "aba0306dfd293ebc2e258c20c843b2a0f0e876b24c25b084d64c8d728073fa61",
+      "sha256": "aba0306dfd293ebc2e258c20c843b2a0f0e876b24c25b084d64c8d728073fa61",
+      "publication_view": false
+    },
+    {
       "path": "docs/RELEASE-REVIEW.md",
       "bytes": 2628,
       "original_sha256": "d1c87f0f8db2049b041856669e78e37b9390a6ac4a953d0ef370cbe19ab7c857",
@@ -1396,9 +1417,9 @@
     },
     {
       "path": "docs/REPRODUCING.md",
-      "bytes": 12607,
-      "original_sha256": "8e364243cf215a0bc9e969de98ae9015fd1e9e969237dcc2d7dc640b639ff281",
-      "sha256": "8e364243cf215a0bc9e969de98ae9015fd1e9e969237dcc2d7dc640b639ff281",
+      "bytes": 12742,
+      "original_sha256": "aee2caf1d58b8262d2db28b3be25e0485dcbf760ea52c01b0c1e67b15cfb4cc8",
+      "sha256": "aee2caf1d58b8262d2db28b3be25e0485dcbf760ea52c01b0c1e67b15cfb4cc8",
       "publication_view": false
     },
     {
@@ -1417,9 +1438,9 @@
     },
     {
       "path": "docs/WORK-RECORD.md",
-      "bytes": 4002,
-      "original_sha256": "f05b85bf8d67e46dff411c7c3c3cb91bb7cd759d9564c89807e4361762b92abc",
-      "sha256": "f05b85bf8d67e46dff411c7c3c3cb91bb7cd759d9564c89807e4361762b92abc",
+      "bytes": 5435,
+      "original_sha256": "f0dc807763115f5ba563c772d52218dca4473f0419f8e2d63e7b24a186933365",
+      "sha256": "f0dc807763115f5ba563c772d52218dca4473f0419f8e2d63e7b24a186933365",
       "publication_view": false
     },
     {
@@ -1472,10 +1493,17 @@
       "publication_view": true
     },
     {
+      "path": "prose_detector/backend/bundle.py",
+      "bytes": 2158,
+      "original_sha256": "4bb1d6c080f3d42f69d83ccf157a351edc50e6e4da961b60bf1a98c0d773e1b9",
+      "sha256": "4bb1d6c080f3d42f69d83ccf157a351edc50e6e4da961b60bf1a98c0d773e1b9",
+      "publication_view": false
+    },
+    {
       "path": "prose_detector/backend/cli.py",
-      "bytes": 1677,
-      "original_sha256": "430140442c6436cc4b3b4c460f1e43e97d926a6d6fee9d3685b13f0d2405ec3e",
-      "sha256": "430140442c6436cc4b3b4c460f1e43e97d926a6d6fee9d3685b13f0d2405ec3e",
+      "bytes": 2201,
+      "original_sha256": "7b94306402deb7cb05f89d779cca1598ae7d7e7e3deecbd4c0879df59711ef26",
+      "sha256": "7b94306402deb7cb05f89d779cca1598ae7d7e7e3deecbd4c0879df59711ef26",
       "publication_view": false
     },
     {
@@ -2904,6 +2932,13 @@
       "bytes": 3313,
       "original_sha256": "cc8510184037716d26d927ee5a7351e1c9c942a0ba256d35d1ca82f66d1d7546",
       "sha256": "cc8510184037716d26d927ee5a7351e1c9c942a0ba256d35d1ca82f66d1d7546",
+      "publication_view": false
+    },
+    {
+      "path": "tests/test_bundle_launch.py",
+      "bytes": 5133,
+      "original_sha256": "14d927343bf31dbd1f8fd734521cf58764459497424665a919b28f768bd769b8",
+      "sha256": "14d927343bf31dbd1f8fd734521cf58764459497424665a919b28f768bd769b8",
       "publication_view": false
     },
     {

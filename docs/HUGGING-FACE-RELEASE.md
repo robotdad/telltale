@@ -1,5 +1,8 @@
 # Distributing the Telltale model
 
+To download the weights and run the app, use [QUICKSTART.md](QUICKSTART.md).
+This guide is for model maintainers rebuilding, validating and publishing artifacts.
+
 Model repository: [robotdad/telltale-ettin-400m-v1](https://huggingface.co/robotdad/telltale-ettin-400m-v1).
 The [model card](../release/huggingface/README.md) describes the completed model,
 training/evaluation, hardware, input policy and limitations. It links to the model

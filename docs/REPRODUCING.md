@@ -1,6 +1,9 @@
 # Reproducing Telltale
 
-This is the current entry point. The local experiment is complete. A clean source distribution and private model
+To use the trained detector, start with [QUICKSTART.md](QUICKSTART.md). This guide
+is for reconstructing the research and rerunning experiments, not app installation.
+
+The local experiment is complete. A clean source distribution and private model
 are available for owner review; see [distribution scope](SOURCE-RELEASE.md). See [release review](RELEASE-REVIEW.md) for remaining work.
 Do not run every command in the CLI catalog: many are retained historical steps.
 

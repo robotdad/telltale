@@ -1,7 +1,10 @@
 # Working on Telltale (prose-detector)
 
-Read README.md, docs/SOURCE-MAP.md, docs/DATA-PROVENANCE.md and
-docs/REPRODUCING.md first. docs/RELEASE-REVIEW.md records publication preparation.
+Read README.md first. For installation, inference or deployment, follow
+docs/QUICKSTART.md and docs/AGENT-DEPLOYMENT.md. Download the trained model;
+do not acquire a corpus, generate text or train merely to run the app.
+For research/data changes, read docs/SOURCE-MAP.md, docs/DATA-PROVENANCE.md and
+docs/REPRODUCING.md. docs/RELEASE-REVIEW.md records publication preparation.
 Use `python -m prose_detector GROUP COMMAND`; new code belongs in the package,
 not root-level one-off scripts. Historical instructions are preserved in
 docs/history/release-preparation-2026-12-07/AGENTS.md and the work record.
@@ -123,3 +126,10 @@ authority from the completed private upload.
 The user subsequently authorized a private GitHub source repository for owner review.
 Use a new allowlisted source tree and clean history; never push this working history.
 Keep the GitHub source and Hub model private until explicit public-release authority.
+
+Private source delivery is verified at robotdad/telltale commit
+4017613f6dee1e597f098139a8c07ca8fc057c5d. See docs/SOURCE-RELEASE.md and
+data/releases/telltale-source-private-v1/verification.json. The source checkout
+is an allowlisted distribution with independent history, not a remote of this
+working repository. Future updates must preserve that boundary. Both source and
+model remain private; the user intends to review before a coordinated public release.

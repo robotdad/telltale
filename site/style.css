@@ -7,3 +7,21 @@
 
 /* Readable controls at every viewport. */
 .specimen-controls button,.terminal-top button,.code-tabs button,.subtle-link,.reading-links,.header nav{font-size:14px}.sheet-top,.sheet-label{font-size:12px}.terminal-top{font-size:12px}.terminal-language{font-size:12px}@media(max-width:1000px){.sheet-label{display:none}.sheet-top{font-size:12px}}@media(max-width:700px){.sheet{transform:none}.code-tabs{gap:18px}.sheet-label{display:none}.header nav{gap:16px}.specimen-controls>span{font-size:12px}}
+
+/* A readable crop of the workbench result, with the full capture one click away. */
+.app-specimen { margin: 0; width: 100%; }
+.reader-sheet { border: 1px solid #cfc7b6; background: #fbf7ed; color: #262320; padding: clamp(18px, 2.4vw, 34px); }
+.reader-heading { display: flex; align-items: center; gap: 13px; border-bottom: 1px solid currentColor; padding-bottom: 10px; }
+.reader-heading span, .reader-summary span { font: 10px/1.5 Consolas, monospace; text-transform: uppercase; letter-spacing: .12em; }
+.reader-title { font: italic 26px/1.15 Georgia, serif; margin: 16px 0; }
+.reader-summary { border-left: 2px solid #933520; padding-left: 12px; }
+.reader-summary span, .reader-excerpt-label { color: #933520; }
+.reader-summary strong { display: block; font: italic 22px/1.2 Georgia, serif; margin: 4px 0; }
+.reader-summary p { margin: 0; font-size: 13px; }
+.reader-excerpt-label { font: italic 15px Georgia, serif; margin: 21px 0 8px; }
+.reader-excerpt { font: clamp(18px, 1.5vw, 23px)/1.55 Georgia, serif; margin: 0; }
+.reader-excerpt mark { color: inherit; background: #ffe7ab; border-bottom: 1px solid #9a6139; }
+.reader-excerpt.no-highlights mark { background: transparent; border-color: transparent; }
+.app-specimen .specimen-controls { flex-wrap: wrap; margin: 12px 0 8px; }
+.app-specimen .specimen-controls a { color: inherit; font-size: 14px; text-underline-offset: 3px; }
+.app-specimen figcaption { max-width: none; }

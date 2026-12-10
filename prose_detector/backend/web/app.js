@@ -129,6 +129,7 @@ if (typeof document !== 'undefined') {
       if (chunk.highlighted) { const mark=node('mark',chunk.text);mark.tabIndex=0;mark.title=`Uncalibrated evidence: ${chunk.score}`;reading.append(mark); }
       else reading.append(document.createTextNode(chunk.text));
     }
+    if (reading.firstChild?.nodeType === Node.TEXT_NODE) reading.classList.add('drop-cap');
     body.append(reading);
     }
     container.append(body);

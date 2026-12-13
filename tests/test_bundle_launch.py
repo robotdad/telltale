@@ -11,7 +11,7 @@ import unittest
 from urllib.request import Request, urlopen
 from unittest.mock import patch
 
-from prose_detector.backend.bundle import verify_download, load_download
+from prose_detector.backend.bundle import verify_download, load_download, load_downloads
 
 
 def fixture(root):
@@ -34,6 +34,31 @@ def fixture(root):
 
 
 class BundleLaunchTests(unittest.TestCase):
+    def test_two_published_bundles_keep_ids_versions_cutoffs_and_reject_mismatch(self):
+        with tempfile.TemporaryDirectory() as folder:
+            catalog={'models':[]};directories=[]
+            for index in range(2):
+                root=Path(folder)/str(index);root.mkdir();fixture(root)
+                settings=dict(model_id='published-'+str(index),base_model='invented',base_revision='test',run='invented',batch_size=8,
+                              source_checkpoint_sha256=str(index)*64,cutoff=.9 if index==0 else .6,input_policy='encoder-layout-v2')
+                (root/'telltale.json').write_text(json.dumps(settings),encoding='utf-8')
+                (root/'telltale_runtime/adapter.py').write_text('class HubTokenAdapter:\n    def __init__(self,spec):pass\n    def predict_words(self,texts):return [[.7]*len(t.split()) for t in texts]\n    def close(self):pass\n',encoding='utf-8')
+                for name in ['config.json','tokenizer.json']:(root/name).write_text('{}',encoding='utf-8')
+                files={f.relative_to(root).as_posix():dict(bytes=f.stat().st_size,sha256=hashlib.sha256(f.read_bytes()).hexdigest()) for f in root.rglob('*') if f.is_file() and f.name!='export-manifest.json'}
+                (root/'export-manifest.json').write_text(json.dumps(dict(files=files)),encoding='utf-8')
+                catalog['models'].append(dict(model_id=settings['model_id'],version='v1.'+str(index),hub_id='invented/test',revision='a'*40,
+                     manifest_sha256=hashlib.sha256((root/'export-manifest.json').read_bytes()).hexdigest(),source_checkpoint_sha256=settings['source_checkpoint_sha256'],cutoff=settings['cutoff']))
+                directories.append(root)
+            backend=load_downloads(directories,catalog=catalog)
+            try:
+                result=backend.analyze(dict(text=' '.join(['invented']*200),model_ids=['published-0','published-1']))
+                self.assertFalse(result['results']['published-0']['flagged']);self.assertTrue(result['results']['published-1']['flagged'])
+                self.assertEqual(result['results']['published-1']['model']['release_version'],'v1.1')
+                self.assertTrue(backend.registry.public('published-0')['default'])
+            finally:backend.close()
+            catalog['models'][0]['cutoff']=.1
+            with self.assertRaisesRegex(ValueError,'cutoff mismatch'):load_downloads(directories,catalog=catalog)
+
     def test_documented_serve_command_delivers_app_and_analysis_with_test_runtime(self):
         with tempfile.TemporaryDirectory() as folder:
             root=Path(folder);fixture(root)

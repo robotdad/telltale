@@ -46,11 +46,11 @@ def load_download(directory):
     return runtime.load_detector(directory)
 
 
-def load_downloads(directories):
+def load_downloads(directories, *, catalog=None):
     """Serve published bundles together; each imports its own reviewed adapter."""
     from .registry import Registry
     from .service import DetectorBackend
-    catalog=json.loads(Path(__file__).with_name('releases.json').read_text(encoding='utf-8'))
+    catalog=catalog or json.loads(Path(__file__).with_name('releases.json').read_text(encoding='utf-8'))
     specs=[]
     for index,path in enumerate(directories):
         directory=verify_download(path)

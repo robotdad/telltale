@@ -56,7 +56,7 @@ class HfReleaseTests(unittest.TestCase):
 
     def test_card_declares_limitations_and_licenses_without_local_source_paths(self):
         card=(REPO_ROOT/'release/huggingface/README.md').read_text(encoding='utf-8')
-        for text in ['license: mit','trust_remote_code=True','0.999836535297546','14/834','previously opened','Batch/padding sensitivity','no human source text']:
+        for text in ['license: mit','executable code','0.9998977001452742','previously inspected','Padding, batching','Private human texts']:
             self.assertIn(text,card)
         self.assertNotRegex(card,r'/home/[A-Za-z]')
         self.assertNotIn('C:' + chr(92),card)

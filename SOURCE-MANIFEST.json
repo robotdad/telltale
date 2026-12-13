@@ -24,10 +24,10 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 10487,
+      "bytes": 10897,
       "original_sha256": "7ff3c614a69f53e38ed38f98e8df8441d497227d643ed301b1fb90e0e3f234dc",
-      "sha256": "7ff3c614a69f53e38ed38f98e8df8441d497227d643ed301b1fb90e0e3f234dc",
-      "publication_view": false
+      "sha256": "15001c75fd6c1938260d892dbda134aeced0418ee86819f63594cac55bd75bc6",
+      "publication_view": true
     },
     {
       "path": "LICENSE",
@@ -38,10 +38,10 @@
     },
     {
       "path": "README.md",
-      "bytes": 5478,
+      "bytes": 5704,
       "original_sha256": "7c160507ba2aeffa23c3c9ee33928ff4e68f344714480d37d19967750e08b3ec",
-      "sha256": "7c160507ba2aeffa23c3c9ee33928ff4e68f344714480d37d19967750e08b3ec",
-      "publication_view": false
+      "sha256": "cb70695ca34723f08b2e1b5c9ff4607c4515e5bbdadd7610ba3918aee43d6c62",
+      "publication_view": true
     },
     {
       "path": "assets/brand/telltale/telltale-horizontal.svg",
@@ -828,6 +828,13 @@
       "publication_view": false
     },
     {
+      "path": "data/releases/telltale-v1.1/release.json",
+      "original_sha256": "373bf03fdf96f7b0eed71e029120bf3a69c4c5da462dadc4612dc86d0c0e5167",
+      "publication_view": false,
+      "bytes": 1124,
+      "sha256": "373bf03fdf96f7b0eed71e029120bf3a69c4c5da462dadc4612dc86d0c0e5167"
+    },
+    {
       "path": "datasets/generated/README.md",
       "bytes": 2295,
       "original_sha256": "daaae6fc4511a90016d6313acb0a84f79da1ebadc1c88d3cf11bf0663d243b2f",
@@ -1333,10 +1340,10 @@
     },
     {
       "path": "docs/AGENT-DEPLOYMENT.md",
-      "bytes": 3400,
+      "bytes": 3714,
       "original_sha256": "7a91272e41a0fc9faa7874df4a3c8294cfa53221654297709f7661e24715d4ad",
-      "sha256": "7a91272e41a0fc9faa7874df4a3c8294cfa53221654297709f7661e24715d4ad",
-      "publication_view": false
+      "sha256": "f1e9018beef43503b720b77be1946504d0313b0d00886aa160382d5341e142fc",
+      "publication_view": true
     },
     {
       "path": "docs/BRAND.md",
@@ -1354,10 +1361,10 @@
     },
     {
       "path": "docs/DEPLOYMENT.md",
-      "bytes": 5874,
+      "bytes": 5996,
       "original_sha256": "f968916661dd744f61e1647db82019f5a235641246b9790525df68fd30f279ab",
-      "sha256": "f968916661dd744f61e1647db82019f5a235641246b9790525df68fd30f279ab",
-      "publication_view": false
+      "sha256": "0a01f0310540ebe759751c994383bd6d4db8fd17d6bc3488aac7d9db219fd4ac",
+      "publication_view": true
     },
     {
       "path": "docs/DETECTOR-BACKEND.md",
@@ -1417,10 +1424,10 @@
     },
     {
       "path": "docs/HUGGING-FACE-RELEASE.md",
-      "bytes": 4443,
+      "bytes": 4857,
       "original_sha256": "bbdc4cefdab4956d959b0654c68cc6b99bbbc8750dbb0bd0d5fea09ac0b93c89",
-      "sha256": "bbdc4cefdab4956d959b0654c68cc6b99bbbc8750dbb0bd0d5fea09ac0b93c89",
-      "publication_view": false
+      "sha256": "c8c7a2ceea3c8eaa9fa47fd7ebf78de41a48b11f1b708ea210d471850f12ff20",
+      "publication_view": true
     },
     {
       "path": "docs/HUMAN-COLLECTION-RECORD.md",
@@ -1451,6 +1458,13 @@
       "publication_view": true
     },
     {
+      "path": "docs/MODEL-VERSIONS.md",
+      "original_sha256": "99dad3e5a6ca936f300ba68606babaa1f1942335a6f06e2fdc03f2510580b5e0",
+      "publication_view": false,
+      "bytes": 2290,
+      "sha256": "99dad3e5a6ca936f300ba68606babaa1f1942335a6f06e2fdc03f2510580b5e0"
+    },
+    {
       "path": "docs/PAGES.md",
       "bytes": 1872,
       "original_sha256": "ba60298db187eaf053a6f6e893c22d1dd59ebc8cd03cf133a582c6e8fd31af77",
@@ -1466,10 +1480,10 @@
     },
     {
       "path": "docs/QUICKSTART.md",
-      "bytes": 7457,
+      "bytes": 8103,
       "original_sha256": "583953a8ab3f77d1cb3e3c4ea5c2b52158c305e61825ad09db9a2fd9042d807e",
-      "sha256": "583953a8ab3f77d1cb3e3c4ea5c2b52158c305e61825ad09db9a2fd9042d807e",
-      "publication_view": false
+      "sha256": "aa11e86aa2682d2575c33271b2cbb5703cfc1b9cb942787ba01abf802ff4d41e",
+      "publication_view": true
     },
     {
       "path": "docs/RELEASE-REVIEW.md",
@@ -1494,10 +1508,10 @@
     },
     {
       "path": "docs/SOURCE-RELEASE.md",
-      "bytes": 3393,
+      "bytes": 3395,
       "original_sha256": "32160e4b7fbe44df8a81e4b9b69b9a1d5bef953729e3045e62b5d2e67dc9735d",
-      "sha256": "32160e4b7fbe44df8a81e4b9b69b9a1d5bef953729e3045e62b5d2e67dc9735d",
-      "publication_view": false
+      "sha256": "62d8892fd8d917fb82021571ca8a5c5e4cd86345b9b7ed0c79750d43e7855d11",
+      "publication_view": true
     },
     {
       "path": "docs/WORK-RECORD.md",
@@ -1564,17 +1578,17 @@
     },
     {
       "path": "prose_detector/backend/bundle.py",
-      "bytes": 2158,
+      "bytes": 4782,
       "original_sha256": "4bb1d6c080f3d42f69d83ccf157a351edc50e6e4da961b60bf1a98c0d773e1b9",
-      "sha256": "4bb1d6c080f3d42f69d83ccf157a351edc50e6e4da961b60bf1a98c0d773e1b9",
-      "publication_view": false
+      "sha256": "f0a6f194dbe63d9268286cdb3b5e10ec9e0fcf2696c6ea429f0cec3cd576cf9a",
+      "publication_view": true
     },
     {
       "path": "prose_detector/backend/cli.py",
-      "bytes": 2201,
+      "bytes": 2587,
       "original_sha256": "7b94306402deb7cb05f89d779cca1598ae7d7e7e3deecbd4c0879df59711ef26",
-      "sha256": "7b94306402deb7cb05f89d779cca1598ae7d7e7e3deecbd4c0879df59711ef26",
-      "publication_view": false
+      "sha256": "62c65520a37002a1f749bc950ebf4068adfd892b9dea54dd6223c9285c240f17",
+      "publication_view": true
     },
     {
       "path": "prose_detector/backend/collect_run.py",
@@ -1599,10 +1613,17 @@
     },
     {
       "path": "prose_detector/backend/registry.py",
-      "bytes": 2068,
+      "bytes": 2240,
       "original_sha256": "6fc51ec13b59bc23bc4af6eecd02d19a3f171b268dff3673135ac84c92350baa",
-      "sha256": "6fc51ec13b59bc23bc4af6eecd02d19a3f171b268dff3673135ac84c92350baa",
-      "publication_view": false
+      "sha256": "11e035650c8a3f76f925382d09995b1421ee84a80e3c3655fb1cc0cf7bd9e5cb",
+      "publication_view": true
+    },
+    {
+      "path": "prose_detector/backend/releases.json",
+      "original_sha256": "ff8ddd8fcd7386f5c466241b6754116e87ea6ce0fe36b1a4af512492cfc87036",
+      "publication_view": false,
+      "bytes": 9063,
+      "sha256": "ff8ddd8fcd7386f5c466241b6754116e87ea6ce0fe36b1a4af512492cfc87036"
     },
     {
       "path": "prose_detector/backend/scanner.py",
@@ -1634,24 +1655,24 @@
     },
     {
       "path": "prose_detector/backend/web/app.css",
-      "bytes": 9068,
+      "bytes": 7700,
       "original_sha256": "03286cbddf22eb2d8550bb0cb2de244121d85fd85d74735e1b15e72019870922",
-      "sha256": "03286cbddf22eb2d8550bb0cb2de244121d85fd85d74735e1b15e72019870922",
-      "publication_view": false
+      "sha256": "b6e436263ea3c3a08a635897371214c3cb9d8bec8c648d258fbc8364bb2bf354",
+      "publication_view": true
     },
     {
       "path": "prose_detector/backend/web/app.js",
-      "bytes": 15295,
+      "bytes": 15791,
       "original_sha256": "985347c1be84a8c4253d7063431b79cf87b2b22d3ebcce227c86f1f5d68c85a6",
-      "sha256": "985347c1be84a8c4253d7063431b79cf87b2b22d3ebcce227c86f1f5d68c85a6",
-      "publication_view": false
+      "sha256": "d073d833e69b341c3d0273503d58d1fae0e2b98d9eed06c78ea1e7a4106e7e0b",
+      "publication_view": true
     },
     {
       "path": "prose_detector/backend/web/index.html",
-      "bytes": 5317,
+      "bytes": 5886,
       "original_sha256": "2987c665e40cf20c46b20e748b44341c1d872c04d8b34469da85dd600538d738",
-      "sha256": "2987c665e40cf20c46b20e748b44341c1d872c04d8b34469da85dd600538d738",
-      "publication_view": false
+      "sha256": "b642de3789a31545e06370356a480c85df03a23f34bf270d482612367215d30e",
+      "publication_view": true
     },
     {
       "path": "prose_detector/backend/web/telltale-mark.svg",
@@ -2579,10 +2600,10 @@
     },
     {
       "path": "prose_detector/provenance/export_hf.py",
-      "bytes": 12293,
+      "bytes": 13012,
       "original_sha256": "1978dc823a50b3a89588f1c008ceea874eae2c1fbf8eb0488c98e54ab1e35a95",
-      "sha256": "1978dc823a50b3a89588f1c008ceea874eae2c1fbf8eb0488c98e54ab1e35a95",
-      "publication_view": false
+      "sha256": "ff7808fb028ced04d4945a3d5f483a252ff41b2368675754285a95bc39fd6def",
+      "publication_view": true
     },
     {
       "path": "prose_detector/provenance/index_collection.py",
@@ -2852,17 +2873,24 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 847,
+      "bytes": 864,
       "original_sha256": "72381b7e85d9adce969345e084f2e9f70d7b65dd1ff293c05251c39162431755",
-      "sha256": "72381b7e85d9adce969345e084f2e9f70d7b65dd1ff293c05251c39162431755",
-      "publication_view": false
+      "sha256": "cfafe776b079cf7b84071cb1ea4d58778238825391e9cc25f52525ad8894e599",
+      "publication_view": true
     },
     {
       "path": "release/huggingface/README.md",
-      "bytes": 16171,
+      "bytes": 3791,
       "original_sha256": "eb0e07c8e2a4dc94ec4ec0e3862f7afc616be79e4c5986ee916cd7de727054f1",
-      "sha256": "eb0e07c8e2a4dc94ec4ec0e3862f7afc616be79e4c5986ee916cd7de727054f1",
-      "publication_view": false
+      "sha256": "bc44f6daa6a2b48ba71ccacc69f39742b46ac657082097c420e8b7cd445577ba",
+      "publication_view": true
+    },
+    {
+      "path": "release/huggingface/evaluation-v1.1.json",
+      "original_sha256": "e0dde7eaa2d1048c93b7d0433e9502e4a3a18b2df6d5e75af431354c75e35ea2",
+      "publication_view": false,
+      "bytes": 8003,
+      "sha256": "e0dde7eaa2d1048c93b7d0433e9502e4a3a18b2df6d5e75af431354c75e35ea2"
     },
     {
       "path": "release/huggingface/predict.py",
@@ -2887,10 +2915,10 @@
     },
     {
       "path": "release/huggingface/runtime_init.py",
-      "bytes": 897,
+      "bytes": 1053,
       "original_sha256": "3086439cc181eee64808a62cb718132c41779e0bbd02069e252339df53934ccf",
-      "sha256": "3086439cc181eee64808a62cb718132c41779e0bbd02069e252339df53934ccf",
-      "publication_view": false
+      "sha256": "ed75033876652fc9f2f3df295356e58d412254a5586d1f0beb3c515e84548fa3",
+      "publication_view": true
     },
     {
       "path": "release/huggingface/telltale.png",
@@ -2956,6 +2984,13 @@
       "publication_view": false
     },
     {
+      "path": "site/assets/library-clock-workbench.png",
+      "original_sha256": "f7533a6e886867ad6499bec60da1e6f0c43205babd2090974af4b20536003e34",
+      "publication_view": false,
+      "bytes": 256265,
+      "sha256": "f7533a6e886867ad6499bec60da1e6f0c43205babd2090974af4b20536003e34"
+    },
+    {
       "path": "site/assets/mark.svg",
       "bytes": 477,
       "original_sha256": "2e6e028974a34543716dff146c43e276301946d298c4d05151cad9fa6e38f89b",
@@ -2971,24 +3006,24 @@
     },
     {
       "path": "site/index.html",
-      "bytes": 10215,
+      "bytes": 10606,
       "original_sha256": "f3077b0be18716c547c373ef030e8b7e5a55f2c4c6cb4c35bb0dd04c59172952",
-      "sha256": "f3077b0be18716c547c373ef030e8b7e5a55f2c4c6cb4c35bb0dd04c59172952",
-      "publication_view": false
+      "sha256": "146ee541da433ae3fb031b0fca9595ba93abe48c5416e46c6ed0c24ec9742d42",
+      "publication_view": true
     },
     {
       "path": "site/site.js",
-      "bytes": 3253,
+      "bytes": 3309,
       "original_sha256": "47bb4fc9377d541664bec1a2b1393c7e8698f9392ae3a19089bf7c8fb9b449a1",
-      "sha256": "47bb4fc9377d541664bec1a2b1393c7e8698f9392ae3a19089bf7c8fb9b449a1",
-      "publication_view": false
+      "sha256": "10b9281a8a86014d4ef7b719b739e441efeb0b22c551e614245335c5180f4e4b",
+      "publication_view": true
     },
     {
       "path": "site/style.css",
-      "bytes": 12398,
+      "bytes": 13853,
       "original_sha256": "f591efb1c7e711cd6a68d2b9b058430b739798d8ca147760375f0d3109850fe8",
-      "sha256": "f591efb1c7e711cd6a68d2b9b058430b739798d8ca147760375f0d3109850fe8",
-      "publication_view": false
+      "sha256": "7069cce9f38cb98f25121b2423276efeae63fd9e9dc1e55db498673c5354bcab",
+      "publication_view": true
     },
     {
       "path": "tests/__init__.py",
@@ -3048,10 +3083,10 @@
     },
     {
       "path": "tests/test_bundle_launch.py",
-      "bytes": 5133,
+      "bytes": 7696,
       "original_sha256": "14d927343bf31dbd1f8fd734521cf58764459497424665a919b28f768bd769b8",
-      "sha256": "14d927343bf31dbd1f8fd734521cf58764459497424665a919b28f768bd769b8",
-      "publication_view": false
+      "sha256": "c0298b085121c62abbda4a1a0b43bd9a47e5caf3206b0fa91e4a569b8e487d41",
+      "publication_view": true
     },
     {
       "path": "tests/test_codex_recovery.py",
@@ -3111,10 +3146,10 @@
     },
     {
       "path": "tests/test_frontend.js",
-      "bytes": 2799,
+      "bytes": 3273,
       "original_sha256": "776c72700845d9df6a2495c922bb689d1b0df5dc85e0326ff55cdcaae384b872",
-      "sha256": "776c72700845d9df6a2495c922bb689d1b0df5dc85e0326ff55cdcaae384b872",
-      "publication_view": false
+      "sha256": "09a7db79bff56b3073eabc0c0718f25e675aa311887b76e91cd9b2d76112de13",
+      "publication_view": true
     },
     {
       "path": "tests/test_frontend.py",
@@ -3181,10 +3216,10 @@
     },
     {
       "path": "tests/test_hf_release.py",
-      "bytes": 4920,
+      "bytes": 4899,
       "original_sha256": "daadcaa2fc1e9a397aba191649dd166a0d44b18d4be99772b393e686a1b36dcf",
-      "sha256": "daadcaa2fc1e9a397aba191649dd166a0d44b18d4be99772b393e686a1b36dcf",
-      "publication_view": false
+      "sha256": "99e1065e21b6474d447808f5caf8c84d4bd97350b0a26a1adcd0da43c5f33835",
+      "publication_view": true
     },
     {
       "path": "tests/test_length_inputs.py",
@@ -3340,5 +3375,7 @@
       "sha256": "8e5dbc4de9596da9c9141aa0dd3875f590540901cee3b32831be3190e22083b9",
       "publication_view": false
     }
-  ]
+  ],
+  "current_release": "v1.1",
+  "release_inputs_parent_commit": "5c31d1def84a4a2a106310016a22f9a6c748030d"
 }

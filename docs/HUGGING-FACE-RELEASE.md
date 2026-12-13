@@ -3,7 +3,7 @@
 To download the weights and run the app, use [QUICKSTART.md](QUICKSTART.md).
 This guide is for model maintainers rebuilding, validating and publishing artifacts.
 
-Model repository: [robotdad/telltale-ettin-400m-v1](https://huggingface.co/robotdad/telltale-ettin-400m-v1).
+Current v1.1 model repository: [robotdad/telltale-ettin-400m-v1](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1).
 The [model card](../release/huggingface/README.md) describes the completed model,
 training/evaluation, hardware, input policy and limitations. It links to the model
 repository, bundled inference code, [source project](https://github.com/robotdad/telltale)
@@ -24,7 +24,7 @@ and app/agent deployment guides.
 | export-manifest.json | File checksums, original checkpoint identity and code provenance |
 
 The model contains 394,783,746 parameters. FP32 weights are 1,579,153,424 bytes,
-SHA256 `2ecc9090bb847a10859aea06afde45a84a47e9723a015625a7c362d84016f7e6`.
+SHA256 `bd98e04a5abcd1e176e02de2b7b3c8868de1ff203becc74672f9a7026a03366b`.
 Training/inference hardware is described as NVIDIA DGX Spark/GB10 with 128GB unified
 memory. No personal hosts, user home paths, network endpoints, authentication state,
 human text, source-bearing prompts, optimizer state or provider captures belong
@@ -38,7 +38,10 @@ provided by that private registry, not embedded in this guide.
 
 ```bash
 python -m prose_detector provenance export-hf export \
-  --registry ./private-registry.json --out ./release-staging/model --parity
+  --registry ./private-registry.json --out ./release-staging/model --parity \
+  --model-id encoder-ettin-expanded-control-epoch-3 \
+  --hub-id robotdad/telltale-ettin-400m-v1.1 --release-version v1.1 \
+  --evaluation release/huggingface/evaluation-v1.1.json
 python -m prose_detector provenance export-hf verify --out ./release-staging/model
 ```
 
@@ -78,3 +81,6 @@ The model repository includes its inference source, so running it does not depen
 on publishing the entire research workspace. Full source/data releases require a
 separately reviewed clean tree. Never mirror a private working repository's history.
 See PUBLICATION-PRIVACY.md for the export boundary and checks.
+
+Numerical model versions and immutable snapshot references are in
+[MODEL-VERSIONS.md](MODEL-VERSIONS.md). v1.0 remains unchanged.

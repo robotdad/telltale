@@ -45,3 +45,8 @@ Acceptance is the owner opening the app and obtaining a supported analysis from
 the pinned model. Do not claim a fresh GPU deployment was tested if only help,
 metadata, mock-adapter HTTP or source tests were run. Starting a local service does
 not authorize making the source/model public or publishing a network endpoint.
+
+Current baseline: Telltale v1.1. Pin both bundles using MODEL-VERSIONS.md.
+Repeat --model-dir for comparison, newest/default first. Verify startup selection
+in the real browser, both reported versions/cutoffs and numerical parity; never
+substitute experimental checkpoints for published safe-format bundles.

@@ -22,7 +22,10 @@ def main():
     if args.model_dir:
         if args.cache:p.error('--cache is only supported with --registry; downloaded bundles use the retained cache-free runtime')
         from .bundle import load_download,load_downloads
-        backend=load_download(args.model_dir[0]) if len(args.model_dir)==1 else load_downloads(args.model_dir)
+        settings=json.loads((args.model_dir[0]/'telltale.json').read_text(encoding='utf-8'))
+        catalog=json.loads(Path(__file__).with_name('releases.json').read_text(encoding='utf-8'))
+        published=settings.get('model_id') in {m['model_id'] for m in catalog['models']}
+        backend=load_downloads(args.model_dir) if published or len(args.model_dir)>1 else load_download(args.model_dir[0])
     else:
         registry=Registry.read(args.registry)
         if args.cache:args.cache.parent.mkdir(parents=True,exist_ok=True)

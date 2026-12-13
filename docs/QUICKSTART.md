@@ -5,7 +5,7 @@ writing can be falsely flagged and AI writing missed. Do not use judgments for
 grading, discipline, literary authentication or other formal decisions about people
 or their work. See the [research-use limits](../README.md) before interpreting results.
 
-Download the trained [model weights and inference runtime on Hugging Face](https://huggingface.co/robotdad/telltale-ettin-400m-v1),
+Download the trained [model weights and inference runtime on Hugging Face](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1),
 install this app, and run it locally. No training corpus, provider API keys, text
 generation or retraining is needed. Text analysis runs on your machine.
 
@@ -16,7 +16,7 @@ supporting BF16, tested on an NVIDIA DGX Spark/GB10 with 128GB unified memory.
 The model is approximately 395M parameters and the FP32 weights download is 1.58GB.
 6–8GB GPU memory and 16GB system RAM are reasonable unvalidated planning estimates;
 CPU, Apple MPS and native Windows inference are not qualified by this release.
-See the [model card](https://huggingface.co/robotdad/telltale-ettin-400m-v1#resource-estimates)
+See the [model card](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1#resource-estimates)
 for measured memory and numerical limitations. Use an isolated environment; keep
 your installed GPU driver and other applications' environments intact.
 
@@ -40,12 +40,12 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e . huggingface-hub==1.33.0
 
-hf download robotdad/telltale-ettin-400m-v1 \
-  --revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f \
-  --local-dir local-data/models/telltale-v1
-python -m pip install -r local-data/models/telltale-v1/requirements.txt
+hf download robotdad/telltale-ettin-400m-v1.1 \
+  --revision 5961a44acf77031b58b6c84d23c03c241addae63 \
+  --local-dir local-data/models/telltale-v1.1
+python -m pip install -r local-data/models/telltale-v1.1/requirements.txt
 python -c "import torch; assert torch.cuda.is_available(), 'CUDA unavailable'; assert torch.cuda.is_bf16_supported(), 'BF16 unavailable'; print(torch.cuda.get_device_name(0))"
-python -m prose_detector backend api models --model-dir local-data/models/telltale-v1
+python -m prose_detector backend api models --model-dir local-data/models/telltale-v1.1
 ```
 
 The [Hugging Face CLI guide](https://huggingface.co/docs/huggingface_hub/guides/cli)
@@ -66,7 +66,7 @@ qualification step, not a guarantee from package size alone.
 
 ```bash
 python -m prose_detector backend api serve \
-  --model-dir local-data/models/telltale-v1 --port 8080
+  --model-dir local-data/models/telltale-v1.1 --port 8080
 ```
 
 Open **http://127.0.0.1:8080**. Paste text or open/drop a UTF-8 `.txt` or `.md` file,
@@ -110,7 +110,7 @@ For scripted analysis, save a local `request.json` using this shape, replacing t
 instructional text with a real permitted passage:
 
 ```json
-{"text":"Your passage goes here.","model_ids":["encoder-ettin-mixed-v3-c-epoch-1"],"window_words":200,"form":"prose","short_text_policy":"unsupported"}
+{"text":"Your passage goes here.","model_ids":["encoder-ettin-expanded-control-epoch-3"],"window_words":200,"form":"prose","short_text_policy":"unsupported"}
 ```
 
 ```bash
@@ -121,7 +121,7 @@ curl --fail-with-body http://127.0.0.1:8080/v1/analyze \
 Model-only use without the web app is also available:
 
 ```bash
-python local-data/models/telltale-v1/predict.py --input your-local-text.txt
+python local-data/models/telltale-v1.1/predict.py --input your-local-text.txt
 ```
 
 ## If something fails
@@ -138,3 +138,18 @@ python local-data/models/telltale-v1/predict.py --input your-local-text.txt
 
 For an agent doing installation or deployment, use [agent runbook](AGENT-DEPLOYMENT.md).
 For reproducing the research instead of using the model, use [REPRODUCING.md](REPRODUCING.md).
+
+## Compare or roll back
+
+Telltale v1.1 is the default; [MODEL-VERSIONS.md](MODEL-VERSIONS.md) pins both versions.
+Download v1.0 at its listed revision, then repeat --model-dir to compare actual published bundles:
+
+```bash
+python -m prose_detector backend api serve \
+  --model-dir local-data/models/telltale-v1.1 \
+  --model-dir local-data/models/telltale-v1.0 --port 8080
+```
+
+The first directory is the startup default. Select Telltale v1.0 in the app for
+comparison, or put its directory first to make it default. Preserve both complete
+bundles, their manifests and the prior source release for rollback.

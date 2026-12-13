@@ -25,7 +25,10 @@ app/site branding and deployment; no route/auth/model change is implied.
 
 ## Current state and authority
 
-- Original controls, Ettin A/B/C and Gemma comparisons are complete. Current app
+- Telltale v1.1 is the released default and baseline; v1.0 remains comparison/rollback.
+  docs/MODEL-VERSIONS.md and prose_detector/backend/releases.json are authoritative.
+  Use actual pinned published bundles, with the first --model-dir as default.
+- Original controls, Ettin A/B/C and Gemma comparisons are complete. Historical app
   checkpoint is encoder-ettin-mixed-v3-c-epoch-1, cutoff 0.999836535297546.
   docs/ETTIN-C-EXECUTION.md and data/experiments/ettin-mixed-v3-c/ define C;
   docs/DEPLOYMENT.md and configs/detector_frontend_registry.json define serving.

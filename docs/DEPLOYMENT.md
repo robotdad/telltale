@@ -20,7 +20,7 @@ API together, verifies the downloaded payload, and imports its standalone runtim
 
 ```bash
 python -m prose_detector backend api serve \
-  --model-dir local-data/models/telltale-v1 --port 8080
+  --model-dir local-data/models/telltale-v1.1 --port 8080
 ```
 
 For a shared site behind an authenticated TLS reverse proxy, supply the site's exact
@@ -28,7 +28,7 @@ origin. This is an example domain; use the operator's own origin:
 
 ```bash
 python -m prose_detector backend api serve \
-  --model-dir local-data/models/telltale-v1 --port 8080 \
+  --model-dir local-data/models/telltale-v1.1 --port 8080 \
   --allowed-origin https://detector.example.org
 ```
 

@@ -4,7 +4,7 @@
 
 Tools for studying human and AI writing.
 
-[Website](https://robotdad.github.io/telltale/) · [Model weights](https://huggingface.co/robotdad/telltale-ettin-400m-v1) · [Quickstart](docs/QUICKSTART.md)
+[Website](https://robotdad.github.io/telltale/) · [Model weights](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1) · [Quickstart](docs/QUICKSTART.md) · [Model versions](docs/MODEL-VERSIONS.md)
 
 **For research and education only.** Telltale is an experimental model trained
 and evaluated on a limited collection of English writing. Results may not
@@ -20,11 +20,11 @@ detection in real-world use.
 
 Telltale explores AI-writing evidence in human, generated and mixed documents,
 with an overall judgement and text highlights. It runs locally through a web app
-and API using the trained **Ettin C, epoch 1** model.
+and API using the trained **Telltale v1.1 (expanded Ettin control, epoch 3)** model.
 
 ## Download the model and run the app
 
-**[Model weights and standalone runtime on Hugging Face](https://huggingface.co/robotdad/telltale-ettin-400m-v1)**
+**[Model weights and standalone runtime on Hugging Face](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1)**
 
 Start with **[the quickstart](docs/QUICKSTART.md)**: install an isolated environment,
 download the pinned weights, and launch the app. No training, human corpus or paid
@@ -37,7 +37,7 @@ Once installed and downloaded as described in the quickstart:
 
 ```bash
 python -m prose_detector backend api serve \
-  --model-dir local-data/models/telltale-v1 --port 8080
+  --model-dir local-data/models/telltale-v1.1 --port 8080
 ```
 
 Open **http://127.0.0.1:8080** to paste text or drop a UTF-8 text/Markdown file.
@@ -46,10 +46,10 @@ from your own browser.
 
 | What you want | Guide |
 | --- | --- |
-| Install and use the app or API | [Quickstart](docs/QUICKSTART.md) |
+| Install and use the app or API | [Quickstart](docs/QUICKSTART.md) · [Model versions](docs/MODEL-VERSIONS.md) |
 | Have an agent install or deploy it | [Agent deployment runbook](docs/AGENT-DEPLOYMENT.md) |
 | Host it behind your own gateway | [Deployment](docs/DEPLOYMENT.md) |
-| Understand scores and highlights | [Model card](https://huggingface.co/robotdad/telltale-ettin-400m-v1), [API contract](docs/DETECTOR-BACKEND.md) |
+| Understand scores and highlights | [Model card](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1), [API contract](docs/DETECTOR-BACKEND.md) |
 | Reconstruct data or rerun experiments | [Reproducing the study](docs/REPRODUCING.md) |
 | Inspect results and release scope | [Clean numeric results](docs/public/C-RESULTS.md), [source scope](docs/SOURCE-RELEASE.md) |
 

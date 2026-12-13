@@ -1,0 +1,28 @@
+{
+  "default_version": "v1.1",
+  "comparison_version": "v1.0",
+  "models": [
+    {
+      "version": "v1.1",
+      "model_id": "encoder-ettin-expanded-control-epoch-3",
+      "hub_id": "robotdad/telltale-ettin-400m-v1.1",
+      "revision": "5961a44acf77031b58b6c84d23c03c241addae63",
+      "manifest_sha256": "120e72e82487a13b178d460a9d2a902485dc0e595d69ee6511c2d319b22f2430",
+      "source_checkpoint_sha256": "24fdb6433d6776b5634788f8f7022488c018dcfa4a6e7ad121a5e42d49eaf846",
+      "cutoff": 0.9998977001452742
+    },
+    {
+      "version": "v1.0",
+      "model_id": "encoder-ettin-mixed-v3-c-epoch-1",
+      "hub_id": "robotdad/telltale-ettin-400m-v1",
+      "revision": "1277091b95fb18f0dabdd11662f986f451a5f887",
+      "manifest_sha256": "6a6f48c2d78317317d24fa3fb3c38984dafb79a36c55adf6eb365bdd27182611",
+      "source_checkpoint_sha256": "1a0a5988660f785a0b1cbc5815c56810e69fb491d9ffda107c04d6bd8accc051",
+      "cutoff": 0.999836535297546
+    }
+  ],
+  "license": "MIT",
+  "training_performed_for_release": false,
+  "cutoff_changed_during_release": false,
+  "private_data_included": false
+}

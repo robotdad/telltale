@@ -34,15 +34,16 @@
         <div class="hero-actions"><a class="button primary" href="https://huggingface.co/robotdad/telltale-ettin-400m-v1">Get the weights</a><a class="text-link" href="#try">Run the app</a></div>
         <p class="hero-limits"><strong>Research &amp; education only.</strong> Trained and evaluated on limited data. Results can be wrong and are not proof of authorship. <a href="#limits">Understand the limits.</a></p>
       </div>
-      <figure class="specimen" aria-labelledby="specimen-caption">
-        <div class="sheet">
-          <div class="sheet-top"><img src="assets/mark.svg" alt="" width="35" height="35"><span>A CLOSER LOOK</span><span class="sheet-label">ILLUSTRATION</span></div>
-          <p class="sheet-title">Dear fellow tinkerer,</p>
-          <div class="sheet-writing" id="illustration"><p>Some sentences announce themselves. Others slip quietly into the paragraph.</p><p>We’re curious about <mark>what a model notices</mark>, and what happens when <mark>the writing changes.</mark></p><p>There’s a lot left to learn.<br>Let’s look closer.</p></div>
-          <div class="sheet-bottom"><span><i></i> Highlighted evidence</span><span>Questions welcome.</span></div>
+      <figure class="specimen app-specimen" aria-labelledby="specimen-caption">
+        <div class="reader-sheet">
+          <div class="reader-heading"><img src="assets/telltale.svg" width="114" height="30" alt="Telltale"><span>Writing laboratory</span></div>
+          <p class="reader-title">Reading the signals</p>
+          <div class="reader-summary"><span>DOCUMENT SUMMARY</span><strong>Widespread AI-like evidence</strong><p>97.67% of analyzed text marked.</p></div>
+          <p class="reader-excerpt-label">Text with evidence highlights</p>
+          <p id="illustration" class="reader-excerpt"><mark>At nine on Monday morning, the library clock was seven minutes slow. By lunchtime it had</mark> recovered <mark>three</mark> of <mark>them. Mrs Bell put a folded bus ticket under the short leg of her desk and made a note in the returns ledger. She had kept the clock for thirty years and had never known</mark> it <mark>to gain.</mark></p>
         </div>
-        <div class="specimen-controls"><button type="button" id="evidence-toggle" aria-pressed="true" aria-controls="illustration">Hide highlights</button><span>Evidence isn’t an explanation.</span></div>
-        <figcaption id="specimen-caption">Illustration only, not a scored sample. Telltale’s app highlights text that crosses the model’s evidence cutoff.</figcaption>
+        <div class="specimen-controls"><button type="button" id="evidence-toggle" aria-pressed="true" aria-controls="illustration">Hide highlights</button><a href="assets/library-clock-workbench.png">View full app screenshot</a></div>
+        <figcaption id="specimen-caption">Opening paragraph of a 210-word AI-written example. The released checkpoint scored the full passage at its saved cutoff. The percentage measures marked text, not the probability of AI authorship.</figcaption>
       </figure>
     </section>
 

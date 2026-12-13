@@ -1,7 +1,7 @@
 'use strict';
 const snippets = {
-  download: {context: 'After installing the dependencies in the quickstart:', language: 'SHELL', note: 'Pinned to the verified model revision.', code: 'hf download robotdad/telltale-ettin-400m-v1 \\\n  --revision 92a91f789a1fc8a5aaab340b28bbbc4472d4a29f \\\n  --local-dir local-data/models/telltale-v1'},
-  run: {context: 'From your installed checkout, with the model downloaded:', language: 'SHELL', note: 'Open http://127.0.0.1:8080 in your browser.', code: 'python -m prose_detector backend api serve \\\n  --model-dir local-data/models/telltale-v1 \\\n  --port 8080'},
+  download: {context: 'After installing the dependencies in the quickstart:', language: 'SHELL', note: 'Pinned to the verified model revision.', code: 'hf download robotdad/telltale-ettin-400m-v1.1 \\\n  --revision 5961a44acf77031b58b6c84d23c03c241addae63 \\\n  --local-dir local-data/models/telltale-v1.1'},
+  run: {context: 'From your installed checkout, with the model downloaded:', language: 'SHELL', note: 'Open http://127.0.0.1:8080 in your browser.', code: 'python -m prose_detector backend api serve \\\n  --model-dir local-data/models/telltale-v1.1 \\\n  --port 8080'},
   agent: {context: 'Copy this task into your coding agent:', language: 'PROMPT', note: 'The runbook includes setup and acceptance checks.', code: 'Set up Telltale from\nhttps://github.com/robotdad/telltale.\n\nFollow docs/AGENT-DEPLOYMENT.md.\nUse the pinned Hugging Face model;\ndo not train or collect data.\nKeep inference local and the\nresearch-use notice visible.'}
 };
 const tabs = Array.from(document.querySelectorAll('[data-snippet]'));

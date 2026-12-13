@@ -1,6 +1,6 @@
 [project]
 name = "prose-detector"
-version = "0.1.0"
+version = "1.1.0"
 description = "Telltale: tools for studying human and AI writing"
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -22,7 +22,7 @@ include = ["prose_detector*"]
 
 [tool.setuptools.package-data]
 prose_detector = ["commands.json"]
-"prose_detector.backend" = ["web/*.html", "web/*.css", "web/*.js", "web/*.svg"]
+"prose_detector.backend" = ["web/*.html", "web/*.css", "web/*.js", "web/*.svg", "releases.json"]
 
 [tool.setuptools.data-files]
 "share/prose-detector/configs" = ["configs/*.json"]

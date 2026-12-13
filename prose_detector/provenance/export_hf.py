@@ -88,7 +88,9 @@ def refresh_materials(source, out, *, source_commit):
     return verify_bundle(out)
 
 
-def export(registry_path, out, *, parity=False, source_commit=None):
+def export(registry_path, out, *, parity=False, source_commit=None, model_id=MODEL_ID,
+           hub_id='robotdad/telltale-ettin-400m-v1', release_version=None,
+           evaluation=None, card=None):
     import torch
     import transformers
     import safetensors
@@ -102,7 +104,7 @@ def export(registry_path, out, *, parity=False, source_commit=None):
     if out.is_relative_to(REPO_ROOT) and not out.is_relative_to(REPO_ROOT / 'release-staging'):
         raise ValueError('Weights must stay outside tracked source or under release-staging/')
     configuration = json.loads(Path(registry_path).read_text(encoding='utf-8'))
-    spec = next(s for s in configuration['models'] if s['id'] == MODEL_ID)
+    spec = next(s for s in configuration['models'] if s['id'] == model_id)
     checkpoint = Path(spec['checkpoint'])
     if file_sha(checkpoint) != spec['checkpoint_sha256']:
         raise ValueError('Original checkpoint hash mismatch')
@@ -133,10 +135,11 @@ def export(registry_path, out, *, parity=False, source_commit=None):
                            ('release/huggingface/predict.py', 'predict.py'),
                            ('release/huggingface/third-party/LICENSE-ETTIN.txt', 'LICENSE-ETTIN.txt'),
                            ('release/huggingface/third-party/ettin-license-source.json', 'ettin-license-source.json'),
-                           ('data/experiments/ettin-mixed-v3-c/results/diagnostic-C-primary_prose_zero-metrics.json', 'evaluation.json'),
                            ('release/huggingface/telltale.svg', 'telltale.svg'),
                            ('release/huggingface/telltale.png', 'telltale.png')]:
         shutil.copyfile(REPO_ROOT / source, out / target)
+    shutil.copyfile(card or materials/'README.md',out/'README.md')
+    shutil.copyfile(evaluation or REPO_ROOT/'data/experiments/ettin-mixed-v3-c/results/diagnostic-C-primary_prose_zero-metrics.json',out/'evaluation.json')
     runtime = out / 'telltale_runtime'
     runtime.mkdir()
     source_hashes = {}
@@ -153,7 +156,7 @@ def export(registry_path, out, *, parity=False, source_commit=None):
     shutil.copyfile(REPO_ROOT / 'prose_detector/models/encoder_input.py', runtime / 'normalization.py')
     shutil.copyfile(materials / 'runtime_adapter.py', runtime / 'adapter.py')
     shutil.copyfile(materials / 'runtime_init.py', runtime / '__init__.py')
-    settings = dict(model_id=MODEL_ID, hub_id='robotdad/telltale-ettin-400m-v1',
+    settings = dict(model_id=model_id, hub_id=hub_id,
                     run=spec['run'], base_model=spec['backbone'], base_revision=spec['revision'],
                     source_checkpoint_sha256=spec['checkpoint_sha256'], cutoff=spec['cutoff'],
                     label_mapping={'0':'HUMAN', '1':'AI'}, input_policy=spec['input_policy'],
@@ -163,6 +166,8 @@ def export(registry_path, out, *, parity=False, source_commit=None):
                     normalization='NFKC, collapse whitespace, remove standalone ATX markers',
                     aggregation='mean subword-to-word, mean across covering windows, maximum covered-word document score',
                     source_snapshot_hashes=source_hashes)
+    if release_version:
+        settings.update(release_version=release_version,display_name='Telltale '+release_version)
     write(out / 'telltale.json', settings)
     environment = dict(python=sys.version.split()[0], torch=str(torch.__version__),
                        transformers=transformers.__version__, safetensors=safetensors.__version__,
@@ -182,7 +187,7 @@ def export(registry_path, out, *, parity=False, source_commit=None):
         raise ValueError('Expected exact source commit')
     files = {p.relative_to(out).as_posix(): {'sha256':file_sha(p), 'bytes':p.stat().st_size}
              for p in sorted(out.rglob('*')) if p.is_file() and '__pycache__' not in p.parts}
-    manifest = dict(format_version=1, status='verified_export' if parity else 'export_complete', model_id=MODEL_ID,
+    manifest = dict(format_version=1, status='verified_export' if parity else 'export_complete', model_id=model_id,
                     source_commit=source_commit, source_checkpoint_sha256=spec['checkpoint_sha256'],
                     parameters=parameter_count, weights_dtype='float32', license='mit',
                     upstream_notice='LICENSE-ETTIN.txt', optimizer_or_training_text_included=False,
@@ -199,12 +204,18 @@ def main():
     parser.add_argument('--parity', action='store_true', help='Run a bounded synthetic-only CUDA round-trip check')
     parser.add_argument('--source-commit', help='Exact commit when executing an archived source snapshot without .git')
     parser.add_argument('--from-bundle',type=Path,help='Verified prior bundle for presentation-only refresh')
+    parser.add_argument('--model-id',default=MODEL_ID)
+    parser.add_argument('--hub-id',default='robotdad/telltale-ettin-400m-v1')
+    parser.add_argument('--release-version')
+    parser.add_argument('--evaluation',type=Path)
+    parser.add_argument('--card',type=Path)
     args = parser.parse_args()
     if args.action=='refresh':
         if not args.from_bundle:parser.error('--from-bundle required')
         result=refresh_materials(args.from_bundle,args.out,source_commit=args.source_commit)
     else:
-        result = verify_bundle(args.out) if args.action == 'verify' else export(args.registry, args.out, parity=args.parity, source_commit=args.source_commit)
+        result = verify_bundle(args.out) if args.action == 'verify' else export(args.registry, args.out, parity=args.parity, source_commit=args.source_commit,
+            model_id=args.model_id,hub_id=args.hub_id,release_version=args.release_version,evaluation=args.evaluation,card=args.card)
     print(json.dumps(result, indent=2))
 
 

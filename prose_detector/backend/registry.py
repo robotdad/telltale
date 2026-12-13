@@ -45,4 +45,6 @@ class Registry:
 
     def public(self,key):
         spec=self.spec(key)
-        return {k:spec[k] for k in ('id','backbone','revision','run','train_words','checkpoint_sha256','input_policy','output_type','cutoff') if k in spec}|dict(identity_sha256=self.identity(key))
+        return {k:spec[k] for k in ('id','backbone','revision','run','train_words','checkpoint_sha256','input_policy','output_type','cutoff',
+            'release_version','display_name','default','hub_id','hub_revision','artifact_manifest_sha256',
+            'weights_sha256','config_sha256','tokenizer_sha256') if k in spec}|dict(identity_sha256=self.identity(key))

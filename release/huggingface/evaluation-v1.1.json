@@ -1,0 +1,293 @@
+{
+  "version": "v1.1",
+  "policy": "Fixed model cutoffs; 200-word prose windows, half stride, short unsupported; raw any-evidence flags, not whole-document authorship judgments.",
+  "rows": [
+    {
+      "population": "Fresh fiction",
+      "evidence_role": "fresh-known-author-or-explicit-work-only",
+      "models": {
+        "v1.0": {
+          "total": 428,
+          "supported": 428,
+          "unsupported": 0,
+          "flags": 23,
+          "rate": 0.053738317757009345,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 428,
+          "supported": 428,
+          "unsupported": 0,
+          "flags": 2,
+          "rate": 0.004672897196261682,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Fresh expository",
+      "evidence_role": "fresh-known-author-or-explicit-work-only",
+      "models": {
+        "v1.0": {
+          "total": 600,
+          "supported": 600,
+          "unsupported": 0,
+          "flags": 13,
+          "rate": 0.021666666666666667,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 600,
+          "supported": 600,
+          "unsupported": 0,
+          "flags": 1,
+          "rate": 0.0016666666666666668,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Fresh journalism_reportage",
+      "evidence_role": "fresh-known-author-or-explicit-work-only",
+      "models": {
+        "v1.0": {
+          "total": 298,
+          "supported": 298,
+          "unsupported": 0,
+          "flags": 7,
+          "rate": 0.02348993288590604,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 298,
+          "supported": 298,
+          "unsupported": 0,
+          "flags": 0,
+          "rate": 0.0,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Fresh essays_reviews_memoir_personal_narrative",
+      "evidence_role": "fresh-known-author-or-explicit-work-only",
+      "models": {
+        "v1.0": {
+          "total": 144,
+          "supported": 144,
+          "unsupported": 0,
+          "flags": 2,
+          "rate": 0.013888888888888888,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 144,
+          "supported": 144,
+          "unsupported": 0,
+          "flags": 0,
+          "rate": 0.0,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Fresh correspondence",
+      "evidence_role": "fresh-known-author-or-explicit-work-only",
+      "models": {
+        "v1.0": {
+          "total": 229,
+          "supported": 206,
+          "unsupported": 23,
+          "flags": 9,
+          "rate": 0.043689320388349516,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 229,
+          "supported": 206,
+          "unsupported": 23,
+          "flags": 2,
+          "rate": 0.009708737864077669,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Fresh poetry",
+      "evidence_role": "fresh-known-author-or-explicit-work-only",
+      "models": {
+        "v1.0": {
+          "total": 52,
+          "supported": 36,
+          "unsupported": 16,
+          "flags": 0,
+          "rate": 0.0,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 52,
+          "supported": 36,
+          "unsupported": 16,
+          "flags": 0,
+          "rate": 0.0,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Completed blog confirmation replay",
+      "evidence_role": "completed_confirmation_replayed_not_new",
+      "models": {
+        "v1.0": {
+          "total": 600,
+          "supported": 600,
+          "unsupported": 0,
+          "flags": 10,
+          "rate": 0.016666666666666666,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 600,
+          "supported": 600,
+          "unsupported": 0,
+          "flags": 0,
+          "rate": 0.0,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Inspected Human Detectors article passages",
+      "evidence_role": "diagnostic",
+      "models": {
+        "v1.0": {
+          "total": 150,
+          "supported": 150,
+          "unsupported": 0,
+          "flags": 30,
+          "rate": 0.2,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 150,
+          "supported": 150,
+          "unsupported": 0,
+          "flags": 32,
+          "rate": 0.21333333333333335,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Inspected Enron email passages",
+      "evidence_role": "diagnostic",
+      "models": {
+        "v1.0": {
+          "total": 1992,
+          "supported": 603,
+          "unsupported": 1389,
+          "flags": 18,
+          "rate": 0.029850746268656716,
+          "interpretation": "false_flags"
+        },
+        "v1.1": {
+          "total": 1992,
+          "supported": 603,
+          "unsupported": 1389,
+          "flags": 8,
+          "rate": 0.013266998341625208,
+          "interpretation": "false_flags"
+        }
+      }
+    },
+    {
+      "population": "Serving diagnostic fully-generated probe",
+      "evidence_role": "diagnostic",
+      "models": {
+        "v1.0": {
+          "total": 1047,
+          "supported": 696,
+          "unsupported": 351,
+          "flags": 682,
+          "rate": 0.9798850574712644,
+          "interpretation": "detection"
+        },
+        "v1.1": {
+          "total": 1047,
+          "supported": 696,
+          "unsupported": 351,
+          "flags": 690,
+          "rate": 0.9913793103448276,
+          "interpretation": "detection"
+        }
+      }
+    },
+    {
+      "population": "Serving diagnostic mixed probe",
+      "evidence_role": "diagnostic",
+      "models": {
+        "v1.0": {
+          "total": 540,
+          "supported": 481,
+          "unsupported": 59,
+          "flags": 394,
+          "rate": 0.8191268191268192,
+          "interpretation": "detection"
+        },
+        "v1.1": {
+          "total": 540,
+          "supported": 481,
+          "unsupported": 59,
+          "flags": 396,
+          "rate": 0.8232848232848233,
+          "interpretation": "detection"
+        }
+      }
+    },
+    {
+      "population": "Serving diagnostic compress probe",
+      "evidence_role": "diagnostic",
+      "models": {
+        "v1.0": {
+          "total": 132,
+          "supported": 130,
+          "unsupported": 2,
+          "flags": 27,
+          "rate": 0.2076923076923077,
+          "interpretation": "detection"
+        },
+        "v1.1": {
+          "total": 132,
+          "supported": 130,
+          "unsupported": 2,
+          "flags": 16,
+          "rate": 0.12307692307692308,
+          "interpretation": "detection"
+        }
+      }
+    },
+    {
+      "population": "Serving diagnostic restructure probe",
+      "evidence_role": "diagnostic",
+      "models": {
+        "v1.0": {
+          "total": 140,
+          "supported": 140,
+          "unsupported": 0,
+          "flags": 63,
+          "rate": 0.45,
+          "interpretation": "detection"
+        },
+        "v1.1": {
+          "total": 140,
+          "supported": 140,
+          "unsupported": 0,
+          "flags": 74,
+          "rate": 0.5285714285714286,
+          "interpretation": "detection"
+        }
+      }
+    }
+  ],
+  "limits": "Limited data; work-only groups do not verify writer independence. Historical skew in fiction and poetry. AI/mixed probes are previously inspected diagnostic subsets, not fresh independent confirmation."
+}

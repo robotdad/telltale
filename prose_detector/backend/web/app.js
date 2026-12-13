@@ -1,6 +1,9 @@
 /* No external services or automatic browser storage. Source stays in memory. */
 'use strict';
 
+function initialModel(models) { return models.find(m=>m.default)?.id || models[0]?.id; }
+function modelName(model) { return model?.display_name || model?.id || ''; }
+
 function wordCount(text) { return (text.match(/\S+/gu) || []).length; }
 
 function apiError(status,body={}) {
@@ -62,7 +65,7 @@ function highlightChunks(text, highlights) {
   return chunks;
 }
 
-if (typeof module !== 'undefined') module.exports={wordCount,highlightChunks,evidenceHeadline,coveragePercent,apiError,analysisScope};
+if (typeof module !== 'undefined') module.exports={initialModel,modelName,wordCount,highlightChunks,evidenceHeadline,coveragePercent,apiError,analysisScope};
 
 if (typeof document !== 'undefined') {
   const $ = id => document.getElementById(id);
@@ -89,7 +92,7 @@ if (typeof document !== 'undefined') {
     $('model-options').replaceChildren();
     for (const model of state.models.filter(m=>m.id !== $('model').value)) {
       const label=node('label'), input=node('input');input.type='checkbox';input.value=model.id;input.checked=selected.has(model.id);
-      label.append(input,node('span',model.id));$('model-options').append(label);
+      label.append(input,node('span',modelName(model)));$('model-options').append(label);
     }
     const model=state.models.find(m=>m.id === $('model').value);
     $('cutoff').placeholder=`Saved cutoff: ${model?.cutoff ?? 0.5}`;
@@ -129,6 +132,7 @@ if (typeof document !== 'undefined') {
       if (chunk.highlighted) { const mark=node('mark',chunk.text);mark.tabIndex=0;mark.title=`Uncalibrated evidence: ${chunk.score}`;reading.append(mark); }
       else reading.append(document.createTextNode(chunk.text));
     }
+    if (reading.firstChild?.nodeType === Node.TEXT_NODE) reading.classList.add('drop-cap');
     body.append(reading);
     }
     container.append(body);
@@ -137,7 +141,7 @@ if (typeof document !== 'undefined') {
     $('empty').hidden=true;$('results').hidden=false;$('result-tabs').replaceChildren();
     const keys=Object.keys(state.result.results);
     keys.forEach((key,index)=>{
-      const tab=node('button',key);tab.type='button';tab.dataset.key=key;tab.id=`tab-${key}`;tab.setAttribute('role','tab');tab.setAttribute('aria-controls','active-result');tab.addEventListener('click',()=>renderResult(key));
+      const tab=node('button',modelName(state.result.results[key].model)||key);tab.type='button';tab.dataset.key=key;tab.id=`tab-${key}`;tab.setAttribute('role','tab');tab.setAttribute('aria-controls','active-result');tab.addEventListener('click',()=>renderResult(key));
       tab.addEventListener('keydown',event=>{ if (['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) {event.preventDefault();const next=event.key==='Home'?0:event.key==='End'?keys.length-1:(index+(event.key==='ArrowRight'?1:-1)+keys.length)%keys.length;renderResult(keys[next]);$('result-tabs').children[next].focus();} });
       $('result-tabs').append(tab);
     });
@@ -198,8 +202,8 @@ if (typeof document !== 'undefined') {
       const response=await fetch('v1/models',{cache:'no-store'});if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const payload=await response.json();state.models=payload.models;
       if (!Array.isArray(state.models)||!state.models.length) throw new Error('No checkpoints configured');
-      $('model').replaceChildren(...state.models.map(model=>{const option=node('option',model.id);option.value=model.id;return option;}));
-      const c=state.models.find(m=>m.id==='encoder-ettin-mixed-v3-c-epoch-1');if(c) $('model').value=c.id;
+      $('model').replaceChildren(...state.models.map(model=>{const option=node('option',modelName(model));option.value=model.id;return option;}));
+      $('model').value=initialModel(state.models);
       $('model').disabled=false;comparisons();updateCount();$('connection').textContent=`Connected · ${state.models.length} checkpoints`;
     } catch(error) {$('connection').textContent='Detector unavailable';message(`Could not load checkpoints: ${error.message}. Check the detector service connection.`);}
   })();

@@ -4,6 +4,7 @@ import importlib
 import json
 from pathlib import Path
 import sys
+import types
 
 
 def verify_download(directory):
@@ -43,3 +44,40 @@ def load_download(directory):
     sys.path.insert(0,str(directory))
     runtime = importlib.import_module('telltale_runtime')
     return runtime.load_detector(directory)
+
+
+def load_downloads(directories):
+    """Serve published bundles together; each imports its own reviewed adapter."""
+    from .registry import Registry
+    from .service import DetectorBackend
+    catalog=json.loads(Path(__file__).with_name('releases.json').read_text(encoding='utf-8'))
+    specs=[]
+    for index,path in enumerate(directories):
+        directory=verify_download(path)
+        settings=json.loads((directory/'telltale.json').read_text(encoding='utf-8'))
+        manifest=json.loads((directory/'export-manifest.json').read_text(encoding='utf-8'))
+        manifest_sha=hashlib.sha256((directory/'export-manifest.json').read_bytes()).hexdigest()
+        release=next((r for r in catalog['models'] if r['model_id']==settings['model_id']),None)
+        if release is None or release['manifest_sha256']!=manifest_sha:
+            raise ValueError('Bundle is not the pinned published release')
+        if settings['source_checkpoint_sha256']!=release['source_checkpoint_sha256'] or settings['cutoff']!=release['cutoff']:
+            raise ValueError('Published version or cutoff mismatch')
+        alias='_telltale_published_'+manifest_sha
+        if alias not in sys.modules:
+            package=types.ModuleType(alias)
+            package.__file__=str(directory/'telltale_runtime/__init__.py')
+            package.__path__=[str(directory/'telltale_runtime')]
+            sys.modules[alias]=package
+        adapter=importlib.import_module(alias+'.adapter')
+        adapter_hash=hashlib.sha256(Path(adapter.__file__).read_bytes()).hexdigest()
+        specs.append(dict(id=settings['model_id'],backbone=settings['base_model'],revision=settings['base_revision'],
+            run=settings['run'],adapter=alias+'.adapter:HubTokenAdapter',adapter_sha256=adapter_hash,
+            model_directory=str(directory),batch_size=settings['batch_size'],device='cuda',cutoff=settings['cutoff'],
+            output_type='token_evidence',input_policy=settings['input_policy'],train_words=200,
+            checkpoint_sha256=settings['source_checkpoint_sha256'],release_version=release['version'],
+            display_name='Telltale '+release['version'],default=index==0,hub_id=release['hub_id'],
+            hub_revision=release['revision'],artifact_manifest_sha256=manifest_sha,
+            weights_sha256=manifest['files']['model.safetensors']['sha256'],
+            config_sha256=manifest['files']['config.json']['sha256'],
+            tokenizer_sha256=manifest['files']['tokenizer.json']['sha256']))
+    return DetectorBackend(Registry(dict(schema_version=1,models=specs)),cache=None)

@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {highlightChunks,wordCount,evidenceHeadline,coveragePercent,apiError,analysisScope}=require('../prose_detector/backend/web/app.js');
+const {initialModel,modelName,highlightChunks,wordCount,evidenceHeadline,coveragePercent,apiError,analysisScope}=require('../prose_detector/backend/web/app.js');
 
 test('short-text scope is explicit and auth/busy errors are actionable',()=>{
   assert.match(analysisScope({status:'scored',scored_words:6,windows:[{kind:'whole_short'}]},200),/Exploratory short-text.*6 words/);
@@ -41,4 +41,11 @@ test('empty and untouched text has no invented highlights',()=>{
   assert.deepEqual(highlightChunks('',[]),[]);
   assert.deepEqual(highlightChunks('<img src=x>',[]),[{text:'<img src=x>',highlighted:false}]);
   assert.equal(wordCount(' \n alpha\t beta 😀 '),3);
+});
+
+test('startup honors configured default rather than historical checkpoint ID',()=>{
+  const models=[{id:'encoder-ettin-mixed-v3-c-epoch-1',display_name:'Telltale v1.0'}, {id:'expanded',display_name:'Telltale v1.1',default:true}];
+  assert.equal(initialModel(models),'expanded');
+  assert.equal(modelName(models[1]),'Telltale v1.1');
+  assert.equal(initialModel(models.slice(0,1)),models[0].id);
 });

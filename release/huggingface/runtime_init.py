@@ -14,4 +14,6 @@ def load_detector(model_directory, *, batch_size=8):
                 model_directory=str(directory), batch_size=batch_size, device='cuda',
                 cutoff=settings['cutoff'], output_type='token_evidence',
                 input_policy=settings['input_policy'], train_words=200)
+    if settings.get('release_version'):
+        spec.update(release_version=settings['release_version'],display_name=settings['display_name'],default=True)
     return DetectorBackend(Registry(dict(schema_version=1, models=[spec])))

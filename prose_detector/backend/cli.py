@@ -13,7 +13,7 @@ def main():
     p.add_argument('action',choices=['models','analyze','serve'])
     source=p.add_mutually_exclusive_group(required=True)
     source.add_argument('--registry',type=Path,help='Experiment registry for retained checkpoints')
-    source.add_argument('--model-dir',type=Path,help='Downloaded Telltale model bundle, including its standalone runtime')
+    source.add_argument('--model-dir',type=Path,action='append',help='Downloaded model bundle; repeat for comparison, first is default')
     p.add_argument('--cache',type=Path)
     p.add_argument('--input',type=Path);p.add_argument('--output',type=Path)
     p.add_argument('--host',default='127.0.0.1');p.add_argument('--port',type=int,default=8087)
@@ -21,8 +21,8 @@ def main():
     args=p.parse_args()
     if args.model_dir:
         if args.cache:p.error('--cache is only supported with --registry; downloaded bundles use the retained cache-free runtime')
-        from .bundle import load_download
-        backend=load_download(args.model_dir)
+        from .bundle import load_download,load_downloads
+        backend=load_download(args.model_dir[0]) if len(args.model_dir)==1 else load_downloads(args.model_dir)
     else:
         registry=Registry.read(args.registry)
         if args.cache:args.cache.parent.mkdir(parents=True,exist_ok=True)

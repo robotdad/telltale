@@ -22,6 +22,14 @@ Telltale explores AI-writing evidence in human, generated and mixed documents,
 with an overall judgement and text highlights. It runs locally through a web app
 and API using the trained **Telltale v1.1 (expanded Ettin control, epoch 3)** model.
 
+## Telltale Inkling v1.0 · experimental detector
+
+[Run Inkling locally](docs/INKLING.md) · [Download the adapter and both heads](https://huggingface.co/robotdad/telltale-inkling-2-mini-v1.0) · [Methods and results](docs/INKLING-STUDY.md) · [Inference and evaluation code](prose_detector/inkling)
+
+Can a looped language model locate short stretches of AI writing? We trained 86,016 adapter parameters on Inkling 2 Mini and compared four ways of turning word scores into highlights. The stricter adaptive setting detected **200 of 384** constructed insertions versus **86** for Telltale v1.1. On a different test of context-written mixtures it detected **179 of 227** versus **188** for v1.1. Short insertions were much easier to find at the beginning. These are limited English research results.
+
+The separate command-line detector has been tested on an Apple M4 Max and an NVIDIA DGX Spark. It needs the upstream Inkling checkpoint and considerably more memory than the app model. The app still uses Telltale v1.1.
+
 ## Download the model and run the app
 
 **[Model weights and standalone runtime on Hugging Face](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1)**

@@ -25,3 +25,27 @@
 .app-specimen .specimen-controls { flex-wrap: wrap; margin: 12px 0 8px; }
 .app-specimen .specimen-controls a { color: inherit; font-size: 14px; text-underline-offset: 3px; }
 .app-specimen figcaption { max-width: none; }
+.inkling-jump { display:inline-block; margin-top:18px; font-size:15px; font-weight:700; }
+.inkling-study { display:grid; grid-template-columns:1fr 1.08fr; gap:6%; padding-block:68px 92px; border-top:1px solid var(--line); align-items:center; }
+.inkling-study h2 { font:normal clamp(41px,4vw,60px)/1.1 Georgia,serif; letter-spacing:-2px; margin:18px 0 22px; }
+.inkling-study p:not(.eyebrow) { font-size:18px; line-height:1.58; margin:12px 0; }
+.inkling-links { display:flex; gap:18px; flex-wrap:wrap; margin-top:26px; font-weight:700; }
+.inkling-comparison { background:var(--white); padding:32px; border:1px solid var(--line); border-radius:8px; }
+.inkling-comparison h3 { font:normal 27px/1.2 Georgia,serif; margin:0 0 14px; }
+.inkling-comparison table { border-collapse:collapse; width:100%; font:16px/1.4 Arial,sans-serif; font-variant-numeric:tabular-nums; }
+.inkling-comparison th,.inkling-comparison td { padding:12px 0 12px 10px; border-bottom:1px solid var(--line); text-align:right; }
+.inkling-comparison th:first-child { padding-left:0; text-align:left; }
+.inkling-comparison tbody th { font-weight:400; }
+.inkling-comparison td { white-space:nowrap; }
+.inkling-comparison td:last-child { font-weight:bold; }
+.inkling-study .inkling-comparison p:last-child { font-size:15px; color:var(--muted); margin:18px 0 0; }
+@media(max-width:900px) {
+  .inkling-study { grid-template-columns:1fr; gap:30px; padding-block:50px; }
+  .inkling-comparison { padding:20px; }
+}
+@media(max-width:520px) {
+  .inkling-comparison { padding:15px; }
+  .inkling-comparison table { font-size:14px; }
+  .inkling-comparison td,.inkling-comparison th { padding-left:6px; }
+  .inkling-links { font-size:15px; }
+}

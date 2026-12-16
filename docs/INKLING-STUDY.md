@@ -4,13 +4,41 @@
 
 [Run the detector](INKLING.md) · [Weights](https://huggingface.co/robotdad/telltale-inkling-2-mini-v1.0) · [Code](../prose_detector/inkling) · [Aggregate results](inkling-v1.0/results.json) · [Timing samples](inkling-v1.0/timings.json)
 
-We asked whether a small update to a looped language model could find generated words inside human writing. The answer depended on **where the passage appeared and how it was created**. With the stricter adaptive rule, Inkling found 200 of 384 constructed insertions. Telltale v1.1 found 86. When a generator wrote in the context of the host text, Inkling found 179 of 227 mixtures and v1.1 found 188. Inkling highlighted a larger fraction of the AI words in those mixtures and more of the human words as well.
+## Published defaults side by side
 
-## One comparison
+**Telltale v1.1** is the Ettin detector in the app. **Telltale Inkling v1.0** is the separate research release. Its default is `adaptive2`. The two detectors answered different questions well. Inkling found 114 more constructed insertions. Ettin found nine more documents where a generator wrote in context. Across those 227 documents, Inkling highlighted more of the generated words, but also more human words.
 
-All four Inkling columns use **the same weights**. The original and adaptive14 settings each flagged 14 of 548 human calibration documents. The sustained2 and adaptive2 settings each flagged two. The CLI defaults to adaptive2 because of its more conservative performance on human texts and its better short-insertion detection than sustained2. Telltale v1.1 remains the app default. We selected the research default after inspecting results.
+| Same English inputs for both detectors | Telltale v1.1 (Ettin) | Telltale Inkling v1.0 (adaptive2) |
+|---|---:|---:|
+| **Constructed insertions** | | |
+| At least one inserted AI word found | 86 / 384 | 200 / 384 |
+| At least half the inserted AI words found | 59 / 384 | 190 / 384 |
+| Human-only substitutions falsely flagged | 0 / 384 | 3 / 384 |
+| **757 documents** | | |
+| Human documents falsely flagged | 1 / 350 | 0 / 350 |
+| Fully generated documents found | 180 / 180 | 180 / 180 |
+| Context-written mixtures with at least one AI word found | 188 / 227 | 179 / 227 |
+| Context-written mixtures with at least half the AI words found | 149 / 227 | 169 / 227 |
+| AI words highlighted in those mixtures | 32,751 / 48,584 (67.41%) | 38,218 / 48,584 (78.66%) |
+| Human words highlighted in those mixtures | 149 / 81,675 (0.18%) | 254 / 81,675 (0.31%) |
+| **Other human documents falsely flagged** | | |
+| Six English genres | 5 / 1,712 | 2 / 1,712 |
+| Human Detectors magazine articles | 32 / 150 | 11 / 150 |
+| Enron emails | 8 / 603 | 1 / 603 |
+| Blog posts | 0 / 600 | 2 / 600 |
 
-| Measure | Telltale v1.1 | original | adaptive14 | sustained2 | adaptive2 |
+A false flag means at least one human word was highlighted. A detector can find a mixture yet miss most of the AI words inside it. Changing the test from one word to half the AI words reverses which detector leads on the context-written mixtures. The constructed tests also depend heavily on [where the insertion occurs](#why-placement-matters). These results informed our choice of Inkling default.
+
+### Which releases produced the numbers?
+
+- **[Telltale v1.1](https://huggingface.co/robotdad/telltale-ettin-400m-v1.1/tree/5961a44acf77031b58b6c84d23c03c241addae63)** used 200-word prose windows and cutoff `0.9998977001452742`. We ran the published bundle on the 757 documents and the constructed tests. The last four rows reuse pre-release serving results from the same [source checkpoint and cutoff](../prose_detector/backend/releases.json). We did not rerun those rows after packaging. The earlier Ettin v1.0 rollback model is outside this comparison.
+- **[Telltale Inkling v1.0](https://huggingface.co/robotdad/telltale-inkling-2-mini-v1.0/tree/0b82eceb5b01a3feb940d3541659d53206443715)** used the full-run adapter, both heads and [default settings](https://huggingface.co/robotdad/telltale-inkling-2-mini-v1.0/blob/0b82eceb5b01a3feb940d3541659d53206443715/detector.json). We scored documents in batches on MLX. Replaying the released decoder on the saved word scores reproduced every highlight across 4,782 inputs for all six settings. This checks the decoding step. [Single-document scans on different hardware](INKLING.md#what-it-costs-to-run) can give slightly different boundaries.
+
+## How changing Inkling’s settings affects results
+
+The first and last columns of numbers repeat the two defaults above. The middle three columns change only how Inkling selects highlights. **`original` is an alternative Inkling rule**, and all four Inkling columns use the same released weights. The original and adaptive14 settings each flagged 14 of 548 human calibration documents. The sustained2 and adaptive2 settings each flagged two. The CLI defaults to adaptive2 because of its more conservative performance on human texts and its better short-insertion detection than sustained2. Telltale v1.1 remains the app default. We selected the research default after inspecting results.
+
+| Measure | Ettin v1.1 | Inkling original | Inkling adaptive14 | Inkling sustained2 | Inkling v1.0 default (adaptive2) |
 |---|---:|---:|---:|---:|---:|
 | **Human documents falsely flagged** | | | | | |
 | Six English genres / 1,712 | 5 | 21 | 23 | 5 | 2 |
@@ -24,7 +52,7 @@ All four Inkling columns use **the same weights**. The original and adaptive14 s
 | 64 words / 96 | 25 | 82 | 82 | 68 | 73 |
 | 96 words / 96 | 57 | 94 | 92 | 89 | 87 |
 | All four lengths / 384 | 86 | 218 | 239 | 182 | 200 |
-| **Earlier 757-document comparison** | | | | | |
+| **757 documents** | | | | | |
 | Human documents falsely flagged / 350 | 1 | 8 | 10 | 1 | 0 |
 | Fully generated documents found / 180 | 180 | 180 | 180 | 180 | 180 |
 | Context-written mixtures found / 227 | 188 | 204 | 206 | 190 | 179 |
@@ -45,7 +73,7 @@ The calibration texts came from 209 development source groups. The 757 documents
 
 We resampled source groups together in 6,000 paired draws with seed 605, using percentile intervals. Within the 96 matched triples all lengths from a triple stay together. Adaptive2 versus sustained2 gained 15 of 192 short insertions with no losses, +7.81 percentage points (95% interval +4.17 to +11.98). Adaptive2 versus v1.1 on six-genre false alerts differed by −0.18 points (−0.47 to +0.12). On the articles the difference was −14.00 points (−21.33 to −6.67). Intervals condition on cutoffs and omit calibration uncertainty and selection across multiple comparisons. Small event counts, limited contemporary fiction, incomplete author linkage and shared collections constrain generalization. Do not infer a zero population error rate from a zero count.
 
-## From frozen features to the released weights
+## Training history leading to Inkling v1.0
 
 1. **Probe.** We used [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) at revision `5703cc202c340ac1bfcaa761345d5fd4cfc1d21c`. It repeats its middle layers three times per token. The token state is causal. We compared the three visits to block 17 and the final text representation. Each independent 2,305-parameter linear classifier used RMS-normalized token features averaged within a word. We cached labeled features in FP16 and trained FP32 zero-initialized heads on 2,048 windows (640 human, 640 generated, 768 mixed) from 1,204 groups. Adam, learning rate 0.0003, seed 42, three shuffled passes over 256 batches. On 96 exploratory mixtures, the third visit with individual word decisions recovered 19.12% of AI words and the final representation recovered 25.10%. Third-visit decisions flagged fewer human words in those mixtures (23 versus 54). We retained the third-visit head. That choice used evaluation evidence.
 2. **Pilot adaptation.** One pass over the same windows in batches of four trained rank-8 changes to two projections with Adam at 0.0005. A single-word peak recovered only 1.83% of the AI wording, while a 32-word mean recovered 78.18% and included 424 human words. The original cutoff was set just above the second-highest document statistic on 300 human development texts. These are pilot results. The pilot adapter is absent from the release.

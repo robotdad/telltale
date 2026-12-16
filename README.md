@@ -24,9 +24,9 @@ and API using the trained **Telltale v1.1 (expanded Ettin control, epoch 3)** mo
 
 ## Telltale Inkling v1.0 · experimental detector
 
-[Run Inkling locally](docs/INKLING.md) · [Download the adapter and both heads](https://huggingface.co/robotdad/telltale-inkling-2-mini-v1.0) · [Methods and results](docs/INKLING-STUDY.md) · [Inference and evaluation code](prose_detector/inkling)
+[Run Inkling locally](docs/INKLING.md) · [Download the adapter and both heads](https://huggingface.co/robotdad/telltale-inkling-2-mini-v1.0) · [Compare the two published defaults](docs/INKLING-STUDY.md#published-defaults-side-by-side) · [Inference and evaluation code](prose_detector/inkling)
 
-Can a looped language model locate short stretches of AI writing? We trained 86,016 adapter parameters on Inkling 2 Mini and compared four ways of turning word scores into highlights. The stricter adaptive setting detected **200 of 384** constructed insertions versus **86** for Telltale v1.1. On a different test of context-written mixtures it detected **179 of 227** versus **188** for v1.1. Short insertions were much easier to find at the beginning. These are limited English research results.
+Can a looped language model locate short stretches of AI writing? We trained 86,016 adapter parameters on Inkling 2 Mini and compared four ways of turning word scores into highlights. The Inkling v1.0 default (`adaptive2`) detected **200 of 384** constructed insertions versus **86** for Telltale v1.1. On a different test of context-written mixtures it detected **179 of 227** versus **188** for v1.1. Short insertions were much easier to find at the beginning. These are limited English research results.
 
 The separate command-line detector has been tested on an Apple M4 Max and an NVIDIA DGX Spark. It needs the upstream Inkling checkpoint and considerably more memory than the app model. The app still uses Telltale v1.1.
 
